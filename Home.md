@@ -5,6 +5,16 @@ QupZilla is a new, fast, secure open-source WWW browser. QupZilla is licensed un
 This project has been started for educational reasons to learn Qt/C++ basics.  
 It is mainly developed by the project owner, nowrep <nowrep@gmail.com> with help from other contributors, mainly in Graphics and Translations to foreign languages.
 
+##QupZilla Features
+With every version, QupZilla tries to include some new feature. At now, QupZilla implements all standard web browser features. In addition to this standard, there are a lot of interesting features too.  
++ Very fast startup - QupZilla is ready to use at lightning speed  
++ Very fast browsing - with QWebKit core, QupZilla renders pages in a moment  
++ SSL Certificate Manager - never lets you visit page with bad certificate without notification  
++ Cookies Manager - well-arranged cookies manager
++ Browser Styling - with background picture choose, you can easily make your browser looks unique!
++ Windows Aero - on Windows with Aero enabled, you can have browser with transparent background
++ QupZilla doesn't use one registry entry on Windows. Keep your register clean
+
 ## Getting Involved
 If you want to contribute to QupZilla in any way, feel free to mail me at <nowrep@gmail.com> to get access to repository.  
 
