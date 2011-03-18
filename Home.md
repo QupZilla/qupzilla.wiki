@@ -21,7 +21,7 @@ With every version, QupZilla tries to include some new feature. At now, QupZilla
 + Cross Platform - QupZilla support all major platforms allows use it everywhere  
 + QupZilla doesn't use one registry entry on Windows, keep your register clean  
 
-You can also command line interface to interact with browser.  
+You can also use command line interface to interact with browser.  
 
     Usage: qupzilla [options] URL
     -h or -help                  print this message 
