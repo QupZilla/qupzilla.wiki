@@ -34,10 +34,14 @@ If you want to contribute to QupZilla in any way, feel free to mail me at <nowre
 
 
 At the moment, I will be happy to found someone who can:  
- + test QupZilla on MAC platform  
- + tune the design including icons  
- + implement Windows7API Taskbar features  
- + and more...  
+
+
++ test QupZilla on MAC platform  
++ tune the design including icons  
++ implement Windows7API Taskbar features  
++ and more...  
+
+
 ### Writing Plugins
 QupZilla has own API for Plugins.  
 Get more informations about [[Plugins]]
