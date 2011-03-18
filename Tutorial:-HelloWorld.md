@@ -33,7 +33,6 @@ public:
     bool testPlugin();
 
     QTranslator* getTranslator(QString locale);
-    QIcon pluginIcon() { return QIcon(":/qupzilla.png"); }
     bool hasSettings() { return true; }
     void showSettings();
 
