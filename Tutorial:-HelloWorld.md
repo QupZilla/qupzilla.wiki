@@ -1,6 +1,5 @@
 ## Tutorial: HelloWorld Plugin
 In this tutorial we will show how to write and compile your first plugin.  
-**HelloWorld.pro**
 ```QT += network webkit
 TEMPLATE      = lib
 CONFIG       += plugin
@@ -9,17 +8,17 @@ SOURCES += helloworld.cpp
 HEADERS += helloworld.h
 RESOURCES += data.qrc
 ```
-**helloworld.h**
-```
-#ifndef TESTPLUGIN_H
-#define TESTPLUGIN_H
+**HelloWorld.pro**
+```cpp
+#ifndef HELLOWORLD_H
+#define HELLOWORLD_H
 #include "plugininterface.h"
 
 #include <QLabel>
 #include <QMessageBox>
 #include <QWebElement>
 
-class TestPlugin : public QObject, public PluginInterface
+class HelloWorld : public QObject, public PluginInterface
 {
     Q_OBJECT
     Q_INTERFACES(PluginInterface)
@@ -48,9 +47,9 @@ private:
     QString settingsPath;
 };
 
-#endif // TESTPLUGIN_H
-
+#endif // HELLOWORLD_H
 ```
+**helloworld.h**
 ... this page is still in development ...  
 
 ***
