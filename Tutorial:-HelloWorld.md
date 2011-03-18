@@ -117,6 +117,7 @@ Q_EXPORT_PLUGIN2(ExamplePlugin, TestPlugin)
 ```
 **helloworld.cpp**  
 
+I am going to describe the whole code now.  
 
 ... this page is still in development ...  
 
