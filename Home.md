@@ -7,6 +7,8 @@ It is mainly developed by the project owner, nowrep <nowrep@gmail.com> with help
 
 ## Getting Involved
 If you want to contribute to QupZilla in any way, feel free to mail me at <nowrep@gmail.com>.  
+
+
 At the moment, I will be happy to found someone who can:  
  + test QupZilla on MAC platform  
  + tune the design including icons  
