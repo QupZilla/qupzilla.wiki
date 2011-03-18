@@ -10,4 +10,4 @@ Thats all and you are ready to write first plugin :-)
 
 ## Examples
 In this examples we will show how to write your QupZilla plugins.  
-[[HelloWorld]] - your first plugin
+[[Tutorial: HelloWorld]] - your first plugin
