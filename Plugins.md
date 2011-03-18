@@ -3,4 +3,4 @@ QupZilla plugins are small dynamic loaded libraries (.so on *nix / .dll on windo
 QupZilla plugins are classic [Qt Low Level-API extensios](http://doc.qt.nokia.com/latest/plugins-howto.html#the-lower-level-api-extending-qt-applications).
 ## Examples
 In this examples we will show how to write your QupZilla plugins.  
-[HelloWorld] - your first plugin
+[[HelloWorld]] - your first plugin
