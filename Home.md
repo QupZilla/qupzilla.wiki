@@ -16,4 +16,4 @@ At the moment, I will be happy to found someone who can:
  + and more...  
 ### Writing Plugins
 QupZilla has own API for Plugins.  
-For more informations about Plugins click (here)[[Plugins]]
+Get more informations about [[Plugins]]
