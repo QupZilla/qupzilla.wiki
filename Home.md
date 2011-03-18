@@ -18,13 +18,13 @@ With every version, QupZilla tries to include some new feature. At now, QupZilla
 + QupZilla doesn't use one registry entry on Windows. Keep your register clean  
 
 You can also command line interface to interact with browser.  
-`
+
     Usage: qupzilla [options] URL
     -h or -help                  print this message 
     -a or -authors               print QupZilla authors 
     -v or -version               print QupZilla version 
     -p or -profile=PROFILE       start with specified profile 
-    -np or -no-plugins           start without plugins `
+    -np or -no-plugins           start without plugins 
 
 ## Getting Involved
 If you want to contribute to QupZilla in any way, feel free to mail me at <nowrep@gmail.com> to get access to repository.  
