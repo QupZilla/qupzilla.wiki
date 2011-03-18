@@ -1,5 +1,5 @@
 # QupZilla
-![QupZilla Logo|frame](https://github.com/nowrep/QupZilla/blob/master/src/data/icons/other/about.png?raw=true)  
+![QupZilla Logo|width=1000px](https://github.com/nowrep/QupZilla/blob/master/src/data/icons/other/about.png?raw=true)  
 QupZilla is a new, fast and secure open-source WWW browser. QupZilla is licensed under GPL version 3 or
  (at your option) any later version.  
 This project has been started mainly for educational reasons to learn Qt/C++ basics.  
