@@ -30,8 +30,8 @@ You can also command line interface to interact with browser.
     -np or -no-plugins           start without plugins 
 
      Example: qupzilla http://www.google.com
-              will run QupZilla with google.com page (or add tab with google.com if
-              QupZilla is currently running)
+              will run QupZilla with google.com page
+              (or add tab with google.com if currently running)
 
 ## Getting Involved
 If you want to contribute to QupZilla in any way, feel free to mail me at <nowrep@gmail.com> to get access to repository.  
