@@ -6,7 +6,7 @@ This project has been started mainly for educational reasons to learn Qt/C++ bas
 From the basic idea of writing an simple web browser it grew up in a every day usable very fast web browser. Though it cannot be a full replacement for big browsers like Firefox, it can be, and surely is, a fast & small alternative to quickly browse the web.  
 
 
-It is developed by the project owner, `nowrep <nowrep@gmail.com>` with help from other contributors, mainly in graphics and translations to foreign languages.
+It is developed by the project owner `nowrep <nowrep@gmail.com>` with help from other contributors, mainly in graphics and translations to foreign languages.
 
 ##QupZilla Features
 With every version, QupZilla tries to include some new feature. At now, QupZilla implements all standard web browser features. In addition to this standard, there are a lot of interesting features too.  
@@ -28,6 +28,10 @@ You can also command line interface to interact with browser.
     -v or -version               print QupZilla version 
     -p or -profile=PROFILE       start with specified profile 
     -np or -no-plugins           start without plugins 
+
+     Example: qupzilla http://www.google.com
+              will run QupZilla with google.com page (or add tab with google.com if
+              QupZilla is currently running)
 
 ## Getting Involved
 If you want to contribute to QupZilla in any way, feel free to mail me at <nowrep@gmail.com> to get access to repository.  
