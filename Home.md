@@ -2,7 +2,8 @@
 ![QupZilla Logo](https://github.com/nowrep/QupZilla/blob/master/src/data/icons/other/about.png?raw=true)  
 QupZilla is a new, fast and secure open-source WWW browser. QupZilla is licensed under GPL version 3 or
  (at your option) any later version.  
-This project has been started mainly for educational reasons to learn Qt/C++ basics. From the basic idea of writing an simple web browser it grew up in a every day usable very fast web browser. Though it cannot be a full replacement for big browsers like Firefox, it can be and surely is a fast & small alternative to quickly browse the web.  
+This project has been started mainly for educational reasons to learn Qt/C++ basics.  
+From the basic idea of writing an simple web browser it grew up in a every day usable very fast web browser. Though it cannot be a full replacement for big browsers like Firefox, it can be and surely is a fast & small alternative to quickly browse the web.  
 It is developed by the project owner, nowrep <nowrep@gmail.com> with help from other contributors, mainly in graphics and translations to foreign languages.
 
 ##QupZilla Features
