@@ -24,15 +24,15 @@ With every version, QupZilla tries to include some new feature. At now, QupZilla
 You can also use command line interface to interact with browser.  
 
     Usage: qupzilla [options] URL
-    -h or -help                  print this message 
-    -a or -authors               print QupZilla authors 
-    -v or -version               print QupZilla version 
-    -p or -profile=PROFILE       start with specified profile 
+    -h or -help                      print this message 
+    -a or -authors                 print QupZilla authors 
+    -v or -version                 print QupZilla version 
+    -p or -profile=PROFILE   start with specified profile 
     -np or -no-plugins           start without plugins 
 
      Example: qupzilla http://www.google.com
               will run QupZilla with google.com page
-              (or add tab with google.com if currently running)
+              (or add tab with google.com if already running)
 
 ## Changelog
 Actual version is 0.9.7, which added support for managing base SSL Certificate exceptions and mainly fixes problems with Flash content on Windows. From now, QupZilla for Windows is compiled with MSVC 2008.  
