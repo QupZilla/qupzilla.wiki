@@ -4,6 +4,7 @@
 - added option to change default fonts in Preferences  
 - source viewer has now more features including HTML highlighter
 - option to specify how long history you want to delete from Clear Recent History in Tools menu  
+- improved Windows installer, you can now choose which component to install
 
 ###v0.9.7
 - fixed Flash issues on Windows  
