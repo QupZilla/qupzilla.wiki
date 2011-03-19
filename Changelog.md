@@ -10,10 +10,20 @@
 ##v0.9.4
 
 ##v0.9.3
+- another stability improves  
+- added autosaver in case of browser crash  
+- improved saving and restoring sessions with multiple windows  
 
 ##v0.9.2
+- lot of bugs fixed, including crash fixes  
+- improved stability and speed of browser
+- added source viewer (without highlighting for now)  
+- added simple download manager  
 
 ##v0.9.1
+- added bookmarks and history manager  
+- added RSS Reader + indicator to location bar whether the page offers feeds  
+- new design for Windows Vista/7
 
 ##v0.9.0
 - first version written in C++, built with mingw32  
