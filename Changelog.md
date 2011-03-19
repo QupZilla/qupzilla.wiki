@@ -16,3 +16,6 @@
 ##v0.9.1
 
 ##v0.9.1
+
+#QupZilla 0.x.x versions
+Older versions of QupZilla has been written in Python with PyQt bindings.
