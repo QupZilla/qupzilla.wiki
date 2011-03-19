@@ -1,10 +1,14 @@
 #QupZilla 0.9.x versions
 ##v0.9.8
+- added character encoding option in View menu  
+- added option to change default fonts in Preferences  
+- source viewer has now more features including HTML highlighter
 
 ##v0.9.7
 - fixed Flash issues on Windows  
 - Windows builds are now built with Microsoft Visual Compiler  
 - added SSL Exceptions Manager  
+- added animated notifications for "save password" dialog  
 
 ##v0.9.6
 - fixed some issues with user background  
