@@ -10,7 +10,8 @@
 - fixed some issues with user background  
 - added option to change font color (for dark backgrounds)  
 - improved bookmarks / history / RSS Reader  
-- new Windows installer
+- new Windows installer  
+
 ##v0.9.5
 - support for user specific background image for browser  
 - new icons in navigation bar  
