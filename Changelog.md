@@ -18,7 +18,7 @@
 - new Windows installer  
 - initial support for Plugins
 
-##v0.9.5
+###v0.9.5
 - support for user specific background image for browser  
 - new icons in navigation bar  
 - brand new browser icon  
@@ -31,7 +31,7 @@
 - complete integration into Linux desktop  
 - fixes in Debian packages
 
-##v0.9.3
+###v0.9.3
 - another stability improves  
 - added autosaver in case of browser crash  
 - improved saving and restoring sessions with multiple windows  
