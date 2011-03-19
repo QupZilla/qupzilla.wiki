@@ -5,13 +5,13 @@
 - source viewer has now more features including HTML highlighter
 - option to specify how long history you want to delete from Clear Recent History in Tools menu  
 
-##v0.9.7
+###v0.9.7
 - fixed Flash issues on Windows  
 - Windows builds are now built with Microsoft Visual Compiler  
 - added SSL Exceptions Manager  
 - added animated notifications for "save password" dialog  
 
-##v0.9.6
+###v0.9.6
 - fixed some issues with user background  
 - added option to change font color (for dark backgrounds)  
 - improved bookmarks / history / RSS Reader  
@@ -24,7 +24,7 @@
 - brand new browser icon  
 - new About dialog  
 
-##v0.9.4
+###v0.9.4
 - completely new design preferences + few changes in browser design  
 - network disk cache added to speed up browsing  
 - new options in preference with option to change maximum disk quota for cache  
@@ -37,18 +37,18 @@
 - improved saving and restoring sessions with multiple windows  
 - first Debian package for Linux
 
-##v0.9.2
+###v0.9.2
 - lot of bugs fixed, including crash fixes  
 - improved stability and speed of browser
 - added source viewer (without highlighting for now)  
 - added simple download manager  
 
-##v0.9.1
+###v0.9.1
 - added bookmarks and history manager  
 - added RSS Reader + indicator to location bar whether the page offers feeds  
 - new design for Windows Vista/7
 
-##v0.9.0
+###v0.9.0
 - first version written in C++, built with mingw32  
 - almost all features from Python version implemented  
 - finally fixed all problems relating to tabs  
@@ -56,6 +56,6 @@
 - cookies manager  
 - simple Windows installer
 
-#QupZilla 0.x.x versions
+##QupZilla 0.x.x versions
 Older versions of QupZilla has been written in Python with PyQt bindings.  
 It was very uncomfortable to release Python source packed with Py2Exe to windows executable. Final package was very big (because it included Python interpret) and performance suffered for a browser usage. From the last Python version, the whole QupZilla has been rewritten to Qt C++, starting with 0.9.0 version.
