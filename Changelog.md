@@ -1,5 +1,5 @@
-#QupZilla 0.9.x versions
-##v0.9.8
+##QupZilla 0.9.x versions
+###v0.9.8
 - added character encoding option in View menu  
 - added option to change default fonts in Preferences  
 - source viewer has now more features including HTML highlighter
