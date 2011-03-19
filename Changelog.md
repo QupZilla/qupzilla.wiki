@@ -2,17 +2,33 @@
 ##v0.9.8
 
 ##v0.9.7
+- fixed Flash issues on Windows  
+- Windows builds are now built with Microsoft Visual Compiler  
+- added SSL Exceptions Manager  
 
 ##v0.9.6
-
+- fixed some issues with user background  
+- added option to change font color (for dark backgrounds)  
+- improved bookmarks / history / RSS Reader  
+- new Windows installer
 ##v0.9.5
+- support for user specific background image for browser  
+- new icons in navigation bar  
+- brand new browser icon  
+- new About dialog  
 
 ##v0.9.4
+- completely new design preferences + few changes in browser design  
+- network disk cache added to speed up browsing  
+- new options in preference with option to change maximum disk quota for cache  
+- complete integration into Linux desktop  
+- fixes in Debian packages
 
 ##v0.9.3
 - another stability improves  
 - added autosaver in case of browser crash  
 - improved saving and restoring sessions with multiple windows  
+- first Debian package for Linux
 
 ##v0.9.2
 - lot of bugs fixed, including crash fixes  
@@ -31,6 +47,7 @@
 - finally fixed all problems relating to tabs  
 - HTML5 supported from this version, including offline storage  
 - cookies manager  
+- simple Windows installer
 
 #QupZilla 0.x.x versions
 Older versions of QupZilla has been written in Python with PyQt bindings.  
