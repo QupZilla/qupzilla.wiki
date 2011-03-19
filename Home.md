@@ -34,6 +34,10 @@ You can also use command line interface to interact with browser.
               will run QupZilla with google.com page
               (or add tab with google.com if currently running)
 
+## Changelog
+Actual version is 0.9.7, which added support for managing base SSL Certificate exceptions and mainly fixes problems with Flash content on Windows. From now, QupZilla for Windows is compiled with MSVC 2008.  
+Read full [[Changelog]] here.
+
 ## Getting Involved
 If you want to contribute to QupZilla in any way, feel free to mail me at <nowrep@gmail.com> to get access to repository.  
 
