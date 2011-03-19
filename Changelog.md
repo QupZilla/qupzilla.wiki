@@ -16,14 +16,13 @@
 ##v0.9.1
 
 ##v0.9.0
-`QupZilla v0.9.0  
 
 - first version written in C++, built with mingw32  
 - almost all features from Python version implemented  
 - finally fixed all problems relating to tabs  
 - HTML5 supported from this version, including offline storage  
 - cookies manager  
-`
+
 #QupZilla 0.x.x versions
 Older versions of QupZilla has been written in Python with PyQt bindings.  
 It was very uncomfortable to release Python source packed with Py2Exe to windows executable. Final package was very big (because it included Python interpret) and performance suffered for a browser usage. From the last Python version, the whole QupZilla has been rewritten to Qt C++, starting with 0.9.0 version.
