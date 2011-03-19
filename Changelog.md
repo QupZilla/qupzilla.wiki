@@ -3,6 +3,7 @@
 - added character encoding option in View menu  
 - added option to change default fonts in Preferences  
 - source viewer has now more features including HTML highlighter
+- option to specify how long history you want to delete from Clear Recent History in Tools menu  
 
 ##v0.9.7
 - fixed Flash issues on Windows  
@@ -15,6 +16,7 @@
 - added option to change font color (for dark backgrounds)  
 - improved bookmarks / history / RSS Reader  
 - new Windows installer  
+- initial support for Plugins
 
 ##v0.9.5
 - support for user specific background image for browser  
