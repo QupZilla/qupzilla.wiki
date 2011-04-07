@@ -1,4 +1,14 @@
 ##QupZilla 0.9.x versions
+###v0.9.9
+- pinning tab feature added   
+- AdBlock support (without hiding elements just now)  
+- fixed some issues with restoring sessions   
+- included new SSL system, it checks validity of certificate now before showing site in location bar as "secured"   
+- new Site Informations dialog including preview of pictures at the page   
+- download manager now offers option to just open file (downloaded into temp folder)   
+- when closing window and program asks if you really want to close it, You can now check don't ask again   
+- added profiles support, You can create / delete profiles and choose starting profile
+
 ###v0.9.8
 - added character encoding option in View menu  
 - added option to change default fonts in Preferences  
