@@ -35,7 +35,8 @@ You can also use command line interface to interact with browser.
               (or add tab with google.com if already running)
 
 ## Changelog
-Actual version is 0.9.8, which fixes a lot of bugs, added better source viewer with highlighting and improved Windows installer. QupZilla for Windows has been compiled with MSVC 2008.  
+Actual version is 0.9.9, which added a lot of features like AdBlock support, Pinning tabs, new Site Informations dialog. It also fixes some problems with restoring sessions.   
+QupZilla for Windows has been compiled with MSVC 2008.  
 
 
 Read full [[Changelog]] here.
