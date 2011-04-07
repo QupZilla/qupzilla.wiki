@@ -8,7 +8,8 @@
 - download manager now offers option to just open file (downloaded into temp folder)   
 - when closing window and program asks if you really want to close it, You can now check don't ask again   
 - added profiles support, You can create / delete profiles and choose starting profile   
-- Windows installer now gets Extensions section, where You can choose if You want or not associate QupZilla with .htm / .html file extensions
+- Windows installer now gets Extensions section, where You can choose if You want or not associate QupZilla with .htm / .html file extensions   
+- edited look of some widgets for Windows Vista/7
 
 ###v0.9.8
 - added character encoding option in View menu  
