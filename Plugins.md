@@ -7,7 +7,9 @@ In order to write your first QupZill plugin, you need corresponding headers. If 
 
 
 * [QupZilla headers v0.9.8](http://www.qupzilla.ic.cz/source/headers098.tar.gz)   
-* [QupZilla headers v0.9.9](http://www.qupzilla.ic.cz/source/headers099.tar.gz)  
+* [QupZilla headers v0.9.9](http://www.qupzilla.ic.cz/source/headers099.tar.gz)   
+* [QupZilla headers v1.0.0-beta1](http://www.qupzilla.ic.cz/source/headers100b1.tar.gz)   
+
 
 
 After that, you have to unpack headers to some folder, and this folder add to INCLUDE directory of your plugin.  
