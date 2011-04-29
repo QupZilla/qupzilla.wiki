@@ -1,3 +1,15 @@
+##QupZilla 1.x.x versions
+###v1.0.0 -beta1
+- duplicate panel feature added   
+- added sidebars for history and bookmarks   
+- close other tabs now keep pinned tabs open   
+- option to hide 'add new tab' button   
+- fixed some bugs in downloadmanager (with W7API also)   
+- rewritten icon database, no longer forgetting icons   
+- navigation in fullscreen is automatically showing/hiding   
+- added support for notifications (OSD + native desktop on Linux)   
+- added support for configuring Proxy (system configuration or your own)
+
 ##QupZilla 0.9.x versions
 ###v0.9.9
 - pinning tab feature added   
