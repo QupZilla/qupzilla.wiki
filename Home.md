@@ -35,7 +35,7 @@ You can also use command line interface to interact with browser.
               (or add tab with google.com if already running)
 
 ## Changelog
-Actual version is 0.9.9, which added a lot of features like AdBlock support, Pinning tabs, new Site Informations dialog. It also fixes some problems with restoring sessions.   
+Actual version is 1.0.0 beta1, which is a first of betas before releasing stable 1.0.0 version. It added sidebars for history and bookmarks, notifications and proxy support, rewritten icon database and a lot of fixes also.
 QupZilla for Windows has been compiled with MSVC 2008.  
 
 
