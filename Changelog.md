@@ -1,5 +1,17 @@
 ##QupZilla 1.x.x versions
-###v1.0.0 -beta1
+###v1.0.0 beta2
+- fixed issue with downloading secured content on Windows   
+- image previews in site information dialog now properly handle relative links   
+- reload with bypass cache feature (Shift+F5)   
+- if download content is offered in empty tab with empty history, thus will be closed   
+- hovered link url is shown even when statusbar is hidden   
+- option to specify own CSS Style loaded with every page   
+- fixed and enhanced command line interface   
+- private browsing now uses temporary cookie jar   
+- javascript prompts/alerts/confirms are now non-blocking   
+- JumpList for Windows 7 integration   
+
+###v1.0.0 beta1
 - duplicate panel feature added   
 - added sidebars for history and bookmarks   
 - close other tabs now keep pinned tabs open   
