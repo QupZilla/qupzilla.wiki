@@ -29,14 +29,17 @@ You can also use command line interface to interact with browser.
     -v or -version                 print QupZilla version 
     -p or -profile=PROFILE   start with specified profile 
     -np or -no-plugins           start without plugins 
+    -nt or --new-tab              open new tab
+    -nw or --new-window           open new window
+    -dm or --download-manager     show download manager
 
      Example: qupzilla http://www.google.com
               will run QupZilla with google.com page
               (or add tab with google.com if already running)
 
 ## Changelog
-Actual version is 1.0.0 beta1, which is a first of betas before releasing stable 1.0.0 version. It added sidebars for history and bookmarks, notifications and proxy support, rewritten icon database and a lot of fixes also.
-QupZilla for Windows has been compiled with MSVC 2008.  
+Actual version is 1.0.0 beta2, which is a first of betas before releasing stable 1.0.0 version. It fixed lots of issues with downloading (also Windows secure download issue), added new options to preferences, improved command line interface and so on.
+QupZilla for Windows has been compiled with MSVC 2010.  
 
 
 Read full [[Changelog]] here.
