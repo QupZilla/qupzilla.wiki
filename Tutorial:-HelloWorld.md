@@ -1,14 +1,20 @@
 ## Tutorial: HelloWorld Plugin
 In this tutorial we will show how to write and compile your first plugin.  
-```QT += network webkit
+
+**helloworld.pro**  
+
+```
+QT += network webkit
 TEMPLATE      = lib
 CONFIG       += plugin
 TARGET        = HelloWorld
 SOURCES      += helloworld.cpp
 HEADERS      += helloworld.h
 RESOURCES    += data.qrc
-```
-**HelloWorld.pro**
+```  
+
+**helloworld.h**  
+
 ```cpp
 #ifndef HELLOWORLD_H
 #define HELLOWORLD_H
@@ -47,8 +53,9 @@ private:
 };
 
 #endif // HELLOWORLD_H
-```
-**helloworld.h**  
+```  
+**helloworld.cpp**  
+
 ```cpp
 #include "helloworld.h"
 
@@ -114,7 +121,6 @@ void HelloWorld::actionSlot()
 Q_EXPORT_PLUGIN2(ExamplePlugin, TestPlugin)
 
 ```
-**helloworld.cpp**  
 
 I am going to describe the whole code now.  
 
