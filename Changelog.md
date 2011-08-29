@@ -1,4 +1,13 @@
 ##QupZilla 1.x.x versions
+###v1.0.0 beta3
+- whole locationbar has been rewritten - now every tab has own separate locationbar   
+- click2flash now offers information about flash object   
+- when downloading file with the name it already exists, it will be automatically renamed   
+- history in menubar is refreshed only when needed, not with every click   
+- added new library containing bookmarks, history and rss manager in single window   
+- rewritten all animations, they are now smoother   
+- fixed performance issue with web icons   
+
 ###v1.0.0 beta2
 - fixed issue with downloading secured content on Windows   
 - image previews in site information dialog now properly handle relative links   
