@@ -38,7 +38,7 @@ You can also use command line interface to interact with browser.
               (or add tab with google.com if already running)
 
 ## Changelog
-Actual version is 1.0.0 beta2, which is a first of betas before releasing stable 1.0.0 version. It fixed lots of issues with downloading (also Windows secure download issue), added new options to preferences, improved command line interface and so on.
+Actual version is 1.0.0 beta3, which is a third of betas before releasing stable 1.0.0 version. It brings new library, which contains history, bookmarks and rss feeds in single window. LocationBar is also rewritten in this version. It also brings big performance improvements regarding web icons.
 QupZilla for Windows has been compiled with MSVC 2010.  
 
 
