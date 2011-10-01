@@ -1,4 +1,14 @@
 ##QupZilla 1.x.x versions
+###v1.0.0 beta4
+- from this version, QupZilla is now fully skinnable   
+- introduced 4 basic themes including Chrome, Windows and Mac theme   
+- private browsing is now indicated in window title   
+- added qupzilla: scheme - qupzilla:about and qupzilla:reportbug   
+- saving and restoring position and size of window   
+- added "page screenshot" feature   
+- fixed occasional problem with searching on Google from location bar   
+- fixed crash in download manager   
+
 ###v1.0.0 beta3
 - whole locationbar has been rewritten - now every tab has own separate locationbar   
 - click2flash now offers information about flash object   
@@ -104,6 +114,6 @@
 
 ##QupZilla 0.x.x versions
 Older versions of QupZilla has been written in Python with PyQt bindings.  
-It was very uncomfortable to release Python source packed with Py2Exe to windows executable. Final package was very big (because it included Python interpret) and performance suffered for a browser usage. From the last Python version, the whole QupZilla has been rewritten to Qt C++, starting with 0.9.0 version.  
+It was very uncomfortable to release Python source packed with Py2Exe to windows executable. Final package was very big (because it included Python interpret) and performance suffered for a browser usage. From the last Python version, the whole QupZilla had been rewritten in Qt C++, starting with 0.9.0 version.  
 
 Go back to [[Home]] page
