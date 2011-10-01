@@ -38,7 +38,7 @@ You can also use command line interface to interact with browser.
               (or add tab with google.com if already running)
 
 ## Changelog
-Actual version is 1.0.0 beta3, which is a third of betas before releasing stable 1.0.0 version. It brings new library, which contains history, bookmarks and rss feeds in single window. LocationBar is also rewritten in this version. It also brings big performance improvements regarding web icons.
+Actual version is 1.0.0 beta4, which is a fourth beta before releasing stable 1.0.0 version. This version contains bugfixes, performance optimalizations and mainly Themes were added to QupZilla. There are already 4 themes shipped with QupZilla, and even more can be made!
 QupZilla for Windows has been compiled with MSVC 2010.  
 
 
