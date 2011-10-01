@@ -6,7 +6,7 @@ QupZilla plugins are classic [Qt Low Level-API extensios](http://doc.qt.nokia.co
 In order to write your first QupZill plugin, you need corresponding headers. If you don't need all headers, you can download the ones needed from repository, or simply you can download archives for your version.  
 
 
-* [QupZilla headers v1.0.0-beta3](http://www.qupzilla.ic.cz/source/headers100b4.tar.gz)   
+* [QupZilla headers v1.0.0-beta4](http://www.qupzilla.ic.cz/source/headers100b4.tar.gz)   
 * [QupZilla headers v1.0.0-beta3](http://www.qupzilla.ic.cz/source/headers100b3.tar.gz)   
 
 
