@@ -3,7 +3,7 @@
 - from this version, QupZilla is now fully skinnable   
 - introduced 4 basic themes including Chrome, Windows and Mac theme   
 - private browsing is now indicated in window title   
-- added qupzilla: scheme - qupzilla:about and qupzilla:reportbug   
+- added qupzilla: scheme - qupzilla:about, qupzilla:reportbug and new start page qupzilla:start   
 - saving and restoring position and size of window   
 - added "page screenshot" feature   
 - fixed occasional problem with searching on Google from location bar   
