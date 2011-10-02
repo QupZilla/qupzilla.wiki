@@ -3,23 +3,23 @@
 QupZilla is a new, fast and secure open-source WWW browser. QupZilla is licensed under GPL version 3 or
  (at your option) any later version.  
 This project has been started mainly for educational reasons to learn Qt/C++ basics.  
-From the basic idea of writing an simple web browser it grew up in a every day usable very fast web browser. Though it cannot be a full replacement for big browsers like Firefox, it can be, and surely is, a fast & small alternative to quickly browse the web.  
+From the basic idea of writing a simple web browser it grew up in an every day usable very fast web browser. Though it cannot be a full replacement for big browsers like Firefox, it can be, and surely is, a fast & small alternative to quickly browse the web.  
 
 
 It is developed by the project owner `nowrep <nowrep@gmail.com>` with help from other contributors, mainly in graphics and translations to foreign languages.
 
 ##QupZilla Features
-With every version, QupZilla tries to include some new feature. At now, QupZilla implements all standard web browser features. In addition to this standard, there are a lot of interesting features too.  
+With every version, QupZilla is trying to include new features. At now, QupZilla implements all standard web browser features. In addition to this standard, there are a lot of interesting features too.  
 
 
 + Very fast startup - QupZilla is ready to use at lightning speed  
-+ Very fast browsing - with QWebKit core, QupZilla renders pages in a moment  
++ Very fast browsing - with QWebKit core, QupZilla renders pages in moment  
 + SSL Certificate Manager - never lets you visit page with bad certificate without notification  
 + Cookies Manager - well-arranged cookies manager  
-+ Browser Styling - with background picture choose, you can easily make your browser looks unique!  
-+ Windows Aero - on Windows with Aero enabled, you can have browser with transparent background  
-+ Cross Platform -support for all major platforms allows use it everywhere  
-+ QupZilla doesn't use one registry entry on Windows, keep your register clean  
++ Browser Themes - with themes support, you can easily make your browser looks unique!  
++ Windows 7 API - QupZilla is using Windows 7 TaskBar JumpLists and background blur  
++ Cross Platform - support for all major platforms allows use it everywhere  
++ QupZilla doesn't use even one registry entry on Windows, keep your register clean!  
 
 You can also use command line interface to interact with browser.  
 
