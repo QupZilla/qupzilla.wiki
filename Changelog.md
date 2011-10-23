@@ -1,4 +1,15 @@
 ##QupZilla 1.x.x versions
+###v1.0.0 release candidate 1
+- possibility to delete click2flash object on page   
+- improved SSL Manager (you can add paths to look for CA Certs)   
+- Search Engines Manager + OpenSearch support with suggestions   
+- add tab button is now shown next to last tab   
+- you can open bookmark / history entry in new tab with middle button   
+- fixed: problem with bookmarks toolbar   
+- fixed: loading animation ending with page still loading   
+- fixed: occasional problem with updating address when going next/back in history   
+- fixed: crash when clearing history   
+
 ###v1.0.0 beta4
 - from this version, QupZilla is now fully skinnable   
 - introduced 4 basic themes including Chrome, Windows and Mac theme   
