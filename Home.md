@@ -15,7 +15,7 @@ With every version, QupZilla is trying to include new features. At now, QupZilla
 + Very fast startup - QupZilla is ready to use at lightning speed  
 + Very fast browsing - with QWebKit core, QupZilla renders pages in moment  
 + SSL Certificate Manager - never lets you visit page with bad certificate without notification  
-+ Cookies Manager - well-arranged cookies manager  
++ Search Engines Manager - with OpenSearch support and suggestions  
 + Browser Themes - with themes support, you can easily make your browser looks unique!  
 + Windows 7 API - QupZilla is using Windows 7 TaskBar JumpLists and background blur  
 + Cross Platform - support for all major platforms allows use it everywhere  
@@ -38,8 +38,8 @@ You can also use command line interface to interact with browser.
               (or add tab with google.com if already running)
 
 ## Changelog
-Actual version is 1.0.0 beta4, which is a fourth beta before releasing stable 1.0.0 version. This version contains bugfixes, performance optimalizations and mainly Themes were added to QupZilla. There are already 4 themes shipped with QupZilla, and even more can be made!
-QupZilla for Windows has been compiled with MSVC 2010.  
+Actual version is 1.0.0 rc1, which is a first release candidate before stable 1.0.0 version. This version adds mainly features you reported to want, for example Search Engines Manager with OpenSearch support or even importing bookmarks from other browsers.
+QupZilla for Windows has been compiled with MSVC 2008.  
 
 
 Read full [[Changelog]] here.
@@ -52,7 +52,7 @@ At the moment, I will be happy to found someone who can:
 
 
 + test QupZilla on MAC platform  
-+ tune the design including icons  
++ add new themes or translations  
 + implement Windows7API Taskbar features  
 + and more...  
 
