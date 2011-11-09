@@ -38,7 +38,7 @@ You can also use command line interface to interact with browser.
               (or add tab with google.com if already running)
 
 ## Changelog
-Actual version is 1.0.0 rc1, which is a first release candidate before stable 1.0.0 version. This version adds mainly features you reported to want, for example Search Engines Manager with OpenSearch support or even importing bookmarks from other browsers.
+Current version is 1.0.0, which is a first stable version. This version adds mainly lot of crash fixes, bug fixes and usability improvements. Apart from that, new features were introduced too, for example folders in bookmarks toolbar.
 QupZilla for Windows has been compiled with MSVC 2008.  
 
 
