@@ -1,4 +1,17 @@
 ##QupZilla 1.x.x versions
+###v1.0.0 stable
+- possibility to place folders on bookmarks toolbar   
+- password manager has now all passwords hidden by default   
+- added a lot of keyboard shortcuts   
+- fixed: right click on back/next buttons shows menu   
+- fixed: fetching icons in bookmarks importing   
+- fixed: duplicated entries in back/next menus   
+- fixed: problem with adding addition tab when restoring more windows   
+- fixed: error handling in download manager   
+- fixed: various crashes   
+- fixed: updating AdBlock EasyList   
+- fixed: html highlighter   
+
 ###v1.0.0 release candidate 1
 - possibility to delete click2flash object on page   
 - improved SSL Manager (you can add paths to look for CA Certs)   
