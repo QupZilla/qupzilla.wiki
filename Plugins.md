@@ -1,6 +1,6 @@
 ## Plugins
 QupZilla plugins are small dynamic loaded libraries (.so on *nix / .dll on windows) which can do a lot of various jobs starting from adding small tweaks up to implementing a completely new download manager.  
-QupZilla plugins are classic [Qt Low Level-API extensios](http://doc.qt.nokia.com/latest/plugins-howto.html#the-lower-level-api-extending-qt-applications).
+QupZilla plugins are classic [Qt Low Level-API extensions](http://doc.qt.nokia.com/latest/plugins-howto.html#the-lower-level-api-extending-qt-applications).
 
 ## How to start
 In order to write your first QupZilla plugin, you need the corresponding header files. If you don't need all headers, you can download the ones needed from the repository, or you can simply download the archive for your version.  
