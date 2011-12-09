@@ -17,6 +17,7 @@ With every version, QupZilla is trying to include new features. At now, QupZilla
 + SSL Certificate Manager - never lets you visit page with bad certificate without notification  
 + Search Engines Manager - with OpenSearch support and suggestions  
 + Browser Themes - with themes support, you can easily make your browser looks unique!  
++ Speed Dial - access your favourite pages easily
 + Windows 7 API - QupZilla is using Windows 7 TaskBar JumpLists and background blur  
 + Cross Platform - support for all major platforms allows use it everywhere  
 + QupZilla doesn't use even one registry entry on Windows, keep your register clean!  
@@ -24,14 +25,14 @@ With every version, QupZilla is trying to include new features. At now, QupZilla
 You can also use command line interface to interact with browser.  
 
     Usage: qupzilla [options] URL
-    -h or -help                      print this message 
+    -h or -help                    print this message 
     -a or -authors                 print QupZilla authors 
     -v or -version                 print QupZilla version 
-    -p or -profile=PROFILE   start with specified profile 
-    -np or -no-plugins           start without plugins 
-    -nt or --new-tab              open new tab
-    -nw or --new-window           open new window
-    -dm or --download-manager     show download manager
+    -p or -profile=PROFILE         start with specified profile 
+    -np or -no-plugins             start without plugins 
+    -nt or --new-tab               open new tab
+    -nw or --new-window            open new window
+    -dm or --download-manager      show download manager
 
      Example: qupzilla http://www.google.com
               will run QupZilla with google.com page
@@ -45,7 +46,7 @@ QupZilla for Windows has been compiled with MSVC 2008.
 Read full [[Changelog]] here.
 
 ## Getting Involved
-If you want to contribute to QupZilla in any way, feel free to mail me at <nowrep@gmail.com> to get access to repository.  
+If you want to contribute to QupZilla in any way, feel free to mail me at <nowrep@gmail.com> for informations or just fork me :-)  
 
 
 At the moment, I will be happy to found someone who can:  
