@@ -1,4 +1,21 @@
 ##QupZilla 1.x.x versions
+###v1.1.0
+- option to turn on XSS Auditing   
+- option to select all text in locationbar when clicking on it   
+- added Speed Dial   
+- possibility to select + copy text on a lot of labels   
+- improved source code viewer performance + highlighting   
+- importing bookmarks from html files   
+- restoring closed tabs now remember position   
+- multiple sizes icon in linux   
+- ppa for ubuntu   
+- fixed: saving certificate exception   
+- fixed: overriding cursor by some flash objects   
+- fixed: problem with loading urls with % characters from history   
+- fixed: favicon of qupzilla internal pages in ubuntu   
+- fixed: loading of user defined stylesheet   
+- fixed: saving of user defined fonts   
+
 ###v1.0.0 stable
 - possibility to place folders on bookmarks toolbar   
 - password manager has now all passwords hidden by default   
