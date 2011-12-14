@@ -39,7 +39,7 @@ You can also use command line interface to interact with browser.
               (or add tab with google.com if already running)
 
 ## Changelog
-Current version is 1.0.0, which is a first stable version. This version adds mainly lot of crash fixes, bug fixes and usability improvements. Apart from that, new features were introduced too, for example folders in bookmarks toolbar.
+Current version is 1.1.0, which is a first stable version. This version adds, among other things, Speed Dial.
 QupZilla for Windows has been compiled with MSVC 2008.  
 
 
