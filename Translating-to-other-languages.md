@@ -8,10 +8,18 @@ _Windows_: download standalone installer [here](http://qt-apps.org/content/show.
 
 ## Download translation file
 After installing, download [empty](https://github.com/nowrep/QupZilla/raw/master/translations/empty.ts) translation file and open it in Qt Linguist.   
-You will be asked for Source language and Target language. You can leave source language as is and choose your language for target language.
+You will be asked for Source language and Target language. You can leave source language as is and choose your language for target language.   
+
+![Qt Linguist: Setting language](https://github.com/nowrep/QupZilla/blob/master/other/linguist-set-language.png?raw=true)   
+
 
 ## Translating
 You can now start translating. One very useful shortcut is Ctrl+Enter, which finish current translation entry and move to next unfinished.   
+   
+![Qt Linguist: Translating](https://github.com/nowrep/QupZilla/blob/master/other/linguist-translating.png?raw=true)   
+   
+Finished translations are shown with green question mark, unfinished with grey.   
+
 After you made some changes, save your file with your country filename (cs_CZ.ts for Czech Republic, es_ES.ts for Spain, ...)
 
 ## Testing in QupZilla
