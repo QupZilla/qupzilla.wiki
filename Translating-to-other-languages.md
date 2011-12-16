@@ -3,8 +3,8 @@
 Translating QupZilla to other languages is very easy. You need only one app, Qt Linguist.
 
 ## Download Qt Linguist
-Linux: search your distribution repository for qt4 dev tools package and install it.   
-Windows: download standalone installer [here](http://qt-apps.org/content/show.php/Qt+Linguist+Download?content=89360)
+_Linux_: search your distribution repository for qt4 dev tools package and install it.   
+_Windows_: download standalone installer [here](http://qt-apps.org/content/show.php/Qt+Linguist+Download?content=89360)
 
 ## Download translation file
 After installing, download [empty](https://github.com/nowrep/QupZilla/raw/master/translations/empty.ts) translation file and open it in Qt Linguist.   
@@ -16,6 +16,6 @@ After you made some changes, save your file with your country filename (cs_CZ.ts
 
 ## Testing in QupZilla
 From File Menu select option Release as... and save your translation into .qm file. This file can be then loaded by QupZilla.   
-You have to move it into Translations location (in QupZilla: Menu Help -> Informations about application -> Paths -> Translations)
+You have to move it into Translations path (in QupZilla: Menu Help -> Informations about application -> Paths -> Translations)
 
 
