@@ -3,7 +3,7 @@
 Translating QupZilla to other languages is very easy. You need only one app, Qt Linguist.
 
 ## Download Qt Linguist
-_Linux_: search your distribution repository for qt4 dev tools package and install it.   
+_Linux_: search your distribution repository for `qt4-dev-tools` or similiar package and install it.   
 _Windows_: download standalone installer [here](http://qt-apps.org/content/show.php/Qt+Linguist+Download?content=89360)
 
 ## Download translation file
