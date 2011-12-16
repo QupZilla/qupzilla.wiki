@@ -1,17 +1,24 @@
 # Translating QupZilla
 
-Translating QupZilla to other languages is very easy. You need only one app, Qt Linguist.
+Translating QupZilla to other languages is very easy. You need only one app, Qt Linguist.   
+   
+If you are starting new translation, please let me know about it to prevent duplicated work.   
+You can also improve current translation, if you think that it should be better. Contact to translators can be found in [authors](https://github.com/nowrep/QupZilla/blob/master/AUTHORS) file.
 
 ## Download Qt Linguist
 _Linux_: search your distribution repository for `qt4-dev-tools` or similiar package and install it.   
+   
 _Windows_: download standalone installer [here](http://qt-apps.org/content/show.php/Qt+Linguist+Download?content=89360)
 
 ## Download translation file
 After installing, download [empty](https://github.com/nowrep/QupZilla/raw/master/translations/empty.ts) translation file and open it in Qt Linguist.   
-You will be asked for Source language and Target language. You can leave source language as is and choose your language for target language. (Qt Linguist will automatically offers language corresponding to your desktop, so you won't probably need to change it)   
+   
+You will be asked for Source language and Target language.
 
 ![Qt Linguist: Setting language](https://github.com/nowrep/QupZilla/blob/master/other/linguist-set-language.png?raw=true)   
 
+You can leave source language as is and choose your language for target language.    
+(Qt Linguist will automatically offer language corresponding to your desktop, so you won't probably need to change it)   
 
 ## Translating
 You can now start translating.   
