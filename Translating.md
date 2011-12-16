@@ -30,6 +30,16 @@ Finished translations are shown with _green_ question mark, unfinished with _gre
 
 After you made some changes, save your file with your country filename (cs_CZ.ts for Czech Republic, es_ES.ts for Spain, ...)
 
+## Special characters
+You will find some special characters in translation entries.   
+   
+**& followed by one char** - this is "accelerator", it will be used in menus to quickly access action with Alt + (char after &). If the translation entry is "AdBlock &Settings", the shortcut will be Alt + S (as it is &Settings). You can change position of this char.   
+These accelerators should be unique in one menu.
+   
+**%1, %2, ...** - this means, that there will be dynamically included some text. You should adjust its position to fit with your translation (but in most cases, you won't have to change it)   
+   
+**< br/> or any html tags** - there is no place for creativity, just copy it :-)
+
 ## Testing in QupZilla
 From File Menu select option Release as... and save your translation into .qm file. This file can be then loaded by QupZilla.   
 You have to move it into Translations path (in QupZilla: Menu Help -> Informations about application -> Paths -> Translations)
