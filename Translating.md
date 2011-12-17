@@ -2,7 +2,7 @@
 
 Translating QupZilla to other languages is very easy. You need only one application: Qt Linguist.   
    
-If you are starting new translation, please let me know about it to prevent duplicated work.   
+If you are starting a new translation, please let me know about it to prevent duplicated work.   
 You can also improve current translations, if you think that it should be better. Contact to the translators can be found in the [authors](https://github.com/nowrep/QupZilla/blob/master/AUTHORS) file.
 
 ## Download Qt Linguist
