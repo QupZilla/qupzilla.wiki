@@ -38,7 +38,7 @@ These accelerators should be unique per menu.
    
 **%1, %2, ...** - This means, that there will be some text dynamically included. You should adjust its position to fit with your translation (but in most cases, you won't have to change it).   
    
-**< br/> or any html tags** - Here is no place for creativity, just copy it :-)
+**< br/> or any html tags** - There is no place for creativity, just copy it :-)
 
 ## Testing in QupZilla
 From the File Menu select the option Release as... and save your translation into a *.qm file. This file can be loaded by QupZilla.   
