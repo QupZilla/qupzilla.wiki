@@ -43,5 +43,8 @@ These accelerators should be unique per menu.
 ## Testing in QupZilla
 From the File Menu select the option Release as... and save your translation into a *.qm file. This file can be loaded by QupZilla.   
 You have to move it into the Translations path (in QupZilla: Menu Help -> Informations about application -> Paths -> Translations).
+   
 
+***
 
+Page corrections by [JHooverman](https://github.com/JHooverman). Thanks!
