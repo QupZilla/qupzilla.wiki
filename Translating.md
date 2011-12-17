@@ -26,7 +26,7 @@ One very useful shortcut is **Ctrl+Enter**, which finishes the current translati
    
 ![Qt Linguist: Translating](https://github.com/nowrep/QupZilla/blob/master/other/linguist-translating.png?raw=true)   
    
-Finished translations are shown with _green_ question mark, unfinished with _grey_.   
+Finished translations are shown with a _green_ check mark, unfinished with a _grey_ question mark.   
 
 After you made some changes, save your file with your country abbreviation (cs_CZ.ts for Czech Republic, es_ES.ts for Spain, ...).
 
