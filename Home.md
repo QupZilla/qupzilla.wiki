@@ -3,26 +3,26 @@
 QupZilla is a new, fast and secure open-source WWW browser. QupZilla is licensed under GPL version 3 or
  (at your option) any later version.  
 This project has been started mainly for educational reasons to learn Qt/C++ basics.  
-From the basic idea of writing a simple web browser it grew up in an every day usable very fast web browser. Though it cannot be a full replacement for big browsers like Firefox, it can be, and surely is, a fast & small alternative to quickly browse the web.  
+From the basic idea of writing a simple web browser it grew up to an every day usable very fast web browser. Though it cannot be a full replacement for big browsers like Firefox. However it can be, and surely is, a fast & small alternative to quickly browse the web.  
 
 
 QupZilla is developed and maintained by the project owner `David Rosca <nowrep@gmail.com>` with help from other contributors, mainly in graphics and translations to foreign languages.
 
 ##QupZilla Features
-With every version, QupZilla is trying to include new features. At now, QupZilla implements all standard web browser features. In addition to this standard, there are a lot of interesting features too.  
+With every version, QupZilla is trying to include new features. Currently QupZilla implements all standard web browser features. In addition to this, QupZilla provides a lot of interesting features like  
 
 
 + Very fast startup - QupZilla is ready to use at lightning speed  
-+ Very fast browsing - with QWebKit core, QupZilla renders pages in moment  
-+ SSL Certificate Manager - never lets you visit page with bad certificate without notification  
++ Very fast browsing - with QWebKit core, QupZilla renders pages in a moment  
++ SSL Certificate Manager - never lets you visit pages with bad certificates without notification  
 + Search Engines Manager - with OpenSearch support and suggestions  
-+ Browser Themes - with themes support, you can easily make your browser looks unique!  
++ Browser Themes - with themes support, you can easily make your browser look unique!  
 + Speed Dial - access your favourite pages easily
 + Windows 7 API - QupZilla is using Windows 7 TaskBar JumpLists and background blur  
-+ Cross Platform - support for all major platforms allows use it everywhere  
-+ QupZilla doesn't use even one registry entry on Windows, keep your register clean!  
++ Cross Platform - supports for all major platforms and allows to use it everywhere  
++ QupZilla does not use even one registry entry on Windows, thus is keeping your registry clean!  
 
-You can also use command line interface to interact with browser.  
+You can also use a command line interface to interact with QupZilla.  
 
     Usage: qupzilla [options] URL
     -h or -help                    print this message 
@@ -46,18 +46,18 @@ QupZilla for Windows has been compiled with MSVC 2008.
 Read full [[Changelog]] here.
 
 ## Getting Involved
-If you want to contribute to QupZilla in any way, feel free to mail me at <nowrep@gmail.com> for informations or just fork me :-)  
+If you want to contribute to QupZilla in any way, feel free to contact me at <nowrep@gmail.com> for information or just fork me :-)  
 
 
-At the moment, I will be happy to found someone who can:  
+At the moment, I will be happy to find someone who can:  
 
 
 + test QupZilla on MAC platform  
-+ add new themes or translations ([see](https://github.com/nowrep/QupZilla/wiki/Translating) for more informations)  
++ add new themes or translations ([see](https://github.com/nowrep/QupZilla/wiki/Translating) for more information)  
 + implement Windows7API Taskbar features  
 + and more...  
 
 
 ### Writing Plugins
-QupZilla has own API for Plugins.  
-Get more informations about [[Plugins]]
+QupZilla has its own API for Plugins.  
+Get more information about [[Plugins]]
