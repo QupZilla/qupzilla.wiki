@@ -53,7 +53,8 @@ At the moment, I will be happy to find someone who can:
 
 
 + test QupZilla on MAC platform  
-+ add new themes or translations ([see](https://github.com/nowrep/QupZilla/wiki/Translating) for more information)  
++ add new translations ([see](https://github.com/nowrep/QupZilla/wiki/Translating) for more information)  
++ add new themes ([see](https://github.com/nowrep/QupZilla/wiki/Themes) for more information)  
 + implement Windows7API Taskbar features  
 + and more...  
 
