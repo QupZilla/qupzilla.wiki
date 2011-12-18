@@ -3,15 +3,14 @@ In this tutorial we will show how to write and compile your first plugin.
 
 **helloworld.pro**  
 
-```
-QT += network webkit
-TEMPLATE      = lib
-CONFIG       += plugin
-TARGET        = HelloWorld
-SOURCES      += helloworld.cpp
-HEADERS      += helloworld.h
-RESOURCES    += data.qrc
-```  
+    QT += network webkit
+    TEMPLATE      = lib
+    CONFIG       += plugin
+    TARGET        = HelloWorld
+    SOURCES      += helloworld.cpp
+    HEADERS      += helloworld.h
+    RESOURCES    += data.qrc
+  
 
 **helloworld.h**  
 
@@ -53,7 +52,8 @@ private:
 };
 
 #endif // HELLOWORLD_H
-```  
+```
+
 **helloworld.cpp**  
 
 ```cpp
@@ -119,7 +119,6 @@ void HelloWorld::actionSlot()
 
 //Export plugin macro
 Q_EXPORT_PLUGIN2(ExamplePlugin, TestPlugin)
-
 ```
 
 I am going to describe the whole code now.  
