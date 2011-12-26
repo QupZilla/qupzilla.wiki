@@ -27,12 +27,12 @@ You can also use a command line interface to interact with QupZilla.
     Usage: qupzilla [options] URL
 
     QupZilla options:
-      -h or -help                    print this message 
-      -a or -authors                 print QupZilla authors 
-      -v or -version                 print QupZilla version 
+      -h or --help                    print this message 
+      -a or --authors                 print QupZilla authors 
+      -v or --version                 print QupZilla version 
 
-      -p or -profile=PROFILE         start with specified profile 
-      -np or -no-plugins             start without plugins 
+      -p or --profile=PROFILE         start with specified profile 
+      -np or --no-plugins             start without plugins 
 
     Options to control running QupZilla:
       -nt or --new-tab               open new tab
