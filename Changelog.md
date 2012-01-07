@@ -1,4 +1,34 @@
 ##QupZilla 1.x.x versions
+###v1.1.5
+- added Portuguese, French, Greek translation   
+- support for loading long locale named qt translations, allowing multiple translations for one language (more dialects)   
+- support for printing page through javascript window.print()   
+- context menu in webview now handles also frames   
+- using own CA certificates database instead of system one (+ automatic updates)   
+- improved commandline options, possibility to use multiple options at once   
+- hiding new tab while moving tabs   
+- new project domain qupzilla.com   
+- using bigger icons in Linux default theme   
+- opens all bookmarks from folder on middle click   
+- Ctrl+Enter in locationbar now appends .com & start loading   
+- opening links in new tab now opens new tab next to current tab   
+- drag&drop site icon on bookmarks toolbar creates bookmark   
+- improved performance of deleting history entries -> moved into separate thread   
+- basic support for Mac OS X
+- fixed loading of local files from menu file -> open file...   
+- fixed showing rss feeds without title   
+- fixed searching on page when highlight is enabled + added shortcuts   
+- fixed Click2Flash plugin and enables it by default again   
+- fixed crash when closing WebInspector with QtWebKit 2.2   
+- fixed crash in Click2Flash plugin when element is not found   
+- fixed "hide tabs when there is only one tab" option   
+- fixed cookies loss when closing browser with private browsing   
+- fixed overflowing bookmarks toolbar when there is a lot of bookmarks   
+- fixed going to history items in history back/forward menu in new tab   
+- fixed showing custom rules in AdBlock   
+- fixed problem with downloading with right click -> download link   
+- fixed suggestions for google and youtube   
+
 ###v1.1.0
 - option to turn on XSS Auditing   
 - option to select all text in locationbar when clicking on it   
