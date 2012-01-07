@@ -45,7 +45,7 @@ You can also use a command line interface to interact with QupZilla.
               (or add tab with google.com if already running)
 
 ## Changelog
-Current version is 1.1.0, which is a first stable version. This version adds, among other things, Speed Dial.
+Current version is 1.1.5.
 QupZilla for Windows has been compiled with MSVC 2008.  
 
 
