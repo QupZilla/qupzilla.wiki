@@ -1,4 +1,4 @@
-# Creating themes
+# Themes
 You will need basic knowledge of using css styles. If you were designing html pages with css, then you will be just fine. To fully utilize Qt stylesheets, you will also need some basic C++ knowledge.  
 There are, although, some differencies between html stylesheets and Qt stylesheets.   
    
