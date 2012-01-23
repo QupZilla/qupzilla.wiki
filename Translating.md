@@ -45,6 +45,14 @@ These accelerators should be unique per menu.
 From the File Menu select the option Release as... and save your translation into a *.qm file. This file can be loaded by QupZilla.   
 You have to move it into the Translations path (in QupZilla: Menu Help -> Informations about application -> Paths -> Translations).
    
+## Other translations
+You can also translate Linux Desktop Launcher, Windows Installer and QupZilla Homepage (www.qupzilla.com).
+
+ - Linux Desktop Launcher [here](https://github.com/nowrep/QupZilla/blob/master/linux/applications/qupzilla.desktop)
+ - Windows Installer Translations [here](https://github.com/nowrep/QupZilla/blob/master/windows/languages.nsh)
+ - QupZilla Homepage Translations [here](https://github.com/nowrep/QupZilla/blob/master/translations/homepage/en_US.php)
+
+While Windows Installer and Homepage translations are not that important, I encourage you to translate Linux Desktop Launcher. After all, it is only 5 strings.
 
 ***
 
