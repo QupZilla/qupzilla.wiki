@@ -1,5 +1,12 @@
 # QupZilla
-![QupZilla Logo](https://github.com/nowrep/QupZilla/blob/master/src/data/icons/other/about.png?raw=true)  
+### Wiki Pages
+ * [[Translating]] - Information about translating into other languages
+ * [[Themes]] - Information about creating new themes
+ * [[Plugins]] - Information about creating plugins (still in development)
+ * [[Changelog]] - Short changelog (you can always see commit log for detailed log)
+ * [[FAQ]] - Frequently Asked Questions : Read before you open issue
+
+### About project
 QupZilla is a new, fast and secure open-source WWW browser. QupZilla is licensed under GPL version 3 or
  (at your option) any later version.  
 This project has been started mainly for educational reasons to learn Qt/C++ basics.  
@@ -8,7 +15,7 @@ From the basic idea of writing a simple web browser it grew up to an every day u
 
 QupZilla is developed and maintained by the project owner `David Rosca <nowrep@gmail.com>` with help from other contributors, mainly in graphics and translations to foreign languages.
 
-##QupZilla Features
+### Features
 With every version, QupZilla is trying to include new features. Currently QupZilla implements all standard web browser features. In addition to this, QupZilla provides a lot of interesting features like  
 
 
@@ -44,27 +51,13 @@ You can also use a command line interface to interact with QupZilla.
               will run QupZilla with google.com page
               (or add tab with google.com if already running)
 
-## Changelog
-Current version is 1.1.5.
-QupZilla for Windows has been compiled with MSVC 2008.  
-
-
-Read full [[Changelog]] here.
-
 ## Getting Involved
 If you want to contribute to QupZilla in any way, feel free to contact me at <nowrep@gmail.com> for information or just fork me :-)  
 
-
 At the moment, I will be happy to find someone who can:  
-
 
 + test QupZilla on MAC platform  
 + add new translations ([see](https://github.com/nowrep/QupZilla/wiki/Translating) for more information)  
 + add new themes ([see](https://github.com/nowrep/QupZilla/wiki/Themes) for more information)  
 + implement Windows7API Taskbar features  
 + and more...  
-
-
-### Writing Plugins
-QupZilla has its own API for Plugins.  
-Get more information about [[Plugins]]
