@@ -1,4 +1,4 @@
-# Translating QupZilla
+# Translating
 
 Translating QupZilla to other languages is very easy. You need only one application: Qt Linguist.   
    
