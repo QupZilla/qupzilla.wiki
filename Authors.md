@@ -1,0 +1,29 @@
+### Main developer
+ * [David Rosca](https://github.com/nowrep) `nowrep@gmail.com`
+
+### Contributors
+ * [Mladen Pejaković](https://github.com/pejakm)  `pejakm@gmail.com` - webview context menu improvements, speed dial tweaks
+ * [Bryan M Dunsmore](https://github.com/dunsmoreb) `dunsmoreb@gmail.com` - opening background tabs
+ * [Mariusz Fik](https://github.com/fisiu) `fisiu@opensuse.org` - fixed tab order in preferences dialog
+ * [Daniele Cocca](https://github.com/jmc-88) `jmc@chakra-project.org` - close tabs with middle click, initial work on speed dial
+ * Jan Rajnoha `honza.rajny@hotmail.com` - QupZilla icon
+
+### Translators
+ * [Jonathan Hooverman](https://github.com/JHooverman) `jonathan.hooverman@gmail.com` German
+ * Heimen Stoffels `vistausss@gmail.com` Dutch
+ * [Peter Vacula](https://github.com/Mikino89) `pvacula1989@gmail.com` Slovak
+ * Unink-Lio `unink4451@163.com` Chinese
+ * Federico Fabiani `federico.fabiani85@gmail.com` Italian
+ * Francesco Marinucci `framarinucci@gmail.com` Italian
+ * Jorge Sevilla `jsevi@ozu.es` Spanish
+ * [Michał Szymanowski](https://github.com/bubapl) `tylkobuba@gmail.com` Polish
+ * [Mariusz Fik](https://github.com/fisiu) `fisiu@opensuse.org` Polish
+ * Jérôme Giry `baikalink@hotmail.fr` French
+ * Nicolas Ourceau `lamessen@hotmail.fr` French
+ * [Vasilis Tsivikis](https://github.com/vasitsiv) `vasitsiv.dev@gmail.com` Greek
+ * Oleg Brezhnev `oleg-423@yandex.ru` Russian
+ * Sérgio Marques `smarquespt@gmail.com` Portuguese
+ * [Mladen Pejaković](https://github.com/pejakm) `pejakm@gmail.com` Serbian
+
+### Special thanks
+ * Radomir Orkac for purchasing COM/CZ/EU/NET/ORG domains
