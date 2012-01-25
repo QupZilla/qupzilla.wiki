@@ -5,4 +5,5 @@ Available pages:
  * [[Changelog]] - Short changelog
  * [[FAQ]] - Read before open issue
  * [[Authors]] - List of all contributors
+ * [[Contact]] - Get in touch with developers
  * [[Plugins]] - (still in development)
