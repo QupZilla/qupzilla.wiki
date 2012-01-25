@@ -1,4 +1,5 @@
 Available pages:
+
  * [[Translating]] - How to translate
  * [[Themes]] - How to create themes
  * [[Changelog]] - Short changelog
