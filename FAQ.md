@@ -54,7 +54,7 @@ If you are not using tarball for other Linux distributions, didn't you forget to
 ### How can I debug QupZilla in case of crash?
 I assume you are using Linux and have _gdb_ installed:    
 At first, you need to build QupZilla with debugging symbols. You will do it by adding `CONFIG += debug` into _src/src.pro_ file.   
-Then start debuggin session:
+Then start debugging session:
 
     gdb ./path/to/your/compiled/qupzilla
 
@@ -67,8 +67,8 @@ QupZilla now should be running. Make steps to reproduce crash and _gdb_ will inf
     backtrace
 
 and you have backtrace of the crash that you can paste into issue.   
-**Note:** Please remove `#` characters from your backtrace when you are pasting it into issue. Otherwise, you would reference issues with number following after `#` character.
-
+   
+**Note:** Please remove `#` characters from your backtrace when you are pasting it into issue. Otherwise, you would reference issues with number following after `#` character. The best way to send backtraces would be to upload them at [gist](https://gist.github.com)
    
 ### I have successfully compiled QupZilla on FreeBSD, but when I tried to run it, only blank window appeared.
 There is problem with raster graphics system on FreeBSD with (probably) NVIDIA drivers.   
