@@ -51,6 +51,13 @@ The exact path can be found directly from QupZilla: _Menu Help -> Informations a
 After restart, it should be ok now.   
 If you are not using tarball for other Linux distributions, didn't you forget to run make install?
 
+### How can I get command line output in Windows?
+You have to, obviously, run **qupzilla.exe** from command line. You will do it by following these steps:   
+
+ * Open Start -> Run -> type `cmd.exe` -> Enter
+ * Then you have to cd into directory where qupzilla.exe is. For example: `cd C:\\Program Files\QupZilla`
+ * To get output, you have to run `qupzilla.exe 1> output.txt 2>&1` and output will be then written into output.txt file
+
 ### How can I debug QupZilla in case of crash?
 I assume you are using Linux and have _gdb_ installed:    
 At first, you need to build QupZilla with debugging symbols. You will do it by adding `CONFIG += debug` into _src/src.pro_ file.   
@@ -68,7 +75,8 @@ QupZilla now should be running. Make steps to reproduce crash and _gdb_ will inf
 
 and you have backtrace of the crash that you can paste into issue.   
    
-**Note:** Please remove `#` characters from your backtrace when you are pasting it into issue. Otherwise, you would reference issues with number following after `#` character. The best way to send backtraces would be to upload them at [gist](https://gist.github.com)
+**Note:** Please remove `#` characters from your backtrace when you are pasting it into issue. Otherwise, you would reference issues with number following after `#` character.   
+The best way to send backtraces would be to upload them at [gist](https://gist.github.com)
    
 ### I have successfully compiled QupZilla on FreeBSD, but when I tried to run it, only blank window appeared.
 There is problem with raster graphics system on FreeBSD with (probably) NVIDIA drivers.   
