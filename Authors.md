@@ -7,12 +7,12 @@
  * [Mariusz Fik](https://github.com/fisiu) `fisiu@opensuse.org` - fixed tab order in preferences dialog
  * [Daniele Cocca](https://github.com/jmc-88) `jmc@chakra-project.org` - close tabs with middle click, initial work on speed dial
  * Jan Rajnoha `honza.rajny@hotmail.com` - QupZilla icon
+ * Sergio Cipolla `secipolla@gmail.com` - Small improvements in QupZilla icon
 
 ### Translators
  * [Jonathan Hooverman](https://github.com/JHooverman) `jonathan.hooverman@gmail.com` German
  * Heimen Stoffels `vistausss@gmail.com` Dutch
  * [Peter Vacula](https://github.com/Mikino89) `pvacula1989@gmail.com` Slovak
- * Unink-Lio `unink4451@163.com` Chinese
  * Federico Fabiani `federico.fabiani85@gmail.com` Italian
  * Francesco Marinucci `framarinucci@gmail.com` Italian
  * Jorge Sevilla `jsevi@ozu.es` Spanish
@@ -24,6 +24,8 @@
  * Oleg Brezhnev `oleg-423@yandex.ru` Russian
  * Sérgio Marques `smarquespt@gmail.com` Portuguese
  * [Mladen Pejaković](https://github.com/pejakm) `pejakm@gmail.com` Serbian
+ * Unink-Lio `unink4451@163.com` Chinese
+ * [Wu Cheng-Hong](https://github.com/stuarch) `stu2731652@gmail.com` Traditional Chinese
 
 ### Special thanks
  * Radomir Orkac for purchasing COM/CZ/EU/NET/ORG domains
