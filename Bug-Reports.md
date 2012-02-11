@@ -9,8 +9,11 @@ To identify your problem quickly, please briefly describe the procedure and step
 
 Example description:
 - Start QupZilla
+
 - Open link http://yourlink.xyz
+
 - Click on symbol ABC
+
 - QupZilla does not work as expected
 
 
