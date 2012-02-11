@@ -7,7 +7,7 @@ If neither works, please open an issue here and provide the following informatio
 ### **What steps will reproduce the problem?**
 To identify your problem quickly, please briefly describe the procedure and steps that will lead to your problem.
 
-Example description:
+_Example description:_
 
 1. Start QupZilla
 
@@ -21,7 +21,7 @@ Example description:
 ### **What is the expected output? What do you see instead?**
 Please let us know, what should happen when you perform the action described above.
 
-Example:
+_Example:_
 When clicking on ABC, a window DEF should open. But nothing happens.
 
 ### **What version of the product are you using? Which operating system?**
@@ -30,13 +30,20 @@ Please select Help -> About from QupZilla's menu and copy the content of the app
 
 ![About QupZilla](http://img560.imageshack.us/img560/868/screenshot30f6f9d8.png)
 
-Example:
+_Example:_
+
 Application version 1.1.5 (14c7c08c44)
+
 WebKit version 534.34
+
 © 2010-2012 David Rosca
+
 All rights reserved.
+
 Build time: Feb 11 2012 13:24:37 
+
 http://www.qupzilla.com
+
 Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.34 (KHTML, like Gecko) QupZilla/1.1.5 Safari/534.34
 
 Linux users are kindly asked to add the Qt version and the distribution used here.
@@ -44,7 +51,7 @@ Linux users are kindly asked to add the Qt version and the distribution used her
 ### **Please provide any additional information below.**
 
 What will help us also, if you run QupZilla in a terminal window and paste the output into the bug report.
-For this please refer to the [FAQ](https://github.com/nowrep/QupZilla/wiki/FAQ) and have a look at the topics
+For doing this please refer to the [FAQ](https://github.com/nowrep/QupZilla/wiki/FAQ) and have a look at the topics
 
 - How can I get command line output in Windows?
 
