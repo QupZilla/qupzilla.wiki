@@ -33,6 +33,7 @@ Please select Help -> About from QupZilla's menu and copy the content of the app
 _Example:_
 
 Application version 1.1.5 (14c7c08c44)
+
 WebKit version 534.34
 
 © 2010-2012 David Rosca
