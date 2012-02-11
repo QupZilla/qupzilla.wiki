@@ -13,13 +13,13 @@ Example description:
 3. Click on symbol ABC
 4. QupZilla does not work as expected.
 
-**What is the expected output? What do you see instead?**
+### **What is the expected output? What do you see instead?**
 Please let us know, what should happen when you perform the action described above.
 
 Example:
 When clicking on ABC, a window DEF should open. But nothing happens.
 
-**What version of the product are you using? Which operating system?**
+### **What version of the product are you using? Which operating system?**
 
 Please select Help -> About from QupZilla's menu and copy the content of the appearing dialogue into the bug report.
 
@@ -36,7 +36,7 @@ Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.34 (KHTML, like Gecko) QupZilla/1.
 
 Linux users are kindly asked to add the Qt version and the distribution used here.
 
-**Please provide any additional information below.**
+### **Please provide any additional information below.**
 
 What will help us also, if you run QupZilla in a terminal window and paste the output into the bug report.
 For this please refer to the [FAQ](https://github.com/nowrep/QupZilla/wiki/FAQ) and have a look at the topics
