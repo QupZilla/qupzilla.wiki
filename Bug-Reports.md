@@ -44,7 +44,7 @@ Linux users are kindly asked to add the Qt version and the distribution used her
 `
 ### **Please provide any additional information below.**
 
-What will help us also, if you run QupZilla in a terminal window and paste the output into the bug report.
+It will help us also, if you run QupZilla in a terminal window and paste the output into the bug report.
 For doing this please refer to the [FAQ](https://github.com/nowrep/QupZilla/wiki/FAQ) and have a look at the topics
 
 - How can I get command line output in Windows?
