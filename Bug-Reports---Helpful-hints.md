@@ -8,10 +8,10 @@ If neither works, please open an issue here and provide the following informatio
 To identify your problem quickly, please briefly describe the procedure and steps that will lead to your problem.
 
 Example description:
-1. 1. Start QupZilla
-1. 2. Open link http://yourlink.xyz
-1. 3. Click on symbol ABC
-1. 4. QupZilla does not work as expected.
+* 1. Start QupZilla
+* 2. Open link http://yourlink.xyz
+* 3. Click on symbol ABC
+* 4. QupZilla does not work as expected.
 
 
 ### **What is the expected output? What do you see instead?**
