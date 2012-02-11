@@ -4,7 +4,7 @@ Although QupZilla is considered to be stable, it might happen, that you experien
 
 If neither works, please open an issue here and provide the following information:
 
-# **What steps will reproduce the problem?**
+## # **What steps will reproduce the problem?**
 To identify your problem quickly, please briefly describe the procedure and steps that will lead to your problem.
 
 Example description:
