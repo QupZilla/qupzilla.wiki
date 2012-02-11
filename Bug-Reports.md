@@ -22,7 +22,7 @@ _Example description:_
 Please let us know, what should happen when you perform the action described above.
 
 _Example:_
-When clicking on ABC, a window DEF should open. But nothing happens.
+When clicking on symbol ABC, a window DEF should open. But nothing happens.
 
 ### **What version of the product are you using? Which operating system?**
 
@@ -33,7 +33,6 @@ Please select Help -> About from QupZilla's menu and copy the content of the app
 _Example:_
 
 Application version 1.1.5 (14c7c08c44)
-
 WebKit version 534.34
 
 © 2010-2012 David Rosca
