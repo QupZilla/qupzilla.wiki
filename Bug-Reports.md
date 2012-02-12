@@ -60,5 +60,5 @@ To give us an idea, whether your issue is related to QupZilla, Qt or QtWebkit yo
 [Windows](http://dl.dropbox.com/u/42835431/qttestbrowser_win.zip)
 
 [Linux Sources + 64 Bit Version](http://dl.dropbox.com/u/42835431/qtestbrowser.tar.gz)
-
+### 
 Our goal is to continuously improve QupZilla and of course give support to solve your issue quickly. The more and detailed information you provide the more quickly we are able to identify and solve your issue. Thank you for your cooperation.
