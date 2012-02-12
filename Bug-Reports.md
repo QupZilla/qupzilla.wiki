@@ -2,7 +2,7 @@ First let me thank you for downloading and trying QupZilla!
 
 Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check two things first, before you open an issue:
 
-1. Have a look at the [FAQ](https://github.com/nowrep/QupZilla/wiki/FAQ) first, if your issue is described and provides you with a proper solution.
+1. Have a look at the [FAQ](https://github.com/nowrep/QupZilla/wiki/FAQ), if your issue is described and provides you with a proper solution.
 
 2. Search within the already filed [issues](https://github.com/nowrep/QupZilla/issues), if your problem is listed and will help you to solve it.
 
