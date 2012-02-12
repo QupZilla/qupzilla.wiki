@@ -30,7 +30,7 @@ When clicking on symbol ABC, a window DEF should open. But nothing happens.
 
 ### **What version of the application are you using? Which operating system?**
 
-Please select Help -> About from QupZilla's menu and copy the content of the appearing dialogue into the bug report.
+Please select Help -> Information about application from QupZilla's menu or simply press <F1> and copy the content of the appearing dialogue into the bug report.
 
 ![About QupZilla](http://img560.imageshack.us/img560/868/screenshot30f6f9d8.png)
 
