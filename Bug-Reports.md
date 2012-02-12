@@ -55,9 +55,10 @@ For doing this please refer to the [FAQ](https://github.com/nowrep/QupZilla/wiki
 
 - How can I debug QupZilla in case of crash?
 
-To give us an idea, whether your issue is related to QupZilla, Qt or QtWebkit you might try to reproduce it with the QtTestbrowser. Please download the appropriate version:
+To give us an idea, whether your issue is related to QupZilla, Qt or QtWebkit you might try to reproduce it with the QtTestBrowser. Please download the appropriate version:
 
 [Windows](http://dl.dropbox.com/u/42835431/qttestbrowser_win.zip)
 
 [Linux Sources + 64 Bit Version](http://dl.dropbox.com/u/42835431/qtestbrowser.tar.gz)
 
+Our goal is to continuously improve QupZilla and of course give support to solve your issue quickly. The more and detailed information you provide the more quickly we are able to identify and solve your issue. Thank you for your cooperation.
