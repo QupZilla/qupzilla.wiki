@@ -1,8 +1,12 @@
 First let me thank you for downloading and trying QupZilla!
 
-Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. In this case please check the [FAQ](https://github.com/nowrep/QupZilla/wiki/FAQ) first, if your issue is described here and provides you with a proper solution. We kindly ask you to search in the existing issues at [github](https://github.com/nowrep/QupZilla/issues) as well, if your problem is listed here and will help you to solve it.
+Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check two things first, before you open an issue:
 
-If neither works, please open an issue here and provide the following information:
+1. Have a look at the [FAQ](https://github.com/nowrep/QupZilla/wiki/FAQ) first, if your issue is described and provides you with a proper solution.
+
+2. Search within the already filed [issues](https://github.com/nowrep/QupZilla/issues), if your problem is listed and will help you to solve it.
+
+If neither works, please open an issue [here](https://github.com/nowrep/QupZilla/issues) and provide the following information:
 
 ### **What steps will reproduce the problem?**
 To identify your problem quickly, please briefly describe the procedure and steps that will lead to your problem.
