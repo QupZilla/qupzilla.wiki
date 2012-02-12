@@ -61,6 +61,8 @@ To give us an idea, whether your issue is related to QupZilla, Qt or QtWebkit yo
 
 [Linux Sources + 64 Bit Version](http://dl.dropbox.com/u/42835431/qtestbrowser.tar.gz)
 
+Run the QtTestBrowser and follow the steps you have described above and let us know, if you are able to reproduce your issue with it - or not.
+
 ***
 
 Our goal is to continuously improve QupZilla and of course give support to solve your issue quickly. The more and detailed information you provide the more quickly we are able to identify and solve your issue. Thank you for your cooperation.
