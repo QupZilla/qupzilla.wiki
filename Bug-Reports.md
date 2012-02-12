@@ -4,7 +4,7 @@ Although QupZilla is considered to be stable, it might happen, that you experien
 
 1. Have a look at the [FAQ](https://github.com/nowrep/QupZilla/wiki/FAQ), if your issue is described and provides you with a proper solution.
 
-2. Search within the already filed [issues](https://github.com/nowrep/QupZilla/issues), if your problem is listed and will help you to solve it.
+2. Search within the already filed [issues](https://github.com/nowrep/QupZilla/issues) for the same or a similar issue and a solution respectively.
 
 If neither works, please open an issue [here](https://github.com/nowrep/QupZilla/issues) and provide the following information:
 
@@ -61,7 +61,7 @@ To give us an idea, whether your issue is related to QupZilla, Qt or QtWebkit yo
 
 [Linux Sources + 64 Bit Version](http://dl.dropbox.com/u/42835431/qtestbrowser.tar.gz)
 
-Run the QtTestBrowser and follow the steps you have described above and let us know, if you are able to reproduce your issue with it - or not.
+Run the QtTestBrowser, follow the steps you have described above and let us know, if you are able to reproduce your issue with it - or not.
 
 ***
 
