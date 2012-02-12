@@ -33,16 +33,13 @@ When clicking on symbol ABC, a window DEF should open. But nothing happens.
 Please select Help -> Information about application from QupZilla's menu or simply press F1 and copy the content of the appearing dialogue into the bug report.
 
 ![Information about application](http://img35.imageshack.us/img35/47/screenshot0f39aeef.png)
-![About QupZilla](http://img560.imageshack.us/img560/868/screenshot30f6f9d8.png)
 
 _Example:_
 
-    Application version 1.1.5 (14c7c08c44)
+    Version 1.1.5 (14c7c08c44)
     WebKit version 534.34
-    © 2010-2012 David Rosca
-    All rights reserved.
     Build time: Feb 11 2012 13:24:37 
-    http://www.qupzilla.com
+    Platform: Linux
     Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.34 (KHTML, like Gecko) QupZilla/1.1.5 Safari/534.34
     
 Linux users are kindly asked to add the Qt version and the distribution used here.
