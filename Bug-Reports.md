@@ -30,7 +30,7 @@ When clicking on symbol ABC, a window DEF should open. But nothing happens.
 
 ### **What version of the application are you using? Which operating system?**
 
-Please select Help -> Information about application from QupZilla's menu or simply press F1 and copy the content of the appearing dialogue into the bug report.
+Please select Help -> Information about application from QupZilla's menu or simply press F1 and copy the content of the appearing page into the bug report.
 
 ![Information about application](http://img35.imageshack.us/img35/47/screenshot0f39aeef.png)
 
@@ -42,7 +42,9 @@ _Example:_
     Platform: Linux
     Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.34 (KHTML, like Gecko) QupZilla/1.1.5 Safari/534.34
     
-Linux users are kindly asked to add the Qt version and the distribution used here.
+Linux users are kindly asked to add the Qt version and the distribution used here. The Qt version can be easily found by selecting Help -> About Qt from QupZilla's menu.
+
+![About Qt](http://img440.imageshack.us/img440/8601/screenshot68b3e167.png)
 `
 ### **Please provide any additional information below.**
 
