@@ -1,5 +1,52 @@
 ##QupZilla 1.x.x versions
-###v1.1.5
+###v1.1.8 (14 February 2012)
+- added Swedish, Serbian and Traditional Chinese translation
+- added option to set Minimum font size in web pages
+- added option to edit bookmark from bookmarks toolbar context menu
+- added option to enable/disable HTML5 local storage (and to clear it)
+- added option not to send Referer header to servers
+- added option to use external download manager
+- added option to add/remove page in speed dial from bookmark star icon
+- added option to import/export passwords into xml file
+- added option to change user agent
+- added global shortcuts for loading sites in speed dial (Ctrl+1,2,...9)
+- added global shortcuts for switch to tabs (Alt+1,2,3...9)
+- added possibility to create new rss feeds in rss manager
+- added alt+left/right click shortcuts to navigate in page history
+- restoring / saving pinned tabs only on first window
+- Paste & Go option in locationbar and websearchbar
+- support for JavaScript Popup windows
+- improved History menu -> added Most visited menu here
+- don't saving icons in private mode
+- improved and refactored context menu on page
+- little improvements in speed dial
+- using global QSettings object, should save some writed to disk
+- remember last folder when saving new bookmarks
+- disabling adblock on local schemes
+- showing size of file going to be downloaded
+- improved browser responsibility when loading a lot of cookies/history
+- possibility to change background in Speed Dial
+- possibility to change number of dials in row in Speed Dial
+- possibility to change maximum number of dials in a row in Speed Dial
+- using QImages to store icons in database now - older icons won't work!
+- fixed showing file type when download file
+- fixed saving usernames with spaces in password manager
+- fixed loading of some rss feeds
+- fixed loading incomplete urls in speed dial
+- fixed all crashes/issues with web inspector
+- fixed memory leak when canceling download
+- fixed open new tab after active option
+- fixed saving of sidebar width
+- fixed occasional fails to restore session
+- fixed occasional crash when closing tabs/windows
+- fixed wrong tab focus order
+- fixed loss of speed dial settings
+- fixed cancelled downloads now no longer leak memory
+- fixed showing of "Are you sure to close x tabs?" question
+- fixed searching strings with special characters
+- fixed sending report in Report Bug page
+
+###v1.1.5 (7 January 2012)
 - added Portuguese, French, Greek translation   
 - support for loading long locale named qt translations, allowing multiple translations for one language (more dialects)   
 - support for printing page through javascript window.print()   
@@ -29,7 +76,7 @@
 - fixed problem with downloading with right click -> download link   
 - fixed suggestions for google and youtube   
 
-###v1.1.0
+###v1.1.0 (14 December 2011)
 - option to turn on XSS Auditing   
 - option to select all text in locationbar when clicking on it   
 - added Speed Dial   
@@ -46,7 +93,7 @@
 - fixed: loading of user defined stylesheet   
 - fixed: saving of user defined fonts   
 
-###v1.0.0 stable
+###v1.0.0 stable (9 November 2011)
 - possibility to place folders on bookmarks toolbar   
 - password manager has now all passwords hidden by default   
 - added a lot of keyboard shortcuts   
