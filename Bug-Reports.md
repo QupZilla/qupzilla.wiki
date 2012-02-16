@@ -51,7 +51,6 @@ Linux users are kindly asked to add the Qt version and the distribution used her
 
 ![About Qt](http://img440.imageshack.us/img440/8601/screenshot68b3e167.png)
 
-`
 ### **Please provide any additional information below.**
 
 It will help us also, if you run QupZilla in a terminal window and paste the output into the bug report.
