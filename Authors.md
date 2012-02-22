@@ -19,13 +19,15 @@
  * [Michał Szymanowski](https://github.com/bubapl) `tylkobuba@gmail.com` Polish
  * [Mariusz Fik](https://github.com/fisiu) `fisiu@opensuse.org` Polish
  * Jérôme Giry `baikalink@hotmail.fr` French
- * Nicolas Ourceau `lamessen@hotmail.fr` French
+ * [Nicolas Ourceau](https://github.com/Lamessen) `lamessen@hotmail.fr` French
  * [Vasilis Tsivikis](https://github.com/vasitsiv) `vasitsiv.dev@gmail.com` Greek
  * Oleg Brezhnev `oleg-423@yandex.ru` Russian
- * Sérgio Marques `smarquespt@gmail.com` Portuguese
+ * [Sérgio Marques](https://github.com/smarquespt) `smarquespt@gmail.com` Portuguese
+ * Alexandre Carvalho `alexandre05@live.com` Brazilian Portuguese
  * [Mladen Pejaković](https://github.com/pejakm) `pejakm@gmail.com` Serbian
  * Unink-Lio `unink4451@163.com` Chinese
  * [Wu Cheng-Hong](https://github.com/stuarch) `stu2731652@gmail.com` Traditional Chinese
+ * [Widya Walesa](https://github.com/w41l) `walecha99@gmail.com` Indonesian
 
 ### Special thanks
  * Radomir Orkac for purchasing COM/CZ/EU/NET/ORG domains
