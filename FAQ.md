@@ -1,5 +1,5 @@
 ### I have been told to look for a file in my profile directory. So where are all my profile data stored?
-Please select the menu entry _Help -> Information about application_ and then scroll to the Paths section.
+Please select the menu entry _Help -> Configuration Information_ and then scroll to the Paths section.
 
 ### I have bookmarked a page, the star icon is shining, but I cannot see the bookmark in the Menu or in the bookmark panel. 
 When you add a bookmark from the star icon, it is automatically added to _unsorted bookmarks_ folder.   
@@ -44,6 +44,12 @@ and append to next line this: _UserAgent=YourUserAgent version 0.1.2.3 /Linux_ .
 
 Of course, change _YourUserAgent version 0.1.2.3 /Linux_ to your desired User Agent.
 
+Starting with QupZilla version 1.1.8 you will be able to change the user agent in the preferences:
+
+![Change user agent](http://img705.imageshack.us/img705/797/screenshot504e8f0a.png)
+
+All users are encouraged to update QupZilla to the latest version available.
+
 ### I have started QupZilla, but it looks very very different from screenshots (very ugly!).
 You have probably downloaded tarball for other Linux distributions and executed QupZilla from it.   
 You need to move files from `/usr/share/qupzilla` directory in tarball to (probably) `/usr/share/qupzilla` directory in your system.   
@@ -60,7 +66,7 @@ You have to, obviously, run **qupzilla.exe** from command line. You will do it b
 
 ### How can I debug QupZilla in case of crash?
 I assume you are using Linux and have _gdb_ installed:    
-At first, you need to build QupZilla with debugging symbols. You will do it by adding `CONFIG += debug` into _src/src.pro_ file.   
+At first, you need to build QupZilla with debugging symbols. You will do it by adding `CONFIG += debug` into _src/defines.pri_ file.   
 Then start debugging session:
 
     gdb ./path/to/your/compiled/qupzilla
