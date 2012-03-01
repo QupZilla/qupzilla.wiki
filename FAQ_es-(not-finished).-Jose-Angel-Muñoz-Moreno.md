@@ -1,3 +1,4 @@
+
 **Tengo que buscar un archivo en la carpeta de mi perfil. ¿Dónde está guardada toda la información de mi perfil?**
 PONER PUNTOS
 Selecciona ayuda->Información acerca de la aplicación. Tienes toda la información en Rutas
@@ -15,7 +16,9 @@ Primero, comprueba que tienes instalado el plugin Qt SQLite. En Debian, este paq
 QSqlQuery::value: not positioned on a valid record   
 QSqlQuery::value: not positioned on a valid record
 
-entonces parece que tu base de datos de tu perfil está rota. Puedes comprobarlo con algunos visores de SQLite. Si tu base de datos está vacia,  puedes recuperarla creando un nuevo perfil. Si esto no funciona, por favor abre un nuevo problema(issue)
+entonces parece que tu base de datos de tu perfil está rota. Puedes comprobarlo con algunos visores de SQLite. Si tu base de datos está vacia,  puedes recuperarla creando un nuevo perfil. Si esto no funciona, por favor abre un nuevo problema(issue).
+
+**Qupzilla está usando mucho % de mi CPU.¿Qué puedo hacer?**
 
 
 
