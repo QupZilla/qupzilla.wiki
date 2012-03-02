@@ -1,4 +1,3 @@
-
 **Tengo que buscar un archivo en la carpeta de mi perfil. ¿Dónde está guardada toda la información de mi perfil?**
 PONER PUNTOS
 Selecciona ayuda->Información acerca de la aplicación. Tienes toda la información en Rutas
@@ -13,13 +12,47 @@ Puedes mover el marcador a otra carpeta desde la estrella o desde la biblioteca
 
 Primero, comprueba que tienes instalado el plugin Qt SQLite. En Debian, este paquete se llama libqt4-sql-sqlite.Si lo tienes instalado y aún sigues teniendo este problema, ejecuta Qupzilla desde la terminal y mira la salida(output). Si contiene algo así:
 
-QSqlQuery::value: not positioned on a valid record   
-QSqlQuery::value: not positioned on a valid record
+       QSqlQuery::value: not positioned on a valid record   
+       QSqlQuery::value: not positioned on a valid record
 
 entonces parece que tu base de datos de tu perfil está rota. Puedes comprobarlo con algunos visores de SQLite. Si tu base de datos está vacia,  puedes recuperarla creando un nuevo perfil. Si esto no funciona, por favor abre un nuevo problema(issue).
 
 **Qupzilla está usando mucho % de mi CPU.¿Qué puedo hacer?**
 
+Este problema suele estar causado por algún contenido flash ejecutándose en la página(normalmente un anuncio mal codificado).Tienes tres opciones para solucionar esto:
+
+ * Desactiva completamente Flash en Preferencias -> Navegación -> Configuración Web ->Permitir plugins
+
+ * Utiliza Click to Flash plugin en Preferencias ->Plugins ->Webkit plugins ->Permitir Click to Flash plugin. Tendrás que activar cada contenido flash de cada página manualmente
+
+ * Utiliza AdBlock para filtrar anuncios en  -> Herramientas ->Bloqueador de publicidad. Si tu lista está vacia,actualízala pulsando Actualizar EasyList
+
+
+**He oído que Qupzilla puede importar marcadores de otros navegadores, pero no puedo encontrar esa herramienta**
+
+Esta herramienta se ha añadido en la versión 1.0.0-rc1. Si estás usando una versión más antigua,por favor actualiza descargando paquetes de instalación desde Github o desde tu repertorio. Entonces encontrarás la opción de importar marcadores en ->Archivo ->Importar marcadores. El asistente te guiará por los distintos pasos.
+
+**La página xyz ofrece menos funciones en Qupzilla que en otro navegador. ¿Puedo cambiar el agente de usuario? **
+
+Puedes cambiar el agente de usuario, pero no es posible desde Preferencias.
+Necesitas editar el archivo settings.ini en la carpeta de tu perfil. Ábrelo desde un editor de texto y encuentra esta línea:
+
+    [Web-Browser-Settings]
+
+Añade después esto: UserAgent=YourUserAgent version 0.1.2.3 /Linux. Quedará esto:
+
+    [Web-Browser-Settings]
+    UserAgent=YourUserAgent version 0.1.2.3 /Linux
+    allowFlash=true
+    ...
+
+Por supuesto, puedes cambiar YourUserAgent version 0.1.2.3 /Linux por el agente que prefieras.
+
+
+
+
+
+ 
 
 
 
