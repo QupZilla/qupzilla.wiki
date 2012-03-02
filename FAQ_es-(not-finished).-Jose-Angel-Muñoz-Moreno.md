@@ -32,7 +32,7 @@ Este problema suele estar causado por algún contenido flash ejecutándose en la
 
 Esta herramienta se ha añadido en la versión 1.0.0-rc1. Si estás usando una versión más antigua,por favor actualiza descargando paquetes de instalación desde Github o desde tu repertorio. Entonces encontrarás la opción de importar marcadores en ->Archivo ->Importar marcadores. El asistente te guiará por los distintos pasos.
 
-**La página xyz ofrece menos funciones en Qupzilla que en otro navegador. ¿Puedo cambiar el agente de usuario? **
+**La página xyz ofrece menos funciones en Qupzilla que en otro navegador. ¿Puedo cambiar el agente de usuario?**
 
 Puedes cambiar el agente de usuario, pero no es posible desde Preferencias.
 Necesitas editar el archivo settings.ini en la carpeta de tu perfil. Ábrelo desde un editor de texto y encuentra esta línea:
@@ -52,5 +52,34 @@ Con la versión 1.1.8, serás capaz de cambiar el agente de ususario en
  Preferencias->Otros->Cambiar la identificación del navegador.
 
 Animamos a todos los usuarios a actualizar Qupzilla a la última versión disponible
+
+**He abierto Qupzilla, pero es muy diferente de los pantallazos (muy feo)**
+
+Es probable que hayas descargado tarball de otra distribución de Linux y hayas ejecutado Qupzilla desde él.
+Necesitas mover archivos de    /usr/share/qupzilla a  /usr/share/qupzilla en tu sistema.
+Para encontrar la ruta: Ayuda->Información acerca de la aplicación->Rutas->Datos
+Después de reiniciarlo, debería estar bien.
+
+**¿Cómo puedo obtener el comando de la línea de salida (output) en Windows?**
+
+Tienes que, obviamente, ejecutar qupzilla.exe en una línea de comando. Puedes hacerlo siguiendo estos pasos:
+
+  * Abre Inicio->Ejecutar-> escribe  cmd.exe  -> Enter
+
+  * Ahora tienes que entrar en el directorio donde está qupzilla.exe. Por ejemplo:    cd C:\\Program Files\QupZilla
+
+  * Para obtener la salida, tienes que ejecutar  qupzilla.exe 1> output.txt 2>&1 y la salida estará escrita en el archivo         
+     de output.txt
+
+**¿Cómo puedo depurar Qupzilla en caso de bloqueo?**
+
+Asumo que estás usando Linux y tienes instalado gdb:
+Primero, necesitas construir Qupzilla con símbolos depuradores. Se hace añadiendo  CONFIG += debug   en el archivo src/defines.pri.  Entonces empieza la sesión:
+
+      gdb ./path/to/your/compiled/qupzilla
+
+
+
+
 
 
