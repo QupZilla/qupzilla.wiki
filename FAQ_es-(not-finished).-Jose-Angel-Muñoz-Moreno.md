@@ -78,6 +78,21 @@ Primero, necesitas construir Qupzilla con símbolos depuradores. Se hace añadie
 
       gdb ./path/to/your/compiled/qupzilla
 
+Entrarás en la consola de gdb. Escribe:
+
+      start
+
+Qupzilla debería estar ejecutándose. Sigue los pasos para reproducir el bloqueo y gdb te informará sobre esto. Ahora escribe
+
+      backtrace
+
+y ahora tienes el "backtrace" del bloqueo que puedes pegar en el problema(issue)
+Nota: Por favor, borra  caracteres # de tu "backtrace" cuando lo estés pegando en el problema. 
+La mejor manera de enviar backtraces es subirlos a https://gist.github.com/.
+
+
+
+
 
 
 
