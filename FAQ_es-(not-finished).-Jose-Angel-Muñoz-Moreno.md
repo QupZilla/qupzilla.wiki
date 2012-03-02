@@ -48,7 +48,9 @@ Añade después esto: UserAgent=YourUserAgent version 0.1.2.3 /Linux. Quedará e
 
 Por supuesto, puedes cambiar YourUserAgent version 0.1.2.3 /Linux por el agente que prefieras.
 
-Con la versión 1.1.8, serás capaz de cambiar el agente de ususario en Preferencias->Otros->Cambiar la identificación del navegador.
+Con la versión 1.1.8, serás capaz de cambiar el agente de ususario en 
+ Preferencias->Otros->Cambiar la identificación del navegador.
+
 Animamos a todos los usuarios a actualizar Qupzilla a la última versión disponible
 
 
