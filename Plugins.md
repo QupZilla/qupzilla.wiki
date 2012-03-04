@@ -12,10 +12,7 @@ After that, you have to unpack the headers to some folder and add this folder to
 Thats all and you are ready to write your first plugin :-)
 
 ## Examples
-In this example we will show how to write your QupZilla plugin.  
-
-
-* [[Tutorial: HelloWorld]] - your first plugin  
+*Plugin API is now being refactored and first version will be available with 1.1.8 version.*
 
 ***  
 Go back to [[Home]] page
