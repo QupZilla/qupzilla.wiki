@@ -1,4 +1,4 @@
-**Tengo que buscar un archivo en la carpeta de mi perfil. ¿Dónde está guardada toda la información de mi perfil?**.
+**Tengo que buscar un archivo en la carpeta de mi perfil. ¿Dónde está guardada toda la información de mi perfil?**
 
 
 Selecciona ayuda->Información acerca de la aplicación. Tienes toda la información en Rutas.
@@ -9,7 +9,7 @@ Cuando añades un marcador desde el icono de la estrella, es automáticamente a�
 Encontrarás los marcadores sin clasificar en la biblioteca (Ctrl+Shift+O).
 Puedes mover el marcador a otra carpeta desde la estrella o desde la biblioteca.
 
-**No puedo guardar ningún marcador y mi historial está vacio. ¿Qué puedo hacer?**.
+**No puedo guardar ningún marcador y mi historial está vacio. ¿Qué puedo hacer?**
 
 Primero, comprueba que tienes instalado el plugin Qt SQLite. En Debian, este paquete se llama libqt4-sql-sqlite.Si lo tienes instalado y aún sigues teniendo este problema, ejecuta Qupzilla desde la terminal y mira la salida(output). Si contiene algo así:
 
@@ -18,7 +18,7 @@ Primero, comprueba que tienes instalado el plugin Qt SQLite. En Debian, este paq
 
 entonces parece que tu base de datos de tu perfil está rota. Puedes comprobarlo con algunos visores de SQLite. Si tu base de datos está vacia,  puedes recuperarla creando un nuevo perfil. Si esto no funciona, por favor abre un nuevo problema(issue).
 
-**Qupzilla está usando mucho % de mi CPU.¿Qué puedo hacer?**.
+**Qupzilla está usando mucho % de mi CPU.¿Qué puedo hacer?**
 
 Este problema suele estar causado por algún contenido flash ejecutándose en la página(normalmente un anuncio mal codificado).Tienes tres opciones para solucionar esto:
 
@@ -33,7 +33,7 @@ Este problema suele estar causado por algún contenido flash ejecutándose en la
 
 Esta herramienta se ha añadido en la versión 1.0.0-rc1. Si estás usando una versión más antigua,por favor actualiza descargando paquetes de instalación desde Github o desde tu repertorio. Entonces encontrarás la opción de importar marcadores en ->Archivo ->Importar marcadores. El asistente te guiará por los distintos pasos.
 
-**La página xyz ofrece menos funciones en Qupzilla que en otro navegador. ¿Puedo cambiar el agente de usuario?**.
+**La página xyz ofrece menos funciones en Qupzilla que en otro navegador. ¿Puedo cambiar el agente de usuario?**
 
 Puedes cambiar el agente de usuario, pero no es posible desde Preferencias.
 Necesitas editar el archivo settings.ini en la carpeta de tu perfil. Ábrelo desde un editor de texto y encuentra esta línea:
@@ -61,7 +61,7 @@ Necesitas mover archivos de    /usr/share/qupzilla a  /usr/share/qupzilla en tu 
 Para encontrar la ruta: Ayuda->Información acerca de la aplicación->Rutas->Datos.
 Después de reiniciarlo, debería estar bien.
 
-**¿Cómo puedo obtener el comando de la línea de salida (output) en Windows?**.
+**¿Cómo puedo obtener el comando de la línea de salida (output) en Windows?**
 
 Tienes que, obviamente, ejecutar qupzilla.exe en una línea de comando. Puedes hacerlo siguiendo estos pasos:
 
@@ -72,7 +72,7 @@ Tienes que, obviamente, ejecutar qupzilla.exe en una línea de comando. Puedes h
   * Para obtener la salida, tienes que ejecutar  qupzilla.exe 1> output.txt 2>&1 y la salida estará escrita en el archivo         
      de output.txt
 
-**¿Cómo puedo depurar Qupzilla en caso de bloqueo?**.
+**¿Cómo puedo depurar Qupzilla en caso de bloqueo?**
 
 Asumo que estás usando Linux y tienes instalado gdb:
 Primero, necesitas construir Qupzilla con símbolos depuradores. Se hace añadiendo  CONFIG += debug   en el archivo src/defines.pri.  Entonces empieza la sesión:
