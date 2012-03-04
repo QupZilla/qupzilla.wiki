@@ -69,8 +69,7 @@ Tienes que, obviamente, ejecutar qupzilla.exe en una línea de comando. Puedes h
 
   * Ahora tienes que entrar en el directorio donde está qupzilla.exe. Por ejemplo:    cd C:\\Program Files\QupZilla.
 
-  * Para obtener la salida, tienes que ejecutar  qupzilla.exe 1> output.txt 2>&1 y la salida estará escrita en el archivo         
-     de output.txt
+  * Para obtener la salida, tienes que ejecutar  qupzilla.exe 1> output.txt 2>&1 y la salida estará escrita en el archivo        de output.txt
 
 **¿Cómo puedo depurar Qupzilla en caso de bloqueo?**
 
