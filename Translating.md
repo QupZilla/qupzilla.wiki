@@ -46,11 +46,14 @@ From the File Menu select the option Release as... and save your translation int
 You have to move it into the Translations path (in QupZilla: Menu Help -> Informations about application -> Paths -> Translations).
    
 ## Other translations
-You can also translate Linux Desktop Launcher, Windows Installer and QupZilla Homepage (www.qupzilla.com).
+You can also translate Plugins, Linux Desktop Launcher, Windows Installer and QupZilla Homepage (www.qupzilla.com).
 
+ - Plugins [here](https://github.com/nowrep/QupZilla/tree/master/src/plugins) - translation files *.ts can be found under translations folder in every plugin
  - Linux Desktop Launcher [here](https://github.com/nowrep/QupZilla/blob/master/linux/applications/qupzilla.desktop)
  - Windows Installer Translations [here](https://github.com/nowrep/QupZilla/blob/master/windows/languages.nsh)
  - QupZilla Homepage Translations [here](https://github.com/nowrep/QupZilla/blob/master/translations/homepage/en_US.php)
+
+When translating plugins, there won't be any _empty.ts_ file, so you have to copy one of already created .ts files, rename it to match your language and translate it.
 
 While Windows Installer and Homepage translations are not that important, I encourage you to translate Linux Desktop Launcher. After all, it is only 5 strings.
 
