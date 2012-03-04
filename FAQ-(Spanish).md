@@ -1,4 +1,5 @@
 **Tengo que buscar un archivo en la carpeta de mi perfil. ¿Dónde está guardada toda la información de mi perfil?**
+
 PONER PUNTOS
 Selecciona ayuda->Información acerca de la aplicación. Tienes toda la información en Rutas
 
