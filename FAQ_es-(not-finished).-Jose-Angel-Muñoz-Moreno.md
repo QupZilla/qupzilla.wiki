@@ -91,8 +91,33 @@ y ahora tienes el "backtrace" del bloqueo que puedes pegar en el problema(issue)
 Nota: Por favor, borra  caracteres # de tu "backtrace" cuando lo estés pegando en el problema. 
 La mejor manera de enviar backtraces es subirlos a https://gist.github.com/.
 
-**He conseguido**
+**He conseguido compilar Qupzilla en FreeBSD, pero cuando intento ejecutarlo, solo me aparece una ventana negra**
 
+Hay un problema con los gráficos del sistema en FreeBSD con (probablemente) controladores de NVDIA. Puedes evitarlo ejecutando Qupzilla con los gráficos nativos del sistema:
+
+       qupzilla -graphicssystem native
+
+Pero ejecutarlo con estos gráficos es muy lento. Para solucionarlo, tienes que establecer 3 sysctls:
+
+       kern.ipc.shmmax=67108864
+       kern.ipc.shmall=32768
+       kern.ipc.shm_allow_removed=1
+
+Puedes hacerlo de dos formas:
+
+  * poniéndolos en  etc/sysctl.conf  y ejecutando   /etc/rc.d/sysctl restart
+
+  * estableciéndolos manualmente con:
+
+
+          sysctl kern.ipc.shmmax=67108864
+          sysctl kern.ipc.shmall=32768
+          sysctl kern.ipc.shm_allow_removed=1
+
+
+        
+
+      
 
 
 
