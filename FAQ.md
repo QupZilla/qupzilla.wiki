@@ -1,3 +1,5 @@
+Page translations: [[FAQ (Spanish)]]
+***
 ### I have been told to look for a file in my profile directory. So where are all my profile data stored?
 Please select the menu entry _Help -> Configuration Information_ and then scroll to the Paths section.
 
@@ -108,3 +110,7 @@ sysctl kern.ipc.shmmax=67108864
 sysctl kern.ipc.shmall=32768
 sysctl kern.ipc.shm_allow_removed=1
 ```
+
+***
+
+***
