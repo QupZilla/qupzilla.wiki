@@ -1,6 +1,6 @@
 ### Get help
  * send e-mail to **David Rosca** at `nowrep@gmail.com`
- * send GitHub private message to [nowrep](https://github.com/nowrep) 
+ * if you prefer Jabber/XMPP `nowrep@jabbim.cz`
  * open an [Issue](https://github.com/nowrep/QupZilla/issues/new) at GitHub Issue Tracker
 
 ### IRC channel
