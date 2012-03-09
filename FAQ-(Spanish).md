@@ -49,6 +49,8 @@ Añade después esto: UserAgent=YourUserAgent version 0.1.2.3 /Linux. Quedará e
 
 Por supuesto, puedes cambiar YourUserAgent version 0.1.2.3 /Linux por el agente que prefieras.
 
+![Change user agent](http://img705.imageshack.us/img705/797/screenshot504e8f0a.png)
+
 Con la versión 1.1.8, serás capaz de cambiar el agente de usuario en 
  Preferencias->Otros->Cambiar la identificación del navegador.
 
@@ -89,7 +91,7 @@ Qupzilla debería estar ejecutándose. Sigue los pasos para reproducir el bloque
 y ahora tienes el "backtrace" del bloqueo que puedes pegar en el problema(issue).
 
 Nota: Por favor, borra  caracteres # de tu "backtrace" cuando lo estés pegando en el problema. 
-La mejor manera de enviar backtraces es subirlos a https://gist.github.com/.
+La mejor manera de enviar backtraces es subirlos a [gist](https://gist.github.com)
 
 **He conseguido compilar Qupzilla en FreeBSD, pero cuando intento ejecutarlo, solo me aparece una ventana negra**.
 
