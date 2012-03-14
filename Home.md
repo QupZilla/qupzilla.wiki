@@ -28,18 +28,18 @@ You can also use a command line interface to interact with QupZilla.
     Usage: qupzilla [options] URL
 
     QupZilla options:
-      -h or --help                    print this message 
-      -a or --authors                 print QupZilla authors 
-      -v or --version                 print QupZilla version 
+      -h or --help                            print this message 
+      -a or --authors                         print QupZilla authors 
+      -v or --version                         print QupZilla version 
 
-      -p or --profile=PROFILE         start with specified profile 
-      -np or --no-plugins             start without plugins 
+      -p=PROFILE or --profile=PROFILE         start with specified profile 
+      -ne or --no-extensions                  start without extensions 
 
     Options to control running QupZilla:
-      -nt or --new-tab               open new tab
-      -nw or --new-window            open new window
-      -pb or --private-browsing      start private browsing
-      -dm or --download-manager      show download manager
+      -nt or --new-tab                        open new tab
+      -nw or --new-window                     open new window
+      -pb or --private-browsing               start private browsing
+      -dm or --download-manager               show download manager
 
      Example: qupzilla http://www.google.com
               will run QupZilla with google.com page
