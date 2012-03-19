@@ -29,6 +29,8 @@
  * [Wu Cheng-Hong](https://github.com/stuarch) `stu2731652@gmail.com` Traditional Chinese
  * [Widya Walesa](https://github.com/w41l) `walecha99@gmail.com` Indonesian
  * [Beqa Arabuli](https://github.com/arabuli) `arabulibeqa@gmail.com` Georgian
+ * [Daiki Noda](https://github.com/sys9kdr) `sys.pdr.pdm9@gmail.com` Japanese
+ * [Ștefan Comănescu](https://github.com/sdfanq) `sdfanq@gmail.com` Romanian
 
 ### Special thanks
  * Radomir Orkac for purchasing COM/CZ/EU/NET/ORG domains
