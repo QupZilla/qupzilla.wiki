@@ -1,0 +1,47 @@
+##PluginInterface class
+In your subclass of this class, some functions will be called from QupZilla. I will now explain how **event handling** works.   
+If you want your plugin to receive events from main QupZilla objects, you need to register your plugin as an event handler for specific event type.    
+```cpp
+#include "mainapplication.h"
+#include "pluginproxy.h"
+
+QZ_REGISTER_EVENT_HANDLER(PluginProxy::EventHandlerType)
+```
+   
+This table shows availability of event types according to object types:   
+
+| **EventHandlerType** | **Event** | **ON_WebView** | **ON_TabBar** | **ON_QupZilla** |
+|:-----------|------------|------------|------------|------------:|
+| MouseDoubleClickHandler | mouseDoubleClick | *no* | **yes** | *no*
+| MousePressHandler | mousePress | **yes** | **yes** | *no*
+| MouseReleaseHandler | mouseRelease | **yes** | **yes** | *no*
+| MouseMoveHandler | mouseMove | **yes** | **yes** | *no*
+| KeyPressHandler | wheelEvent | **yes** | **yes** | *no*
+| KeyReleaseHandler | keyPress | **yes** | *no* | **yes**
+| WheelEventHandler | keyRelease | **yes** | *no* | **yes**
+
+You can ofcourse just install event filter, but if you need to use only these events, please use them (for performance reasons).   
+   
+**Scheme handlers**   
+You can register your plugin as a handler for specific url scheme.   
+```cpp
+#include "mainapplication.h"
+#include "networkmanager.h"
+
+QZ_REGISTER_SCHEME_HANDLER("scheme", SchemeHandler*)
+```
+SchemeHandler* has to be subclass of SchemeHandler (defined in schemehandler.h).
+
+##PluginProxy class
+You can connect to signals emitted on creation/deletion of WebPage and MainWindow objects.   
+```cpp
+#include "mainapplication.h"
+#include "pluginproxy.h"
+
+connect(mApp->pluginProxy(), SIGNAL( .... );
+```
+*webPageCreated(WebPage* page)* - emitted when WebPage is assigned to WebView (it can occur twice or more for single WebView)   
+*webPageDeleted(WebPage* page)* - emitted before WebPage deletion   
+   
+*mainWindowCreated(QupZilla* window)* - emitted when newly created window is created   
+*mainWindowDeleted(QupZilla* window)* - emitted before window deletion
