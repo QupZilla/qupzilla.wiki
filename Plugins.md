@@ -1,18 +1,19 @@
 ## Plugins
-QupZilla plugins are small dynamic loaded libraries (.so on *nix / .dll on windows) which can do a lot of various jobs starting from adding small tweaks up to implementing a completely new download manager.  
-QupZilla plugins are classic [Qt Low Level-API extensions](http://doc.qt.nokia.com/latest/plugins-howto.html#the-lower-level-api-extending-qt-applications).
+QupZilla plugins are small dynamic loaded libraries (.so on *nix / .dll on windows) which can do a lot of various jobs.  
+QupZilla plugins are classic [Qt Lower Level-API extensions](http://doc.qt.nokia.com/latest/plugins-howto.html#the-lower-level-api-extending-qt-applications).
 
 ## How to start
-In order to write your first QupZilla plugin, you need the corresponding header files. If you don't need all headers, you can download the ones needed from the repository, or you can simply download the archive for your version.  
+In order to write your first QupZilla plugin, you need to download source of the QupZilla version you are targeting. You can find it in [Downloads](https://github.com/nowrep/QupZilla/downloads) section.  
+After that, you have tu build QupZilla in order to get *libqupzilla* to link your plugin against it. Generally, `qmake && make` should work for you.   
+Of course, you need to have at least basic Qt/C++ skills to write a plugin.
 
-* [QupZilla headers v1.1.5](http://www.qupzilla.com/source/headers115.tar.gz)   
-* [QupZilla headers v1.1.0](http://www.qupzilla.com/source/headers110.tar.gz)   
-
-After that, you have to unpack the headers to some folder and add this folder to the INCLUDE directory of your plugin.  
-Thats all and you are ready to write your first plugin :-)
+##Plugins API
+Every plugin needs to contain subclass of `PluginInterface` class. This class offers some pure virtual functions that are called directly from QupZilla. Global object `PluginProxy` offers some functions too, but mainly emits signals for plugins.   
+   
+For detailed information about available functions and signals, please see [[Plugins API]] page.
 
 ## Examples
-*Plugin API is now being refactored and first version will be available with 1.1.8 version.*
+As an example can serve [TestPlugin](https://github.com/nowrep/QupZilla/tree/master/src/plugins/TestPlugin). Everything is commented here, so please take a look at it first.
 
 ***  
 Go back to [[Home]] page
