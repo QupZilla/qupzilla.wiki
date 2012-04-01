@@ -10,7 +10,7 @@ QZ_REGISTER_EVENT_HANDLER(PluginProxy::EventHandlerType)
    
 This table shows availability of event types according to object types:   
 
-| **EventHandlerType** | **Event** | **ON_WebView** | **ON_TabBar** | **ON_QupZilla** |
+| **EventHandlerType** | **Event** | **WebView** | **TabBar** | **QupZilla** |
 |:-----------|------------|------------|------------|------------:|
 | MouseDoubleClickHandler | mouseDoubleClick | *no* | **yes** | *no*
 | MousePressHandler | mousePress | **yes** | **yes** | *no*
@@ -30,7 +30,7 @@ You can register your plugin as a handler for specific url scheme.
 
 QZ_REGISTER_SCHEME_HANDLER("scheme", SchemeHandler*)
 ```
-SchemeHandler* has to be subclass of SchemeHandler (defined in schemehandler.h).
+SchemeHandler* has to be subclass of SchemeHandler (defined in [schemehandler.h](https://github.com/nowrep/QupZilla/blob/master/src/lib/network/schemehandler.h)).
 
 ##PluginProxy class
 You can connect to signals emitted on creation/deletion of WebPage and MainWindow objects.   
@@ -40,7 +40,7 @@ You can connect to signals emitted on creation/deletion of WebPage and MainWindo
 
 connect(mApp->pluginProxy(), SIGNAL( .... );
 ```
-*webPageCreated(WebPage* page)* - emitted when WebPage is assigned to WebView (it can occur twice or more for single WebView)   
+*webPageCreated(WebPage* page)* - emitted when WebPage is assigned to WebView (it can occur more than once for single WebView)   
 *webPageDeleted(WebPage* page)* - emitted before WebPage deletion   
    
 *mainWindowCreated(QupZilla* window)* - emitted when newly created window is created   
