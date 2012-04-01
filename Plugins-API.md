@@ -1,5 +1,5 @@
-##PluginInterface class
-In your subclass of this class, some functions will be called from QupZilla. I will now explain how **event handling** works.   
+###Event handling
+In your subclass of PluginInterface class, some functions will be called from QupZilla. I will now explain how **event handling** works.   
 If you want your plugin to receive events from main QupZilla objects, you need to register your plugin as an event handler for specific event type.    
 ```cpp
 #include "mainapplication.h"
@@ -22,7 +22,7 @@ This table shows availability of event types according to object types:
 
 You can ofcourse just install event filter, but if you need to use only these events, please use them (for performance reasons).   
    
-**Scheme handlers**   
+###Scheme handlers 
 You can register your plugin as a handler for specific url scheme.   
 ```cpp
 #include "mainapplication.h"
@@ -32,7 +32,7 @@ QZ_REGISTER_SCHEME_HANDLER("scheme", SchemeHandler*)
 ```
 SchemeHandler* has to be subclass of SchemeHandler (defined in [schemehandler.h](https://github.com/nowrep/QupZilla/blob/master/src/lib/network/schemehandler.h)).
 
-##PluginProxy class
+###Plugin signals
 You can connect to signals emitted on creation/deletion of WebPage and MainWindow objects.   
 ```cpp
 #include "mainapplication.h"
@@ -45,3 +45,15 @@ connect(mApp->pluginProxy(), SIGNAL( .... );
    
 *mainWindowCreated(QupZilla* window)* - emitted when newly created window is created   
 *mainWindowDeleted(QupZilla* window)* - emitted before window deletion
+
+###Adding Sidebar
+You need to implement subclass of SideBarInterface class (defined in [sidebarinterface.h](https://github.com/nowrep/QupZilla/blob/master/src/lib/sidebar/sidebarinterface.h))   
+```cpp
+#include "sidebar.h"
+
+// call this, preferably in init()
+SideBarManager::addSidebar("your-unique-id", SideBarInterface*);
+
+// remove sidebar, preferably in unload()
+SideBarManager::removeSidebar("your-unique-id");
+```
