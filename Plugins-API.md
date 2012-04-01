@@ -16,9 +16,9 @@ This table shows availability of event types according to object types:
 | MousePressHandler | mousePress | **yes** | **yes** | *no*
 | MouseReleaseHandler | mouseRelease | **yes** | **yes** | *no*
 | MouseMoveHandler | mouseMove | **yes** | **yes** | *no*
-| KeyPressHandler | wheelEvent | **yes** | **yes** | *no*
-| KeyReleaseHandler | keyPress | **yes** | *no* | **yes**
-| WheelEventHandler | keyRelease | **yes** | *no* | **yes**
+| WheelEventHandler | wheelEvent | **yes** | **yes** | *no*
+| KeyPressHandler | keyPress | **yes** | *no* | **yes**
+| KeyReleaseHandler | keyRelease | **yes** | *no* | **yes**
 
 You can ofcourse just install event filter, but if you need to use only these events, please use them (for performance reasons).   
    
