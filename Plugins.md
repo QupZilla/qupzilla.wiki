@@ -15,5 +15,12 @@ For detailed information about available functions and signals, please see [[Plu
 ## Examples
 As an example can serve [TestPlugin](https://github.com/nowrep/QupZilla/tree/master/src/plugins/TestPlugin). Everything is commented here, so please take a look at it first.
 
+## Loading plugins
+Plugins are loaded from predefined directories:   
+
+ * DATADIR + /plugins (/usr/share/qupzilla/plugins on Linux, exe-location/plugins on Windows)
+ * PROFILEDIR + /plugins (~/.qupzilla/plugins on Linux, somewhere-in-documents/.qupzilla/plugins on Windows)
+ * Linux only: /usr/lib/qupzilla   
+
 ***  
 Go back to [[Home]] page
