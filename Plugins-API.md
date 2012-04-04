@@ -1,6 +1,6 @@
 ###Event handling
 In your subclass of PluginInterface class, some functions will be called from QupZilla. I will now explain how **event handling** works.   
-If you want your plugin to receive events from main QupZilla objects, you need to register your plugin as an event handler for specific event type.    
+If you want your plugin to receive events from main QupZilla objects, you will have to register your plugin as an event handler for a specific event type.    
 ```cpp
 #include "mainapplication.h"
 #include "pluginproxy.h"
@@ -8,7 +8,7 @@ If you want your plugin to receive events from main QupZilla objects, you need t
 QZ_REGISTER_EVENT_HANDLER(PluginProxy::EventHandlerType)
 ```
    
-This table shows availability of event types according to object types:   
+This table shows the availability of event types according to object types:   
 
 | **EventHandlerType** | **Event** | **WebView** | **TabBar** | **QupZilla** |
 |:-----------|------------|------------|------------|------------:|
@@ -20,17 +20,17 @@ This table shows availability of event types according to object types:
 | KeyPressHandler | keyPress | **yes** | *no* | **yes**
 | KeyReleaseHandler | keyRelease | **yes** | *no* | **yes**
 
-You can ofcourse just install event filter, but if you need to use only these events, please use them (for performance reasons).   
+Of course you can just install event filters, but if you want to use only these events, please use them for performance reasons.   
    
 ###Scheme handlers 
-You can register your plugin as a handler for specific url scheme.   
+You can register your plugin as a handler for a specific url scheme.   
 ```cpp
 #include "mainapplication.h"
 #include "networkmanager.h"
 
 QZ_REGISTER_SCHEME_HANDLER("scheme", SchemeHandler*)
 ```
-SchemeHandler* has to be subclass of SchemeHandler (defined in [schemehandler.h](https://github.com/nowrep/QupZilla/blob/master/src/lib/network/schemehandler.h)).
+SchemeHandler* has to be a subclass of SchemeHandler (defined in [schemehandler.h](https://github.com/nowrep/QupZilla/blob/master/src/lib/network/schemehandler.h)).
 
 ###Plugin signals
 You can connect to signals emitted on creation/deletion of WebPage and MainWindow objects.   
@@ -47,7 +47,7 @@ connect(mApp->pluginProxy(), SIGNAL( .... );
 *mainWindowDeleted(QupZilla* window)* - emitted before window deletion
 
 ###Adding Sidebar
-You need to implement subclass of SideBarInterface class (defined in [sidebarinterface.h](https://github.com/nowrep/QupZilla/blob/master/src/lib/sidebar/sidebarinterface.h))   
+You need to implement a subclass of SideBarInterface class (defined in [sidebarinterface.h](https://github.com/nowrep/QupZilla/blob/master/src/lib/sidebar/sidebarinterface.h))   
 ```cpp
 #include "sidebar.h"
 
