@@ -1,4 +1,32 @@
 ##QupZilla 1.x.x versions
+###v1.2.0 (5 April 2012)
+- Brazilian Portuguese, Indonesian, Georgian, Japanese and Romanian translation
+- added information about configuration page qupzilla:config
+- added option to show only icons in bookmarks toolbar
+- added alt+d shortcut for focusing locationbar
+- added possibility to import bookmarks folder structure on html import
+- added option to create search engine from input element on page
+- added "don't load tabs until selected" option when restoring session
+- added option to separate http and https proxy configuration
+- added new page into site info: databases
+- added command line option to open url in current tab
+- support for utf-8 filenames in Content-Disposition header (downloads)
+- support for whitelisting/blacklisting cookies
+- improved source viewer, it now shows line numbers
+- improved html import - support for importing folders
+- improved performance of bookmarks import and deleting
+- sending referer header when opening new tab from webview
+- user agent workaround for google sites
+- fixed history of frames not saving
+- fixed loading unicode urls from command line
+- fixed removing local certificates
+- fixed dark color of text in locationbar when using dark theme
+- fixed garbled rendering of desktop notifications
+- fixed text in locationbar on https sites when using dark theme
+- fixed not saving cookies on crash
+- fixed option not to send Referer header to servers
+- fixed showing bad total + downloaded size when starting download
+- fixed toggling WebInspector
 ###v1.1.8 (14 February 2012)
 - added Swedish, Serbian and Traditional Chinese translation
 - added option to set Minimum font size in web pages
