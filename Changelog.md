@@ -27,6 +27,7 @@
 - fixed option not to send Referer header to servers
 - fixed showing bad total + downloaded size when starting download
 - fixed toggling WebInspector
+
 ###v1.1.8 (14 February 2012)
 - added Swedish, Serbian and Traditional Chinese translation
 - added option to set Minimum font size in web pages
