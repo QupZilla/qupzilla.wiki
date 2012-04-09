@@ -1,6 +1,7 @@
 ###Event handling
 In your subclass of PluginInterface class, some functions will be called from QupZilla. I will now explain how **event handling** works.   
-If you want your plugin to receive events from main QupZilla objects, you will have to register your plugin as an event handler for a specific event type.    
+If you want your plugin to receive events from main QupZilla objects, you will have to register your plugin as an event handler for a specific event type.   
+
 ```cpp
 #include "mainapplication.h"
 #include "pluginproxy.h"
@@ -24,22 +25,26 @@ Of course you can just install event filters, but if you want to use only these 
    
 ###Scheme handlers 
 You can register your plugin as a handler for a specific url scheme.   
+
 ```cpp
 #include "mainapplication.h"
 #include "networkmanager.h"
 
 QZ_REGISTER_SCHEME_HANDLER("scheme", SchemeHandler*)
 ```
+
 SchemeHandler* has to be a subclass of SchemeHandler (defined in [schemehandler.h](https://github.com/nowrep/QupZilla/blob/master/src/lib/network/schemehandler.h)).
 
 ###Plugin signals
 You can connect to signals emitted on creation/deletion of WebPage and MainWindow objects.   
+
 ```cpp
 #include "mainapplication.h"
 #include "pluginproxy.h"
 
 connect(mApp->pluginProxy(), SIGNAL( .... );
 ```
+
 *webPageCreated(WebPage* page)* - emitted when WebPage is assigned to WebView (it can occur more than once for single WebView)   
 *webPageDeleted(WebPage* page)* - emitted before WebPage deletion   
    
@@ -48,6 +53,7 @@ connect(mApp->pluginProxy(), SIGNAL( .... );
 
 ###Adding Sidebar
 You need to implement a subclass of SideBarInterface class (defined in [sidebarinterface.h](https://github.com/nowrep/QupZilla/blob/master/src/lib/sidebar/sidebarinterface.h))   
+
 ```cpp
 #include "sidebar.h"
 
