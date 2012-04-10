@@ -30,6 +30,8 @@ When clicking on symbol ABC, a window DEF should open. But nothing happens.
 
 ### **What version of the application are you using? Which operating system?**
 
+**Versions prior 1.2.0**
+
 Please select Help -> Information about application from QupZilla's menu or simply press F1 and copy the content of the appearing page into the bug report.
 
 
@@ -50,6 +52,14 @@ Linux users are kindly asked to add the Qt version and the distribution used her
 
 
 ![About Qt](http://img440.imageshack.us/img440/8601/screenshot68b3e167.png)
+
+**Version 1.2.0**
+
+Please select Help -> Configuration Information and paste the contents of this page into your bug report.
+
+_Example:_
+
+![Configuration Information](http://img96.imageshack.us/img96/531/screenshotb07d48d2.png)
 
 ### **Please provide any additional information below.**
 
