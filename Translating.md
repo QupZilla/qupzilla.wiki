@@ -3,7 +3,7 @@
 Translating QupZilla to other languages is very easy. You need only one application: Qt Linguist.   
    
 If you are starting a new translation, please let me know about it to prevent duplicated work.   
-You can also improve current translations, if you think that it should be better. Contact to the translators can be found in the [authors](https://github.com/nowrep/QupZilla/blob/master/AUTHORS) file.
+You can also improve current translations, if you think that it should be better. Contact to the translators can be found in the [authors](https://github.com/QupZilla/qupzilla/blob/master/AUTHORS) file.
 
 ## Download Qt Linguist
 _Linux_: Search your distribution repository for a `qt4-dev-tools` package or similar and install it. The binary is called linguist.
@@ -11,11 +11,11 @@ _Linux_: Search your distribution repository for a `qt4-dev-tools` package or si
 _Windows_: Download the standalone installer [here](http://qt-apps.org/content/show.php/Qt+Linguist+Download?content=89360)
 
 ## Download translation file
-After installing, download the [empty](https://github.com/nowrep/QupZilla/raw/master/translations/empty.ts) translation file and open it in Qt Linguist.   
+After installing, download the [empty](https://github.com/QupZilla/qupzilla/raw/master/translations/empty.ts) translation file and open it in Qt Linguist.   
    
 You will be asked for the Source language and the Target language.
 
-![Qt Linguist: Setting language](https://github.com/nowrep/QupZilla/blob/master/other/linguist-set-language.png?raw=true)   
+![Qt Linguist: Setting language](https://github.com/QupZilla/qupzilla/blob/master/other/linguist-set-language.png?raw=true)   
 
 You can leave the source language as it is and choose your language for the target language.    
 (Qt Linguist will automatically offer the language corresponding to your desktop settings, so you won't probably need to change it)   
@@ -24,7 +24,7 @@ You can leave the source language as it is and choose your language for the targ
 You can now start translating.   
 One very useful shortcut is **Ctrl+Enter**, which finishes the current translation entry and moves to next unfinished one.   
    
-![Qt Linguist: Translating](https://github.com/nowrep/QupZilla/blob/master/other/linguist-translating.png?raw=true)   
+![Qt Linguist: Translating](https://github.com/QupZilla/qupzilla/blob/master/other/linguist-translating.png?raw=true)   
    
 Finished translations are shown with a _green_ check mark, unfinished with a _grey_ question mark.
 If you would like to go much more in detail, then [this page](http://developer.qt.nokia.com/doc/qt-4.8/linguist-translators.html) will be your friend.   
@@ -48,15 +48,13 @@ You have to move it into the Translations path (in QupZilla: Menu Help -> Inform
 ## Other translations
 You can also translate Plugins, Linux Desktop Launcher, Windows Installer and QupZilla Homepage (www.qupzilla.com).
 
- - Plugins [here](https://github.com/nowrep/QupZilla/tree/master/src/plugins) - translation files *.ts can be found under translations folder in every plugin
- - Linux Desktop Launcher [here](https://github.com/nowrep/QupZilla/blob/master/linux/applications/qupzilla.desktop)
- - Windows Installer Translations [here](https://github.com/nowrep/QupZilla/blob/master/windows/languages.nsh)
- - QupZilla Homepage Translations [here](https://github.com/nowrep/QupZilla/blob/master/translations/homepage/en_US.php)
+ - Plugins [here](https://github.com/QupZilla/qupzilla/tree/master/src/plugins) - translation files *.ts can be found under translations folder in every plugin
+ - Linux Desktop Launcher [here](https://github.com/QupZilla/qupzilla/blob/master/linux/applications/qupzilla.desktop)
+ - Windows Installer Translations [here](https://github.com/QupZilla/qupzilla/blob/master/windows/languages.nsh)
+ - QupZilla Homepage Translations [here](https://github.com/QupZilla/qupzilla/blob/master/translations/homepage/en_US.php)
 
 When translating plugins, there won't be any _empty.ts_ file, so you have to copy one of already created .ts files, rename it to match your language and translate it.
 
 While Windows Installer and Homepage translations are not that important, I encourage you to translate Linux Desktop Launcher. After all, it is only 5 strings.
 
 ***
-
-Page corrections by [JHooverman](https://github.com/JHooverman). Thanks!
