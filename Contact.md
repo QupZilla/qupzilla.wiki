@@ -1,7 +1,7 @@
 ### Get help
  * send e-mail to **David Rosca** at `nowrep@gmail.com`
  * if you prefer Jabber/XMPP `nowrep@jabbim.cz`
- * open an [Issue](https://github.com/nowrep/QupZilla/issues/new) at GitHub Issue Tracker
+ * open an [Issue](https://github.com/QupZilla/qupzilla/issues/new) at GitHub Issue Tracker
 
 ### IRC channel
 If you prefer real-time communication, please join our IRC channel at irc.freenode.net.   
