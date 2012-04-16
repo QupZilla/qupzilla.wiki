@@ -2,11 +2,11 @@ First let me thank you for downloading and trying QupZilla!
 
 Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check two things first, before you open an issue:
 
-1. Have a look at the [FAQ](https://github.com/nowrep/QupZilla/wiki/FAQ), if your issue is described and provides you with a proper solution.
+1. Have a look at the [[FAQ]], if your issue is described and provides you with a proper solution.
 
-2. Search within the already filed [issues](https://github.com/nowrep/QupZilla/issues) for the same or a similar issue and a solution respectively.
+2. Search within the already filed [issues](https://github.com/QupZilla/qupzilla/issues) for the same or a similar issue and a solution respectively.
 
-If neither works, please open an issue [here](https://github.com/nowrep/QupZilla/issues) and provide the following information:
+If neither works, please open an issue [here](https://github.com/QupZilla/qupzilla/issues) and provide the following information:
 
 ### **What steps will reproduce the problem?**
 To identify your problem quickly, please briefly describe the procedure and steps that will lead to your problem.
@@ -64,7 +64,7 @@ _Example:_
 ### **Please provide any additional information below.**
 
 It will help us also, if you run QupZilla in a terminal window and paste the output into the bug report.
-For doing this please refer to the [FAQ](https://github.com/nowrep/QupZilla/wiki/FAQ) and have a look at the topics
+For doing this please refer to the [[FAQ]] and have a look at the topics
 
 - How can I get command line output in Windows?
 
