@@ -33,7 +33,7 @@ You can register your plugin as a handler for a specific url scheme.
 QZ_REGISTER_SCHEME_HANDLER("scheme", SchemeHandler*)
 ```
 
-SchemeHandler* has to be a subclass of SchemeHandler (defined in [schemehandler.h](https://github.com/nowrep/QupZilla/blob/master/src/lib/network/schemehandler.h)).
+SchemeHandler* has to be a subclass of SchemeHandler (defined in [schemehandler.h](https://github.com/QupZilla/qupzilla/blob/master/src/lib/network/schemehandler.h)).
 
 ###Plugin signals
 You can connect to signals emitted on creation/deletion of WebPage and MainWindow objects.   
@@ -52,7 +52,7 @@ connect(mApp->pluginProxy(), SIGNAL( .... );
 *mainWindowDeleted(QupZilla* window)* - emitted before window deletion
 
 ###Adding Sidebar
-You need to implement a subclass of SideBarInterface class (defined in [sidebarinterface.h](https://github.com/nowrep/QupZilla/blob/master/src/lib/sidebar/sidebarinterface.h))   
+You need to implement a subclass of SideBarInterface class (defined in [sidebarinterface.h](https://github.com/QupZilla/qupzilla/blob/master/src/lib/sidebar/sidebarinterface.h))   
 
 ```cpp
 #include "sidebar.h"
