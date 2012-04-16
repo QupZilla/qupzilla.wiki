@@ -3,7 +3,7 @@ QupZilla plugins are small dynamic loaded libraries (.so on *nix / .dll on windo
 QupZilla plugins are classic [Qt Lower Level-API extensions](http://doc.qt.nokia.com/latest/plugins-howto.html#the-lower-level-api-extending-qt-applications).
 
 ## How to start
-To create your first QupZilla plugin, you will have to download the source code of the QupZilla version you are targeting. You will find it in the [Downloads](https://github.com/nowrep/QupZilla/downloads) section.  
+To create your first QupZilla plugin, you will have to download the source code of the QupZilla version you are targeting. You will find it in the [Downloads](https://github.com/QupZilla/qupzilla/downloads) section.  
 After that, you have to compile QupZilla in order to generate *libQupZilla* to link your plugin against it. Generally, `qmake && make` should work for you. Of course, you need to have at least basic Qt/C++ skills to write a plugin.
 
 ##Plugins API
@@ -12,7 +12,7 @@ Every plugin needs to contain a subclass of the `PluginInterface` class. This cl
 For detailed information about available functions and signals, please see [[Plugins API]] page.
 
 ## Examples
-The [TestPlugin](https://github.com/nowrep/QupZilla/tree/master/src/plugins/TestPlugin) is a suitable example to do the first steps. Every single file contains useful explanations and comments, so please take a look at it first.
+The [TestPlugin](https://github.com/QupZilla/qupzilla/tree/master/src/plugins/TestPlugin) is a suitable example to do the first steps. Every single file contains useful explanations and comments, so please take a look at it first.
 
 ## Loading plugins
 Plugins are loaded from predefined directories:   
