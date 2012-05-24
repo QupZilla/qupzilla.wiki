@@ -42,8 +42,8 @@ QupZillaがCPUを大量に消費する問題は、大抵の場合はブラウザ
 ###　Windowsのコマンドライン出力がほしいときはどうすればいいですか？
 **qupzilla.exe** を必ずコマンドラインから起動させる必要があります。
 
-　*cmd.exeを起動しそこからqupzilla.exeのあるフォルダにcdする。たとえば `cd C：\ \Program Files\ QupZilla` のようにです
-　*出力がほしいなら `qupzilla.exe 1> output.txt 2>&1` でQupZillaを起動してください。するとoutput.exeとして出力されます。
+ * cmd.exeを起動しそこからqupzilla.exeのあるフォルダにcdする。たとえば `cd C：\ \Program Files\ QupZilla` のようにです
+ * 出力がほしいなら `qupzilla.exe 1> output.txt 2>&1` でQupZillaを起動してください。するとoutput.exeとして出力されます。
 
 ### QupZillaがクラッシュしたときどうすればデバッグできますか？
 
