@@ -21,9 +21,9 @@ If it doesn't help, please open an issue.
 ### QupZilla is using a lot % of my CPU. What can I do to cool it down?
 Well, the problem with using excessive amount of processor time is very likely caused by some flash content running in the browser (most likely bad coded advertisement). You have 3 options to solve this:
 
- * Completely disable Flash _Preferences -> Browsing -> Web Configuration -> Enable Plugins (Flash plugin)_
- * Use the Click2Flash plugin _Preferences -> Plugins -> WebKit plugins -> Enable Click2Flash_. You will now have to manually start  every flash content on a specific site.
- * Use AdBlock to filter adverts _Menu Tools -> AdBlock -> Enable AdBlock_. If your filters list is empty, update it by clicking the Refresh EasyList button.
+ * Completely disable flash support by unchecking _Preferences -> Browsing -> Web Configuration -> Allow Netscape Plugins (Flash plugin)_
+ * Use the Click2Flash plugin by checking _Preferences -> Extensions -> folder "WebKit Plugins" -> Allow Click to Flash_. You will now have to manually start every flash content on a specific site.
+ * Use AdBlock to filter adverts _Menu Tools -> AdBlock -> Enable AdBlock_. If your filters list is empty, update it by clicking the Update EasyList button.
 
 ### I have heard that QupZilla supports importing bookmarks from other browsers, but I can't find this feature anywhere.
 This feature has been added in version 1.0.0-rc1. If you are using older version, please upgrade it either by downloading installable packages from github or from your distributions repository.   
