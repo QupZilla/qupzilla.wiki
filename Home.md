@@ -21,7 +21,7 @@ With every version, QupZilla is trying to include new features. Currently QupZil
 + Speed Dial - access your favourite pages easily
 + Windows 7 API - QupZilla is using Windows 7 TaskBar JumpLists and background blur  
 + Cross Platform - supports for all major platforms and allows to use it everywhere  
-+ QupZilla does not use even one registry entry on Windows, thus is keeping your registry clean!  
++ Extensions - AdBlock, GreaseMonkey, Mouse Gesture, Access Keys Navigation and more ... 
 
 You can also use a command line interface to interact with QupZilla.  
 
@@ -41,6 +41,7 @@ You can also use a command line interface to interact with QupZilla.
       -pb or --private-browsing               start private browsing
       -dm or --download-manager               show download manager
       -ct=URL or --current-tab=URL            open URL in current tab
+      -ow=URL or --open-window=URL            open URL in new window
 
      Example: qupzilla http://www.google.com
               will run QupZilla with google.com page
