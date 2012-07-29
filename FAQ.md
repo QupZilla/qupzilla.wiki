@@ -22,8 +22,16 @@ If it doesn't help, please open an issue.
 Well, the problem with using excessive amount of processor time is very likely caused by some flash content running in the browser (most likely bad coded advertisement). You have 3 options to solve this:
 
  * Completely disable flash support by unchecking _Preferences -> Browsing -> Web Configuration -> Allow Netscape Plugins (Flash plugin)_
+
+![Disable flash support](http://img687.imageshack.us/img687/7286/screenshot9c03f6bf.png)
+
  * Use the Click2Flash plugin by checking _Preferences -> Extensions -> folder "WebKit Plugins" -> Allow Click to Flash_. You will now have to manually start every flash content on a specific site.
+
+![Enable click2flash](http://img805.imageshack.us/img805/1298/screenshot06d03be3.png)
+
  * Use AdBlock to filter adverts _Menu Tools -> AdBlock -> Enable AdBlock_. If your filters list is empty, update it by clicking the Update EasyList button.
+
+![Enable AdBlock](http://img99.imageshack.us/img99/6968/screenshot86ee1ffa.png)
 
 ### I have heard that QupZilla supports importing bookmarks from other browsers, but I can't find this feature anywhere.
 This feature has been added in version 1.0.0-rc1. If you are using older version, please upgrade it either by downloading installable packages from github or from your distributions repository.   
@@ -47,7 +55,7 @@ Of course, change _YourUserAgent version 0.1.2.3 /Linux_ to your desired User Ag
 
 Starting with QupZilla version 1.1.8 you will be able to change the user agent in the preferences:
 
-![Change user agent](http://img705.imageshack.us/img705/797/screenshot504e8f0a.png)
+![Change user agent](http://img708.imageshack.us/img708/1700/screenshotbf6a46c4.png)
 
 All users are encouraged to update QupZilla to the latest version available.
 
@@ -56,7 +64,7 @@ You have probably downloaded tarball for other Linux distributions and executed�
 You need to move files from `/usr/share/qupzilla` directory in tarball to (probably) `/usr/share/qupzilla` directory in your system.   
 The exact path can be found directly from QupZilla: _Menu Help -> Informations about application -> Paths -> Data_   
 After restart, it should be ok now.   
-If you are not using tarball for other Linux distributions, didn't you forget to run make install?
+If you are not using tarball for other Linux distributions, please verify, that you did not forget to run make install.
 
 ### How can I get command line output in Windows?
 You have to, obviously, run **qupzilla.exe** from command line. You will do it by following these steps:   
@@ -80,7 +88,9 @@ QupZilla now should be running. Make steps to reproduce crash and _gdb_ will inf
 
     backtrace
 
-and you have backtrace of the crash that you can paste into issue.   
+and you have backtrace of the crash that you can paste into issue.
+
+Starting with version 1.3.0 QupZilla is able to generate a backtrace and to save it into a file when QupZilla crashes. However, this will only work, if QupZilla has been compiled with DEBUG support and the GNU project debugger (gdb) installed. Please consult the documentation of your distribution.    
    
 **Note:** Please remove `#` characters from your backtrace when you are pasting it into issue. Otherwise, you would reference issues with number following after `#` character.   
 The best way to send backtraces would be to upload them at [gist](https://gist.github.com)
