@@ -38,6 +38,8 @@ This feature has been added in version 1.0.0-rc1. If you are using older version
 Then you will find the Import Bookmarks option in _Menu File -> Import Bookmarks..._ or in Bookmarks Manager.
 The importing wizard will then guide you through the importing process.
 
+**Note:** The bookmarks backend will undergo various improvements for handling bookmarks. For more details look [here](https://github.com/QupZilla/qupzilla/issues/458), please.
+
 ### Site xyz offers less features in QupZilla than in other browser, is it possbile to change User Agent?
 You can change User Agent in QupZilla, but it is not possible from Preferences.   
 You need to manually edit settings.ini file in your profile directory. Open `settings.ini` in your favourite text editor and find line with:
@@ -90,7 +92,7 @@ QupZilla now should be running. Make steps to reproduce crash and _gdb_ will inf
 
 and you have backtrace of the crash that you can paste into issue.
 
-Starting with version 1.3.0 QupZilla is able to generate a backtrace and to save it into a file when QupZilla crashes. However, this will only work, if QupZilla has been compiled with DEBUG support and the GNU project debugger (gdb) installed. Please consult the documentation of your distribution.    
+Starting with version 1.3.0 QupZilla is able to generate a backtrace and to save it into a file when QupZilla crashes. However, this will only work, if QupZilla has been compiled with DEBUG support and with the GNU project debugger (gdb) installed. Please consult the documentation of your distribution.    
    
 **Note:** Please remove `#` characters from your backtrace when you are pasting it into issue. Otherwise, you would reference issues with number following after `#` character.   
 The best way to send backtraces would be to upload them at [gist](https://gist.github.com)
