@@ -1,3 +1,6 @@
+#####翻訳には注意を払っていますが、誤訳の可能性もあります。より正確な内容を求める方は英語版の[[FAQ]]をご覧ください。
+
+
 ### プロファイルディレクトリを探しているのですが、どこに保存されていますか？
 プロファイルディレクトリの場所は _ヘルプ -> 設定情報_ を選択して、パスの項目を参照してください。
 
@@ -46,5 +49,58 @@ QupZillaがCPUを大量に消費する問題は、大抵の場合はブラウザ
  * 出力がほしい場合は `qupzilla.exe 1> output.txt 2>&1` でQupZillaを起動してください。するとoutput.txtとして出力されます。
 
 ### QupZillaがクラッシュしたときどうすればデバッグできますか？
+Linux を使っていて _gdb_ インストール済みであることを前提とします。
+まず、 QupZilla を debug symbols つきでビルドする必要があります。そのために、 'CONFIG += debug' を _src/defines.pri_　に追記してください。   
+その後、デバッグを開始します:
+
+    gdb ./path/to/your/compiled/qupzilla
+
+_gdb_ のプロンプトが開くので、以下のように入力します:
+
+    start
+
+QupZilla が起動します。クラッシュする状況を再現してクラッシュさせれば、 _gdb_ がそれについて通知します。以下のように入力してください:
+
+    backtrace
+
+するとクラッシュのバックトレースが取得できるのでそれをあなたの issue 投稿時にコピー&ペーストしてください。
+
+QupZilla 1.3.0 以降では QupZilla はクラッシュ時にバックトレースの作成とそれを一つのファイルに保存することが可能になりました。それらのファイルは以下で確認できます。
 
 
+    $HOME/username/.qupzilla/crashlog
+
+
+ただし、この機能は QupZilla が、 GNU project debugger (gdb) がインストール済みで、デバッグモードでコンパイルされたときのみ動作します。お使いのディストリビューションのドキュメントを参照してください。    
+   
+**注意:** issue 投稿時はバックトレースから '#' の文字を削除して貼り付けてください。そうしないと `#` 以降の番号に基づいて別の issue が参照されてしまいます。   
+バックトレースはgistにアップロードするのがおすすめです。 [gist](https://gist.github.com)
+   
+### QupZilla を FreeBSD 上でコンパイルすることに成功したのですが起動しようとしても空白のウィンドウが立ち上がるだけです。
+FreeBSD のラスタグラフィックスシステム、(おそらく) NIVIDA のドライバ周りで問題があると思われます。   
+この問題はネイティブなグラフィックシステムを使用することで回避可能です:
+
+    qupzilla -graphicssystem native
+
+ただし、ネイティブなグラフィックシステム上で QupZilla の動作はとても遅いです。
+
+この問題を解決するためには、3つの sysctl をセットする必要があります:
+```
+kern.ipc.shmmax=67108864
+kern.ipc.shmall=32768
+kern.ipc.shm_allow_removed=1
+```
+
+これらを実行するには、
+
+ * /etc/sysctl.conf にファイルを配置し `/etc/rc.d/sysctl restart` を実行します。
+ * 以下でそれらを手動設定します:
+```
+sysctl kern.ipc.shmmax=67108864
+sysctl kern.ipc.shmall=32768
+sysctl kern.ipc.shm_allow_removed=1
+```
+
+***
+
+***
