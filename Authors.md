@@ -2,7 +2,9 @@
  * [David Rosca](https://github.com/nowrep) `nowrep@gmail.com`
 
 ### Contributors
- * [Mladen Pejaković](https://github.com/pejakm)  `pejakm@gmail.com` - webview context menu improvements, speed dial tweaks
+ * [Mladen Pejaković](https://github.com/pejakm) `pejakm@gmail.com` - webview context menu improvements, speed dial tweaks
+ * Alexander Samilov `alexsamilovskih@gmail.com` - tab previews
+ * [Seyyed Razi Alavizadeh](https://github.com/srazi) `s.r.alavizadeh@gmail.com` - fixed UI for RTL languages
  * [Bryan M Dunsmore](https://github.com/dunsmoreb) `dunsmoreb@gmail.com` - opening background tabs
  * [Mariusz Fik](https://github.com/fisiu) `fisiu@opensuse.org` - fixed tab order in preferences dialog
  * [Daniele Cocca](https://github.com/jmc-88) `jmc@chakra-project.org` - close tabs with middle click, initial work on speed dial
@@ -31,6 +33,10 @@
  * [Beqa Arabuli](https://github.com/arabuli) `arabulibeqa@gmail.com` Georgian
  * [Daiki Noda](https://github.com/sys9kdr) `sys.pdr.pdm9@gmail.com` Japanese
  * [Ștefan Comănescu](https://github.com/sdfanq) `sdfanq@gmail.com` Romanian
+ * [Gábor Oberle](https://github.com/oberleg) `oberleg@myopera.com` Hungarian
+ * [Piccoro McKay Lenz](https://github.com/mckaygerhard) `mckaygerhard@gmail.com` Venezulean Spanish
+ * Stanislav Kuznietsov `stanislav_kuznetsov@ukr.net` Ukrainian
+ * [Seyyed Razi Alavizadeh](https://github.com/srazi) `s.r.alavizadeh@gmail.com` Persian
 
 ### Special thanks
  * Radomir Orkac for purchasing COM/CZ/EU/NET/ORG domains
