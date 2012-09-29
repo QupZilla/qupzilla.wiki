@@ -2,9 +2,11 @@ First let me thank you for downloading and trying QupZilla!
 
 Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check two things first, before you open an issue:
 
-1. Have a look at the [[FAQ]], if your issue is described and provides you with a proper solution.
+1. Make sure, that you have the current QupZilla release installed. It is version 1.3.5 from 16.09.2012.
 
-2. Search within the already filed [issues](https://github.com/QupZilla/qupzilla/issues) for the same or a similar issue and a solution respectively.
+2. Have a look at the [[FAQ]], if your issue is described and provides you with a proper solution.
+
+3. Search within the already filed [issues](https://github.com/QupZilla/qupzilla/issues) for the same or a similar issue and a solution respectively.
 
 If neither works, please open an issue [here](https://github.com/QupZilla/qupzilla/issues) and provide the following information:
 
