@@ -23,15 +23,15 @@ Well, the problem with using excessive amount of processor time is very likely 
 
  * Completely disable flash support by unchecking _Preferences -> Browsing -> Web Configuration -> Allow Netscape Plugins (Flash plugin)_
 
-![Disable flash support](http://img687.imageshack.us/img687/7286/screenshot9c03f6bf.png)
+![Disable flash support](http://img12.imageshack.us/img12/8103/screenshot11b03a55.png)
 
  * Use the Click2Flash plugin by checking _Preferences -> Extensions -> folder "WebKit Plugins" -> Allow Click to Flash_. You will now have to manually start every flash content on a specific site.
 
-![Enable click2flash](http://img805.imageshack.us/img805/1298/screenshot06d03be3.png)
+![Enable click2flash](http://img202.imageshack.us/img202/8533/screenshot530bd27a.png)
 
- * Use AdBlock to filter adverts _Menu Tools -> AdBlock -> Enable AdBlock_. If your filters list is empty, update it by clicking the Update EasyList button.
+ * Use AdBlock to filter adverts _Menu Tools -> AdBlock -> Enable AdBlock_. If your filters list is empty, press _Options_ to add filter subscriptions or to create own rules.
 
-![Enable AdBlock](http://img99.imageshack.us/img99/6968/screenshot86ee1ffa.png)
+![Enable AdBlock](http://img823.imageshack.us/img823/2023/screenshotc0919bd7.png)
 
 ### I have heard that QupZilla supports importing bookmarks from other browsers, but I can't find this feature anywhere.
 This feature has been added in version 1.0.0-rc1. If you are using older version, please upgrade it either by downloading installable packages from github or from your distributions repository.   
