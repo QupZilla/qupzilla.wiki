@@ -3,7 +3,9 @@
 Translating QupZilla to other languages is very easy. You need only one application: Qt Linguist.   
    
 If you are starting a new translation, please let me know about it to prevent duplicated work.   
-You can also improve current translations, if you think that it should be better. Contact to the translators can be found in the [authors](https://github.com/QupZilla/qupzilla/blob/master/AUTHORS) file.
+You can also improve current translations, if you think that it should be better. Contact to the translators can be found in the [authors](https://github.com/QupZilla/qupzilla/blob/master/AUTHORS) file.   
+   
+**Use Transifex**: Translations are now managed at [transifex.com](https://www.transifex.com/projects/p/qupzilla), so please register there and request invite to your language's team.
 
 ## Download Qt Linguist
 _Linux_: Search your distribution repository for a `qt4-dev-tools` package or similar and install it. The binary is called linguist.
