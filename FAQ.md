@@ -23,11 +23,11 @@ Well, the problem with using excessive amount of processor time is very likely 
 
  * Completely disable flash support by unchecking _Preferences -> Browsing -> Web Configuration -> Allow Netscape Plugins (Flash plugin)_
 
-![Disable flash support](http://img12.imageshack.us/img12/8103/screenshot11b03a55.png)
+![Disable flash support](http://img811.imageshack.us/img811/9886/screenshot47dcee93.png)
 
  * Use the Click2Flash plugin by checking _Preferences -> Extensions -> folder "WebKit Plugins" -> Allow Click to Flash_. You will now have to manually start every flash content on a specific site.
 
-![Enable click2flash](http://img202.imageshack.us/img202/8533/screenshot530bd27a.png)
+![Enable click2flash](http://img259.imageshack.us/img259/4106/screenshot2eb6f803.png)
 
  * Use AdBlock to filter adverts _Menu Tools -> AdBlock -> Enable AdBlock_. If your filters list is empty, press _Options_ to add filter subscriptions or to create own rules.
 
@@ -43,8 +43,11 @@ The importing wizard will then guide you through the importing process.
 ### Site xyz offers less features in QupZilla than in other browser, is it possbile to change User Agent?
 It might help, if you change the user agent in QupZilla. Starting with QupZilla version 1.1.8 you will be able to do so in the preferences:
 
-![Change user agent](http://img708.imageshack.us/img708/1700/screenshotbf6a46c4.png)
+![Change user agent](http://img33.imageshack.us/img33/921/screenshotfafaed89.png)
 
+It is even possible to define a User Agent per site:
+
+![Change user agent](http://img89.imageshack.us/img89/664/screenshotd343ee79.png)
 
 ### I have started QupZilla, but it looks very very different from screenshots (very ugly!).
 You have probably downloaded tarball for other Linux distributions and executed QupZilla from it.   
