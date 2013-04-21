@@ -2,7 +2,7 @@ First let me thank you for downloading and trying QupZilla!
 
 Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check two things first, before you open an issue:
 
-1. Make sure, that you have the current QupZilla release installed. It is version 1.3.5 from 16.09.2012.
+1. Make sure, that you have the current QupZilla release installed. It is version 1.4.1 from 15.03.2013.
 
 2. Have a look at the [[FAQ]], if your issue is described and provides you with a proper solution.
 
@@ -36,7 +36,7 @@ Please select Help -> Configuration Information and paste the contents of this p
 
 _Example:_
 
-![Configuration Information](http://img39.imageshack.us/img39/9707/screenshot096a9e3d.png)
+![Configuration Information](http://img194.imageshack.us/img194/8995/screenshot653ad7c8.png)
 
 ### **Please provide any additional information below.**
 
