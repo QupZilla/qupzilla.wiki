@@ -1,4 +1,4 @@
-Преводи страница: [[FAQ]] [[FAQ (Spanish)]] [[FAQ (日本語)]]
+Преводи странице: [[FAQ]] [[FAQ (Spanish)]] [[FAQ (日本語)]]
 ### Речено ми је да потражим фајл у фасцикли мог профила. Где се налазе подаци мог профила?
 Изаберите из контекстног менија _Помоћ -> Подешавања програма_ и погледајте одељак „Путање“.
 
@@ -7,31 +7,31 @@
 _Неразврстани обележиваче_ ћете наћи само у библиотеци `(Ctrl+Shift+O)`.   
 Можете померити обележивач у другу фасциклу преко иконе звезде или у библиотеци.
       
-### I cannot save any bookmark and my history is empty. What should I do?
-At first, please check that you have installed the Qt SQLite plugin. On Debian, this package is called `libqt4-sql-sqlite`.
-If you have it installed and you are still experiencing this issue, please run QupZilla from a terminal window and have a look at the output.   
-If it contains something like   
+### Не могу да сачувам ниједан обележивач и мој историјат је празан. Шта да радим?
+Најпре се уверите да имате инсталиран Кјут Скулајт прикључак (Qt SQLite). На Дебијану то је пакет `libqt4-sql-sqlite`.
+Ако га имате инсталираног а и даље имате проблем, покрените Капзилу са терминала и погледајте излаз.   
+Ако садржи нешто као   
 
     QSqlQuery::value: not positioned on a valid record   
     QSqlQuery::value: not positioned on a valid record
 
-it seems that your profile database is broken. You can check it by some SQLite database viewer. If the database is empty, then you can recover it by creating new profile.   
-If it doesn't help, please open an issue.
+онда је изгледа ваша база података неисправна. Можете да је проверите користећи неки Скулајт прегледач база. Ако је база празна, можете да је повратите тако што ћете  направити нови профил.   
+Ако то не помогне, пријавите грешку.
    
-### QupZilla is using a lot % of my CPU. What can I do to cool it down?
-Well, the problem with using excessive amount of processor time is very likely caused by some flash content running in the browser (most likely bad coded advertisement). You have 3 options to solve this:
+### Капзила много оптерећује мој процесор. Шта да радим да га растеретим?
+Проблем се вероватно крије у неком флеш садржају (вероватно нека лоше кодрана реклама). Имате три могућности да ово решите:
 
- * Completely disable flash support by unchecking _Preferences -> Browsing -> Web Configuration -> Allow Netscape Plugins (Flash plugin)_
+ * У потпуности онемогућите подршку за флеш преко _Подешавања -> Прегледање -> Веб поставке -> Дозволи Нетскејпове прикључке (флеш)_
 
-![Disable flash support](http://img811.imageshack.us/img811/9886/screenshot47dcee93.png)
+![Disable flash support](http://imageshack.us/a/img526/6608/faqserbian1.png)
 
- * Use the Click2Flash plugin by checking _Preferences -> Extensions -> folder "WebKit Plugins" -> Allow Click to Flash_. You will now have to manually start every flash content on a specific site.
+ * Омогућите Кликни-за-флеш прикључак чекирањем _Подешавања -> Проширења -> Вебкитови прикључци -> Дозволи Кликни-за-флеш_. Тако ћете морати ручно да покренете било који флеш садржај на некој страници.
 
-![Enable click2flash](http://img259.imageshack.us/img259/4106/screenshot2eb6f803.png)
+![Enable click2flash](http://imageshack.us/a/img849/1097/faqserbian2.png)
 
- * Use AdBlock to filter adverts _Menu Tools -> AdBlock -> Enable AdBlock_. If your filters list is empty, press _Options_ to add filter subscriptions or to create own rules.
+ * Користите Адблок за филтрирање реклама: _Мени Алатке -> Адблок -> Укључи Адблок_. Ако вам је списак филтера празан, кликните на _Опције_ да се претплатите на филтере или да направите сопствена правила.
 
-![Enable AdBlock](http://img823.imageshack.us/img823/2023/screenshotc0919bd7.png)
+![Enable AdBlock](http://imageshack.us/a/img443/7439/faqserbian3.png)
 
 ### I have heard that QupZilla supports importing bookmarks from other browsers, but I can't find this feature anywhere.
 This feature has been added in version 1.0.0-rc1. If you are using older version, please upgrade it either by downloading installable packages from github or from your distributions repository.   
