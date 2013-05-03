@@ -1,4 +1,4 @@
-Page translations: [[Контакт (српски)]]
+Page translations: [[Контакт]]
 ### Get help
  * send e-mail to **David Rosca** at `nowrep@gmail.com`
  * if you prefer Jabber/XMPP `nowrep@jabbim.cz`

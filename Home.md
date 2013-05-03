@@ -1,5 +1,5 @@
 # QupZilla
-Page translations: [[HOME (日本語)]] [[Почетна (српски)]]
+Page translations: [[HOME (日本語)]] [[Почетна]]
 ### About project
 QupZilla is a new, fast and secure open-source WWW browser. QupZilla is licensed under GPL version 3 or
  (at your option) any later version.  

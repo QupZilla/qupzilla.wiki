@@ -1,4 +1,4 @@
-Page translations: [[Аутори (српски)]]
+Page translations: [[Аутори]]
 ### Main developer
  * [David Rosca](https://github.com/nowrep) `nowrep@gmail.com`
 

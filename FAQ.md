@@ -1,4 +1,4 @@
-Page translations: [[FAQ (Spanish)]] [[FAQ (日本語)]] [[FAQ (српски)]]
+Page translations: [[FAQ (Spanish)]] [[FAQ (日本語)]] [[НПП]]
 ### I have been told to look for a file in my profile directory. So where are all my profile data stored?
 Please select the menu entry _Help -> Configuration Information_ and then scroll to the Paths section.
 
