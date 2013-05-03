@@ -83,7 +83,7 @@ and you have a backtrace of the crash that you can paste into your issue.
 Starting with version 1.3.0 QupZilla is able to generate a backtrace and to save it into a file when QupZilla crashes. You will find this file in
 
 
-    $HOME/username/.qupzilla/crashlog
+    $HOME/username/.config/qupzilla/crashlog
 
 
 However, this will only work, if QupZilla has been compiled with DEBUG support and with the GNU project debugger (gdb) installed. Please consult the documentation of your distribution.    
