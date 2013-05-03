@@ -1,10 +1,10 @@
-Available pages:
+Доступне странице:
 
- * [[Translating]] - How to translate
- * [[Themes]] - How to develop themes
- * [[Plugins]] - How to develop plugins
+ * [[Translating]] - Како преводити
+ * [[Themes]] - Како направити теме
+ * [[Plugins]] - Како направити прикључке
  * [Changelog](https://github.com/QupZilla/qupzilla/blob/master/CHANGELOG) - Full changelog
- * [[Bug reports]] - Read before open issue
- * [[FAQ]] - Frequently asked questions
- * [[Authors]] - List of all contributors
- * [[Contact]] - Get in touch with developers
+ * [[Bug reports]] - Прочитајте пре него пријавите грешку
+ * [[FAQ]] - Често постављена питања
+ * [[Authors]] - Списак свих доприносилаца
+ * [[Contact]] - Ступите у везу са програмерима
