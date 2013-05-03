@@ -1,6 +1,6 @@
 Преводи странице: [[FAQ]] [[FAQ (Spanish)]] [[FAQ (日本語)]]
 ### Речено ми је да потражим фајл у фасцикли мог профила. Где се налазе подаци мог профила?
-Изаберите из контекстног менија _Помоћ -> Подешавања програма_ и погледајте одељак „Путање“.
+Изаберите из контекстног менија _Помоћ -> Поставке програма_ и погледајте одељак „Путање“.
 
 ### Обележио сам страницу, икона звезде сија, али не могу да видим тај обележивач ни у менију ни у траци обележивача.
 Када додате обележивач помоћу звезде, аутоматски је смештена у фасциклу _неразврстани обележивачи_.   
@@ -9,7 +9,7 @@ _Неразврстани обележиваче_ ћете наћи само у 
       
 ### Не могу да сачувам ниједан обележивач и мој историјат је празан. Шта да радим?
 Најпре се уверите да имате инсталиран Кјут Скулајт прикључак (Qt SQLite). На Дебијану то је пакет `libqt4-sql-sqlite`.
-Ако га имате инсталираног а и даље имате проблем, покрените Капзилу са терминала и погледајте излаз.   
+Ако га имате инсталираног а и даље имате проблем, покрените Капзилу са терминала и погледајте испис.   
 Ако садржи нешто као   
 
     QSqlQuery::value: not positioned on a valid record   
@@ -23,31 +23,31 @@ _Неразврстани обележиваче_ ћете наћи само у 
 
  * У потпуности онемогућите подршку за флеш преко _Подешавања -> Прегледање -> Веб поставке -> Дозволи Нетскејпове прикључке (флеш)_
 
-![Disable flash support](http://imageshack.us/a/img526/6608/faqserbian1.png)
+![Искључи подршку за флеш](http://imageshack.us/a/img526/6608/faqserbian1.png)
 
  * Омогућите Кликни-за-флеш прикључак чекирањем _Подешавања -> Проширења -> Вебкитови прикључци -> Дозволи Кликни-за-флеш_. Тако ћете морати ручно да покренете било који флеш садржај на некој страници.
 
-![Enable click2flash](http://imageshack.us/a/img849/1097/faqserbian2.png)
+![Укључи кликни-за-флеш](http://imageshack.us/a/img849/1097/faqserbian2.png)
 
  * Користите Адблок за филтрирање реклама: _Мени Алатке -> Адблок -> Укључи Адблок_. Ако вам је списак филтера празан, кликните на _Опције_ да се претплатите на филтере или да направите сопствена правила.
 
-![Enable AdBlock](http://imageshack.us/a/img443/7439/faqserbian3.png)
+![Укључи Адблок](http://imageshack.us/a/img443/7439/faqserbian3.png)
 
-### I have heard that QupZilla supports importing bookmarks from other browsers, but I can't find this feature anywhere.
-This feature has been added in version 1.0.0-rc1. If you are using older version, please upgrade it either by downloading installable packages from github or from your distributions repository.   
-Then you will find the Import Bookmarks option in _Menu File -> Import Bookmarks..._ or in Bookmarks Manager.
-The importing wizard will then guide you through the importing process.
+### Чуо сам да Капзила подржава увоз обележивача из других прегледача, али не могу нигде да нађем ову могућност.
+Ова могућност је додата у издању 1.0.0-rc1. Ако користите старије издање, ажурирајте Капзилу преузимањем инсталационих пакета са Гитхаба или са ризнице ваше дистрибуције.   
+Увоз обележивача ћете наћи у _менију Фајл -> Увези обележиваче..._ или у Менаџеру обележивача.
+Чаробњак увоза ће вас затим водити кроз процес увожења обележивача.
 
-**Note:** The bookmarks backend will undergo various improvements for handling bookmarks. For more details look [here](https://github.com/QupZilla/qupzilla/issues/458), please.
+**Опаска:** Погон обележивача ће претрпети разна побољшања. За детаље погледајте [овде](https://github.com/QupZilla/qupzilla/issues/458).
 
-### Site xyz offers less features in QupZilla than in other browser, is it possbile to change User Agent?
-It might help, if you change the user agent in QupZilla. Starting with QupZilla version 1.1.8 you will be able to do so in the preferences:
+### Страница xyz има мање могућности у Капзили него у другим прегледачима, да ли је могуће променити корисничког агента?
+Можда ће помоћи ако промените корисничког агента. Од издања 1.1.8 Капзила подржава промену корисничког агента у подешавањима:
 
-![Change user agent](http://img33.imageshack.us/img33/921/screenshotfafaed89.png)
+![Промени корисничког агента](http://imageshack.us/a/img811/6906/faqserbian4.png)
 
-It is even possible to define a User Agent per site:
+Чак је могуће дефинисати корисничког агента по страници:
 
-![Change user agent](http://img89.imageshack.us/img89/664/screenshotd343ee79.png)
+![Промени корисничког агента](http://imageshack.us/a/img560/6476/faqserbian5.png)
 
 ### I have started QupZilla, but it looks very very different from screenshots (very ugly!).
 You have probably downloaded tarball for other Linux distributions and executed QupZilla from it.   
@@ -56,12 +56,12 @@ The exact path can be found directly from QupZilla: _Menu Help -> Informations a
 After restart, it should be ok now.   
 If you are not using tarball for other Linux distributions, please verify, that you did not forget to run make install.
 
-### How can I get command line output in Windows?
-You have to, obviously, run **qupzilla.exe** from command line. You will do it by following these steps:   
+### Како могу видети испис са командне линије у Виндоузу?
+Очигледно, морате да покренете **qupzilla.exe** са командне линије, пратећи следеће кораке:   
 
- * Open Start -> Run -> type `cmd.exe` -> Enter
- * Then you have to cd into directory where qupzilla.exe is. For example: `cd C:\\Program Files\QupZilla`
- * To get output, you have to run `qupzilla.exe 1> output.txt 2>&1` and output will be then written into output.txt file
+ * Отворите Start -> Run -> укуцајте `cmd.exe` -> притисните ENTER
+ * Онда морате да уђете у директоријум у ком се налази qupzilla.exe. На пример: `cd C:\\Program Files\QupZilla`
+ * Да бисте добили испис, покрените `qupzilla.exe 1> ispis.txt 2>&1` и испис ће бити у фајлу ispis.txt
 
 ### How will I be able to debug QupZilla in case of a crash?
 I assume you are using Linux and have _gdb_ installed:    
@@ -91,25 +91,25 @@ However, this will only work, if QupZilla has been compiled with DEBUG support a
 **Note:** Please remove `#` characters from your backtrace when you are pasting it into issue. Otherwise, you would reference issues with number following after `#` character.   
 The best way to send backtraces would be to upload them at [gist](https://gist.github.com)
    
-### I have successfully compiled QupZilla on FreeBSD, but when I tried to run it, only blank window appeared.
-There is problem with raster graphics system on FreeBSD with (probably) NVIDIA drivers.   
-You can workaround it by running QupZilla with native graphics system:
+### Успешно сам компајлирао Капзилу на FreeBSD-у, али кад је покренем појави с само празан прозор.
+Проблем је у растер графичком систему на FreeBSD системима са (вероватно) NVIDIA драјверима.   
+Можете заобићи проблем тако што ћете покренути Капзилу са изворним графичким системом:
 
     qupzilla -graphicssystem native
 
-but running with native graphics system is very slow.   
+али имајте на уму да ће Капзила бити веома спора са овим графичким системом.   
 
-To fix this issue, you have to set 3 sysctls:
+Да бисте то поправили морате поставити три _sysctl_ варијабле:
 ```
 kern.ipc.shmmax=67108864
 kern.ipc.shmall=32768
 kern.ipc.shm_allow_removed=1
 ```
 
-You can do it by
+Можете то да урадите тако што ћете
 
- * putting them in /etc/sysctl.conf and running `/etc/rc.d/sysctl restart`
- * set them manually with:
+ * унети их у /etc/sysctl.conf и покренути `/etc/rc.d/sysctl restart`
+ * поставити их ручно:
 ```
 sysctl kern.ipc.shmmax=67108864
 sysctl kern.ipc.shmall=32768
