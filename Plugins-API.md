@@ -1,3 +1,4 @@
+Page translations: [[АПИ прикључака]]
 ###Event handling
 In your subclass of PluginInterface class, some functions will be called from QupZilla. I will now explain how **event handling** works.   
 If you want your plugin to receive events from main QupZilla objects, you will have to register your plugin as an event handler for a specific event type.   
