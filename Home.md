@@ -52,8 +52,6 @@ If you want to contribute to QupZilla in any way, feel free to contact me at <no
 
 At the moment, I will be happy to find someone who can:  
 
-+ test QupZilla on MAC platform  
 + add new translations ([see](https://github.com/QupZilla/qupzilla/wiki/Translating) for more information)  
 + add new themes ([see](https://github.com/QupZilla/qupzilla/wiki/Themes) for more information)  
-+ implement Windows7API Taskbar features  
 + and more...  
