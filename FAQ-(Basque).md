@@ -1,11 +1,11 @@
 Orrialde Itzulpenak: [[FAQ (Spanish)]] [[FAQ (日本語)]] [[НПП]]
-### I have been told to look for a file in my profile directory. So where are all my profile data stored?
-Please select the menu entry _Help -> Configuration Information_ and then scroll to the Paths section.
+### Nire profil zuzenbidean agiri bat bilatzeko esan didate. Non biltegiratzen dira nire profilaren datu guztiak?
+Mesedez hautatu menuko sarreratan _Laguntza -> Itxurapen Argibideak_ eta orduan irristatu Helburuen atalera.
 
-### I have bookmarked a page, the star icon is shining, but I cannot see the bookmark in the Menu or in the bookmark panel. 
-When you add a bookmark from the star icon, it is automatically added to _unsorted bookmarks_ folder.   
-You will find _unsorted bookmarks_ only in the library `(Ctrl+Shift+O)`.   
-You can move the bookmark to other folder with the star icon or in the library.
+### Orrialde bat lastermarkatu dut, izar ikurra dizdiratsu dago, baina ez dut lastermarka ikusten Menuan edo lastermarka panelean. 
+Lastermarka bat izar ikurretik gehitzen duzunean, berezgaitasunez gehitzen da _antolatugabeko lastermarkak_ agiritegira.   
+_Antolatugabeko lastermarkak_ liburutegian bakarrik aurkituko dituzu `(Ktrl+Aldatu+O)`.   
+Lastermarka beste agiritegi batera mugitu dezakezu izar ikurrarekin edo liburutegian.
       
 ### I cannot save any bookmark and my history is empty. What should I do?
 At first, please check that you have installed the Qt SQLite plugin. On Debian, this package is called `libqt4-sql-sqlite`.
