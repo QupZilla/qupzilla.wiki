@@ -1,4 +1,3 @@
-Orrialde Itzulpenak: [[FAQ (Spanish)]] [[FAQ (日本語)]] [[НПП]]
 ### Nire profil zuzenbidean agiri bat bilatzeko esan didate. Non biltegiratzen dira nire profilaren datu guztiak?
 Mesedez hautatu menuko sarreratan _Laguntza -> Itxurapen Argibideak_ eta orduan irristatu Helburuen atalera.
 
