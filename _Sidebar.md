@@ -6,5 +6,5 @@ Orrialde eskuragarriak:
  * [Changelog](https://github.com/QupZilla/qupzilla/blob/master/CHANGELOG) - Aldaketa-ohar osoa
  * [[Bug reports]] - Irakurri arazo bat ireki aurretik
  * [[FAQ]] - Sarri egindako galderak
- * [[Egileak]] - Laguntzaile guztien zerrenda
+ * [[Authors]] - Laguntzaile guztien zerrenda
  * [[Contact]] - Jarri harremanetan garatzaileekin
