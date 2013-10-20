@@ -50,7 +50,7 @@ Agindu lerro interfazea ere erabili dezakezu QupZilla-rekiko elkarrekintzarako.
 ## Esku Hartu
 QupZilla-ra nolabaiteko ekarpena egitea nahi baduzu, sentitu aske nirekin harremanetan jartzeko <nowrep@gmail.com> argibideak lortzeko edo besterik gabe sortu adar bat :-)  
 
-Oraingoz, pozik egongo naiz hurrengoetan lagundu dezakeen norbait aurkitzerekin:  
+Oraingoz, pozik egongo naiz hurrengoetan lagundu dezakeen norbait aurkitzearekin:  
 
 + gehitu itzulpen berriak ([ikusi](https://github.com/QupZilla/qupzilla/wiki/Translating) argibide gehiagorako)  
 + gehitu azalgai berriak ([ikusi](https://github.com/QupZilla/qupzilla/wiki/Themes) argibide gehiagorako)  
