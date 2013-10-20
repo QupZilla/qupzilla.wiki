@@ -87,30 +87,30 @@ eta zure arazoan itsatsi dezakezun matxuraren atzera-aztarnaketa duzu.
     $HOME/username/.config/qupzilla/crashlog
 
 
-However, this will only work, if QupZilla has been compiled with DEBUG support and with the GNU project debugger (gdb) installed. Please consult the documentation of your distribution.    
+Horrela ere, honek lan egingo du bakarrik, QupZilla DEBUG sostenguarekin eraiki bada eta GNU egitasmo garbitzailea (gdb) ezarrita. Mesedez begiratu zure banaketaren agiritza.  
    
-**Note:** Please remove `#` characters from your backtrace when you are pasting it into issue. Otherwise, you would reference issues with number following after `#` character.   
-The best way to send backtraces would be to upload them at [gist](https://gist.github.com)
+**Oharra:** Mesedez kendu `#` hizkiak zure atzera-aztarnaketatik hau arazoan itsasten duzunean. Bestela, `#` hizkiaren ondorengo zenbakiko arazoetara bideratuko duzu.   
+Atzera-aztarnaketak bidaltzeko bide hoberena hauek [gist](https://gist.github.com)-ra igotzea da.
    
-### I have successfully compiled QupZilla on FreeBSD, but when I tried to run it, only blank window appeared.
-There is problem with raster graphics system on FreeBSD with (probably) NVIDIA drivers.   
-You can workaround it by running QupZilla with native graphics system:
+### Ongi bildu dut QupZilla FreeBSD sisteman, baina abiarazten saiatzen naizenean, leiho huts bat besterik ez da agertzen.
+Arazoak daude (zihurrenik) NVIDIA gidagailuak dituzten raster grafika sistemarekin FreeBSD-an.   
+Honen inguruan lan egin dezakezu QupZilla jatorrizko grafika sistemarekin abiaraziz:
 
     qupzilla -graphicssystem native
 
-but running with native graphics system is very slow.   
+baina jatorrizko grafika sistemarekin abiaraztea oso astiroa da.   
 
-To fix this issue, you have to set 3 sysctls:
+Arazo hau zuzentzeko, 3 sysctls ezarri behar duzu:
 ```
 kern.ipc.shmmax=67108864
 kern.ipc.shmall=32768
 kern.ipc.shm_allow_removed=1
 ```
 
-You can do it by
+Honela egin dezakezu
 
- * putting them in /etc/sysctl.conf and running `/etc/rc.d/sysctl restart`
- * set them manually with:
+ * hauek /etc/sysctl.conf-an jarriz eta `/etc/rc.d/sysctl restart` ekinez
+ * eskuz ezarri honekin:
 ```
 sysctl kern.ipc.shmmax=67108864
 sysctl kern.ipc.shmall=32768
