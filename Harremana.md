@@ -18,5 +18,5 @@ Zuzeneko harremana nahiago baduzu, mesedez batu gure IRC bidera hemen -> irc.fre
     Gela: #qupzilla
     Ataka: 7000
 
-Saiatzen naiz online ahal bezain egoten..    
+Saiatzen naiz online ahal bezain egoten.    
 Baina mesedez ohartu, ni **Txekiar Herkalderrian** (Europa Erdialdeko Ordutegia GMT+1) bizi naiz, hortaz online horren araberako orduetan egongo naiz :)
