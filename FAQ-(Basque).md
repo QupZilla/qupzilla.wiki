@@ -18,18 +18,18 @@ Honelako zerbait badu
 esanahi du zure profil datubasea hautsita dagoela. SQLite datubase ikuskatzaileren batekin aztertu dezakzu. Datubasea hutsik badago, orduan profil berri bat sortuz berreskuratu dezakezu.   
 Honek ez badu laguntzen, mesedez ireki arazo bat.
    
-### QupZilla is using a lot % of my CPU. What can I do to cool it down?
-Well, the problem with using excessive amount of processor time is very likely caused by some flash content running in the browser (most likely bad coded advertisement). You have 3 options to solve this:
+### QupZilla nire CPU-aren % handi bat erabiltzen ari da. Zer egin dezaket hozteko?
+Ongi, prozesagailu kopuru gehiegi erabiltzearen arazoa zihurrenik nabigatzailean ekinean dagoen flash edukiren batek eragina izango da (zihurreniik gaizki kodeaturiko iragarikia). 3 aukera dituzu hau konpontzeko:
 
- * Completely disable flash support by unchecking _Preferences -> Browsing -> Web Configuration -> Allow Netscape Plugins (Flash plugin)_
+ * Erabat ezgaitu flash sostengua deshautatuz _Hobespenak -> Nabigazioa -> Web Itxurapena -> Ahalbidetu Netscape Pluginak (Flash plugina)_
 
 ![Disable flash support](http://img811.imageshack.us/img811/9886/screenshot47dcee93.png)
 
- * Use the Click2Flash plugin by checking _Preferences -> Extensions -> folder "WebKit Plugins" -> Allow Click to Flash_. You will now have to manually start every flash content on a specific site.
+ * Erabili Click2Flash plugina hautatuz _Hobespenak -> Luzapenak -> "WebKit Pluginak" agiritegia -> Ahalbidetu Flash Klikatzea_. Orain eskuz abiarazi behar duzu flash eduki bakoitza toki bakoitzean.
 
 ![Enable click2flash](http://img259.imageshack.us/img259/4106/screenshot2eb6f803.png)
 
- * Use AdBlock to filter adverts _Menu Tools -> AdBlock -> Enable AdBlock_. If your filters list is empty, press _Options_ to add filter subscriptions or to create own rules.
+ * Erabili AdBlock iragarkiak iragazteko _Tresnak Menua-> AdBlock -> Gaitu AdBlock_. Zure iragazki zerrenda hutsik badago, sakatu _Aukerak_ iragazki harpidetzak gehitzeko edo zeure arauak sortzeko.
 
 ![Enable AdBlock](http://img823.imageshack.us/img823/2023/screenshotc0919bd7.png)
 
