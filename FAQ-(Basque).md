@@ -7,16 +7,16 @@ Lastermarka bat izar ikurretik gehitzen duzunean, berezgaitasunez gehitzen da _a
 _Antolatugabeko lastermarkak_ liburutegian bakarrik aurkituko dituzu `(Ktrl+Aldatu+O)`.   
 Lastermarka beste agiritegi batera mugitu dezakezu izar ikurrarekin edo liburutegian.
       
-### I cannot save any bookmark and my history is empty. What should I do?
-At first, please check that you have installed the Qt SQLite plugin. On Debian, this package is called `libqt4-sql-sqlite`.
-If you have it installed and you are still experiencing this issue, please run QupZilla from a terminal window and have a look at the output.   
-If it contains something like   
+### Ezin dut lastermarkarik gorde eta nire historia hutsik dago. Zer egin behar dut?
+Lehenik, mesedez egiaztatu Qt SQLite plugina ezarrita duzula. Debian-en, pakete hau `libqt4-sql-sqlite` deitzen da.
+Ezarrita baduzu eta oraindik arazo hau baduzu, mesedez ekin QupZilla terminal leiho batetik eta bota begirada bat irteerari.   
+Honelako zerbait badu   
 
     QSqlQuery::value: not positioned on a valid record   
     QSqlQuery::value: not positioned on a valid record
 
-it seems that your profile database is broken. You can check it by some SQLite database viewer. If the database is empty, then you can recover it by creating new profile.   
-If it doesn't help, please open an issue.
+esanahi du zure profil datubasea hautsita dagoela. SQLite datubase ikuskatzaileren batekin aztertu dezakzu. Datubasea hutsik badago, orduan profil berri bat sortuz berreskuratu dezakezu.   
+Honek ez badu laguntzen, mesedez ireki arazo bat.
    
 ### QupZilla is using a lot % of my CPU. What can I do to cool it down?
 Well, the problem with using excessive amount of processor time is very likely caused by some flash content running in the browser (most likely bad coded advertisement). You have 3 options to solve this:
