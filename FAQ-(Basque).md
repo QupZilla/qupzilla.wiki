@@ -43,11 +43,11 @@ The importing wizard will then guide you through the importing process.
 ### Site xyz offers less features in QupZilla than in other browser, is it possbile to change User Agent?
 It might help, if you change the user agent in QupZilla. Starting with QupZilla version 1.1.8 you will be able to do so in the preferences:
 
-![Change user agent](http://img33.imageshack.us/img33/921/screenshotfafaed89.png)
+![Change user agent](http://imageshack.us/a/img197/7512/a2g9.jpg)
 
 It is even possible to define a User Agent per site:
 
-![Change user agent](http://img89.imageshack.us/img89/664/screenshotd343ee79.png)
+![Change user agent](http://imageshack.us/a/img201/860/idgl.jpg)
 
 ### I have started QupZilla, but it looks very very different from screenshots (very ugly!).
 You have probably downloaded tarball for other Linux distributions and executed QupZilla from it.   
