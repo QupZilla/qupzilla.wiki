@@ -49,38 +49,39 @@ Gune bakoitzerako Erabiltzaile Ordezkari bat ere zehaztu daiteke:
 
 ![Change user agent](http://imageshack.us/a/img201/860/idgl.jpg)
 
-### I have started QupZilla, but it looks very very different from screenshots (very ugly!).
-You have probably downloaded tarball for other Linux distributions and executed QupZilla from it.   
-You need to move files from `/usr/share/qupzilla` directory in tarball to (probably) `/usr/share/qupzilla` directory in your system.   
-The exact path can be found directly from QupZilla: _Menu Help -> Informations about application -> Paths -> Data_   
-After restart, it should be ok now.   
-If you are not using tarball for other Linux distributions, please verify, that you did not forget to run make install.
+### QupZilla abiarazi dut, baina oso ezberdina ikusten da ikusleiho-argazkiekin alderatuz (oso itsusia!).
+Zihurrenik beste Linux banaketatik jeitsi duzu tarball-a eta QupZilla bertatik abirazi.
+   
+Agiriak mugitu behar dituzu `/usr/share/qupzilla` tarball zuzenbidetik (zihurrenik) zure sistemako `/usr/share/qupzilla` zuzenbidera.   
+Helburu zehatza QupZilla-tik bertatik aurkitu daiteke: _Laguntza Menua -> Aplikazioari buruzko argibideak -> Helburuak -> Datuak_   
+Berrabiarazi ondoren, orain ongi egon behar da.   
+Beste Linux banaketa bateko tarball-a erabiltzen ari bazara, mesedez egiaztatu ez duzula ahazten ezarpena egin ekitea.
 
-### How can I get command line output in Windows?
-You have to, obviously, run **qupzilla.exe** from command line. You will do it by following these steps:   
+### Nola lortu dezaket agindu lerro irteera Windows-en?
+Argi dago, **qupzilla.exe** ekin behar duzula agindu lerrotik. Hau hurrengo urratsak jarraituz egingo duzu:   
 
- * Open Start -> Run -> type `cmd.exe` -> Enter
- * Then you have to cd into directory where qupzilla.exe is. For example: `cd C:\\Program Files\QupZilla`
- * To get output, you have to run `qupzilla.exe 1> output.txt 2>&1` and output will be then written into output.txt file
+ * Ireki Hasiera -> Ekin -> idatzi `cmd.exe` -> Sartu
+ * Orduan qupzilla.exe dagoen zuzenbidea cd behar duzu. Adibidez: `cd C:\\Programa Agiriak\QupZilla`
+ * Irteera lortzeko, `qupzilla.exe 1> output.txt 2>&1` ekin behar duzu eta irteera orduan irteerako irteera.txt agirian idatziko da.
 
-### How will I be able to debug QupZilla in case of a crash?
-I assume you are using Linux and have _gdb_ installed:    
-At first, you will have to build QupZilla with debugging symbols. For this, please add `CONFIG += debug` into the _src/defines.pri_ file.   
-Then start a debugging session:
+### Nola egin dezaket QupZilla-ren garbiketa matxuratzen bada?
+Suposatzen dut Linux erabiltzen ari zarela eta _gdb_ ezarrita duzula:    
+Lehenik, QupZilla garbiketa sinboloekin eraiki behar duzu. Honetarako, mesedez gehitu `CONFIG += debug` _src/defines.pri_ agiriaren barnean.   
+Orduan abiarazi garbiketa saioa:
 
     gdb ./path/to/your/compiled/qupzilla
 
-You will get into _gdb_ prompt. Type:
+Hemen sartuko zara _gdb_ prompt. Idatzi:
 
     start
 
-QupZilla should be running now. Make the steps to reproduce the crash and _gdb_ will inform you about that. Now type:
+QupZilla orain abiarazi egingo da. Jarraitu matxura berregieko urratsak eta _gdb_-ek argibideak emango dizkizu. Orain idatzi:
 
     backtrace
 
-and you have a backtrace of the crash that you can paste into your issue.
+eta zure arazoan itsatsi dezakezun matxuraren atzera-aztarnaketa duzu.
 
-Starting with version 1.3.0 QupZilla is able to generate a backtrace and to save it into a file when QupZilla crashes. You will find this file in
+1.3.0 bertsiotik hasita QupZilla gai da atzera-aztarnatzeko eta hau agiri batean gordetzeko QupZilla matxuratzen denean. Agiri hau hemen aurkituko duzu
 
 
     $HOME/username/.config/qupzilla/crashlog
