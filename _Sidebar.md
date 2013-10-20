@@ -6,5 +6,5 @@ Available pages:
  * [Changelog](https://github.com/QupZilla/qupzilla/blob/master/CHANGELOG) - Full changelog
  * [[Bug reports]] - Read before open issue
  * [[FAQ]] - Frecuently asked questions
- * [[Authors]] - Contributors List
+ * [[Authors]] - Contributors list
  * [[Contact]] - Developers contact
