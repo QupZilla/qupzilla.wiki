@@ -1,4 +1,3 @@
-Orrialde itzulpenak: [[Контакт]]
 ### Lortu laguntza
  * bidali post@ **David Rosca**-ri `nowrep@gmail.com`
  * nahiago baduzu Jabber/XMPP `nowrep@jabbim.cz`
