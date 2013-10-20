@@ -23,7 +23,7 @@ Ongi, prozesagailu kopuru gehiegi erabiltzearen arazoa zihurrenik nabigatzailean
 
  * Erabat ezgaitu flash sostengua deshautatuz _Hobespenak -> Nabigazioa -> Web Itxurapena -> Ahalbidetu Netscape Pluginak (Flash plugina)_
 
-![Disable flash support](http://img811.imageshack.us/img811/9886/screenshot47dcee93.png)
+![Disable flash support](http://imageshack.us/a/img545/3156/5pwu.jpg)
 
  * Erabili Click2Flash plugina hautatuz _Hobespenak -> Luzapenak -> "WebKit Pluginak" agiritegia -> Ahalbidetu Flash Klikatzea_. Orain eskuz abiarazi behar duzu flash eduki bakoitza toki bakoitzean.
 
