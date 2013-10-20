@@ -1,5 +1,5 @@
 # QupZilla
-Page translations: [[HOME (日本語)]] [[Почетна]] [[ETXEA]]
+Page translations: [[HOME (日本語)]] [[Почетна]] [[HASIERA]][[ETXEA]]
 ### About project
 QupZilla is a new, fast and secure open-source WWW browser. QupZilla is licensed under GPL version 3 or
  (at your option) any later version.  
