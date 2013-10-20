@@ -23,15 +23,15 @@ Ongi, prozesagailu kopuru gehiegi erabiltzearen arazoa zihurrenik nabigatzailean
 
  * Erabat ezgaitu flash sostengua deshautatuz _Hobespenak -> Nabigazioa -> Web Itxurapena -> Ahalbidetu Netscape Pluginak (Flash plugina)_
 
-![Disable flash support](http://imageshack.us/a/img545/3156/5pwu.jpg)
+![Disable flash support](http://imageshack.us/a/img443/556/5qr7.jpg)
 
  * Erabili Click2Flash plugina hautatuz _Hobespenak -> Luzapenak -> "WebKit Pluginak" agiritegia -> Ahalbidetu Flash Klikatzea_. Orain eskuz abiarazi behar duzu flash eduki bakoitza toki bakoitzean.
 
-![Enable click2flash](http://img259.imageshack.us/img259/4106/screenshot2eb6f803.png)
+![Enable click2flash](http://imageshack.us/a/img545/3156/5pwu.jpg)
 
  * Erabili AdBlock iragarkiak iragazteko _Tresnak Menua-> AdBlock -> Gaitu AdBlock_. Zure iragazki zerrenda hutsik badago, sakatu _Aukerak_ iragazki harpidetzak gehitzeko edo zeure arauak sortzeko.
 
-![Enable AdBlock](http://img823.imageshack.us/img823/2023/screenshotc0919bd7.png)
+![Enable AdBlock](http://imageshack.us/a/img36/1952/rd4d.jpg)
 
 ### I have heard that QupZilla supports importing bookmarks from other browsers, but I can't find this feature anywhere.
 This feature has been added in version 1.0.0-rc1. If you are using older version, please upgrade it either by downloading installable packages from github or from your distributions repository.   
