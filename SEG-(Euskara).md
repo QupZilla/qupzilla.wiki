@@ -107,7 +107,7 @@ kern.ipc.shmall=32768
 kern.ipc.shm_allow_removed=1
 ```
 
-Honela egin dezakezu
+Honela egin dezakezu:
 
  * hauek /etc/sysctl.conf-an jarriz eta `/etc/rc.d/sysctl restart` ekinez
  * eskuz ezarri honekin:
