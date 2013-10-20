@@ -93,7 +93,7 @@ Horrela ere, honek lan egingo du bakarrik, QupZilla DEBUG sostenguarekin eraiki 
 Atzera-aztarnaketak bidaltzeko bide hoberena hauek [gist](https://gist.github.com)-ra igotzea da.
    
 ### Ongi bildu dut QupZilla FreeBSD sisteman, baina abiarazten saiatzen naizenean, leiho huts bat besterik ez da agertzen.
-Arazoak daude (zihurrenik) NVIDIA gidagailuak dituzten raster grafika sistemarekin FreeBSD-an.   
+Arazoak daude (zihurrenik) NVIDIA gidagailuak dituztenean raster grafika sistemarekin FreeBSD-an.   
 Honen inguruan lan egin dezakezu QupZilla jatorrizko grafika sistemarekin abiaraziz:
 
     qupzilla -graphicssystem native
