@@ -28,20 +28,20 @@ Agindu lerro interfazea ere erabili dezakezu QupZilla-rekiko elkarrekintzarako.
     Erabilpena: qupzilla [aukerak] URL
 
     QupZilla aukerak:
-      -h or --help                            irarkitu mezu hau 
-      -a or --authors                         irarkitu QupZilla egileak 
-      -v or --version                         irarkitu QupZilla bertsioa
+      -h edo --help                            irarkitu mezu hau 
+      -a edo --authors                         irarkitu QupZilla egileak 
+      -v edo --version                         irarkitu QupZilla bertsioa
 
       -p=PROFILE or --profile=PROFILE         hasi adierazitako profilarekin 
-      -ne or --no-extensions                  hasi luzapenak gabe 
+      -ne edo --no-extensions                  hasi luzapenak gabe 
 
     QupZilla hasiera agindu aukerak:
-      -nt or --new-tab                        ireki hegats berria
-      -nw or --new-window                     ireki leiho berria
-      -pb or --private-browsing               hasi nabigazio pribatua
-      -dm or --download-manager               erakutsi jeisketa kudeatzailea
-      -ct=URL or --current-tab=URL            ireki URL-a oraingo hegatsan
-      -ow=URL or --open-window=URL            ireki URL-a leiho berrian
+      -nt edo --new-tab                        ireki hegats berria
+      -nw edo --new-window                     ireki leiho berria
+      -pb edo --private-browsing               hasi nabigazio pribatua
+      -dm edo --download-manager               erakutsi jeisketa kudeatzailea
+      -ct=URL edo --current-tab=URL            ireki URL-a oraingo hegatsan
+      -ow=URL edo --open-window=URL            ireki URL-a leiho berrian
 
      Adibidea: qupzilla http://www.google.com-ek
               QupZilla google.com orrialdearekin abiaraziko du
