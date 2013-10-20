@@ -33,19 +33,19 @@ Ongi, prozesagailu kopuru gehiegi erabiltzearen arazoa zihurrenik nabigatzailean
 
 ![Enable AdBlock](http://imageshack.us/a/img36/1952/rd4d.jpg)
 
-### I have heard that QupZilla supports importing bookmarks from other browsers, but I can't find this feature anywhere.
-This feature has been added in version 1.0.0-rc1. If you are using older version, please upgrade it either by downloading installable packages from github or from your distributions repository.   
-Then you will find the Import Bookmarks option in _Menu File -> Import Bookmarks..._ or in Bookmarks Manager.
-The importing wizard will then guide you through the importing process.
+### Entzun dut QupZilla-k beste nabigatzaileetatik lastermarkak inportatzea sostengatzen duela, baina ezin dut ezaugarri hau inon aurkitu.
+Ezaugarri hau 1.0.0-rc1 bertsioan gehitu zen. Bertsio zahar bat erabiltzen ari bazara, mesedez eguneratu pakete ezargarriak jeitsiz github-etik edo zure banaketa biltegitik.   
+Orduan Inportatu Lastermarkak aukera hemen aurkituko duzu _Agiria Menua -> Inportatu Lastermarkak..._ edo Lastermarka Kudeatzailean.
+Inportazio laguntzaileak inportazio aurrerabidean zehar gidatuko zaitu.
 
-**Note:** The bookmarks backend will undergo various improvements for handling bookmarks. For more details look [here](https://github.com/QupZilla/qupzilla/issues/458), please.
+**Oharra:** Lastermarka atzealdeak hobekuntza ugari izango ditu lastermarken kudeaketarako. Xehetasun gehiagorako ikusi [hemen](https://github.com/QupZilla/qupzilla/issues/458), mesedez.
 
-### Site xyz offers less features in QupZilla than in other browser, is it possbile to change User Agent?
-It might help, if you change the user agent in QupZilla. Starting with QupZilla version 1.1.8 you will be able to do so in the preferences:
+### xyz guneak ezaugarri gutxiago eskaintzen ditu QupZilla-rekin beste nabigatzaileekin baino, aldatu daiteke Erabiltzaile Ordezkaria?
+Horrek lagundu dezake, QupZilla-ren erabiltzaile ordezkaria aldatzen baduzu. QupZilla 1.1.8 bertsiotik hasita hobespenetan egin ahal izango duzu hori:
 
 ![Change user agent](http://imageshack.us/a/img197/7512/a2g9.jpg)
 
-It is even possible to define a User Agent per site:
+Gune bakoitzerako Erabiltzaile Ordezkari bat ere zehaztu daiteke:
 
 ![Change user agent](http://imageshack.us/a/img201/860/idgl.jpg)
 
