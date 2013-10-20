@@ -1,27 +1,27 @@
 # QupZilla
 Orrialde itzulpenak: [[HOME (日本語)]] [[Почетна]]
 ### Egitasmoari buruz
-QupZilla is a new, fast and secure open-source WWW browser. QupZilla is licensed under GPL version 3 or
- (at your option) any later version.  
-This project has been started mainly for educational reasons to learn Qt/C++ basics.  
-From the basic idea of writing a simple web browser it grew up to an every day usable very fast web browser. Though it cannot be a full replacement for big browsers like Firefox (yet). However it can be, and surely is, a fast & small alternative to quickly browse the web.  
+QupZilla iturburu-irekiko WWW nabigatzaile berri, azkar eta segurua da. QupZilla GPL 3 bertsioa baimenpean dago edo
+ (zure aukeran) bertsio berriago batean.  
+Egitasmo hau nagusiki hezkuntza arrazoiengaitik hasia dago, Qt/C++ ohinarriak ikasteko.  
+Hasierako web nabigatzaile arrunt bat idaztearen ideiatik egunero erabili daitekeen web nabigatzaile azkar batera arte hazi da. Horrela ere ezin da Firefox bezalako nabigatzaile handien ordezkapen osoa izan (oraindik). Horrela ere izan daiteke, eta zihurrenik da, web-ean bizkor nabigatzeko aukera azkar eta txiki bat.  
 
 
-QupZilla is developed and maintained by the project owner `David Rosca <nowrep@gmail.com>` with help from other contributors, mainly in graphics and translations to foreign languages.
+QupZilla `David Rosca <nowrep@gmail.com>` egitasmoaren jabeak garatzen eta mantentzen du beste laguntzaile batzuen ekarpenarekin, nagusiki grafika eta beste hizkuntzetarako itzulpenetan.
 
 ### Ezaugarriak
-With every version, QupZilla is trying to include new features. Currently QupZilla implements all standard web browser features. In addition to this, QupZilla provides a lot of interesting features like  
+Bertsio bakoitzarekin, QupZilla saiatzen da ezaugarri berriak gehitzen. Une honetan QupZilla-k web nabigatzaile estandar guztiak barneratzen ditu. Honen gehigarri bezala, QupZilla-k ezaugarri interesgarri ugari hornitzen ditu, adibidez:  
 
 
-+ Very fast startup - QupZilla is ready to use at lightning speed  
-+ Very fast browsing - with QWebKit core, QupZilla renders pages in a moment  
-+ SSL Certificate Manager - never lets you visit pages with bad certificates without notification  
-+ Search Engines Manager - with OpenSearch support and suggestions  
-+ Browser Themes - with themes support, you can easily make your browser look unique!  
-+ Speed Dial - access your favourite pages easily
-+ Windows 7 API - QupZilla is using Windows 7 TaskBar JumpLists and background blur  
-+ Cross Platform - supports for all major platforms and allows to use it everywhere  
-+ Extensions - AdBlock, GreaseMonkey, Mouse Gesture, Access Keys Navigation and more ... 
++ Abiarazpen oso azkarra - QupZilla erabiltzeko gertu dago tximistaren abiaduran
++ Nabigazio oso azkarra - QWebKit nukleoarekin, QupZilla-k orrialdeak une batean aurkezten ditu
++ SSL Egiaztagiri Kudeatzailea - inoiz ez dizu egiaztari gaitza duten orrialdeak ikusten uzten jakinarazpen gabe  
++ Bilaketa Gailu Kudeatzailea - OpenSearch sostengu eta iradokizunekin  
++ Nabigatzaile Azalgaiak - azalgai sostenguarekin, erraz egin dezakezu zure nabigatzailearen irudia bakarra izatea!  
++ Abiarazpen Azkarra - sartu zure orrialde gogokoenetara erraz
++ Windows 7 API - QupZilla-k Windows 7 Eginkizun-Barra, Jauzi-Zerrenda eta barren lausopena erabiltzen ditu  
++ Plataforma anitzekoa - plataforma nagusi guztiak sostengatzen ditu eta edonon erabiltzea ahalbidetzen dizu  
++ Luzapenak - AdBlock, GreaseMonkey, Sagu Keinua, Sarbide Giltza Nabigazioa eta gehiago ... 
 
 Agindu lerro interfazea ere erabili dezakezu QupZilla-rekiko elkarrekintzarako.  
 
