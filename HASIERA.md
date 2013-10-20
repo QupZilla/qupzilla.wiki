@@ -1,6 +1,6 @@
 # QupZilla
-Page translations: [[HOME (日本語)]] [[Почетна]]
-### About project
+Orrialde itzulpenak: [[HOME (日本語)]] [[Почетна]]
+### Egitasmoari buruz
 QupZilla is a new, fast and secure open-source WWW browser. QupZilla is licensed under GPL version 3 or
  (at your option) any later version.  
 This project has been started mainly for educational reasons to learn Qt/C++ basics.  
@@ -9,7 +9,7 @@ From the basic idea of writing a simple web browser it grew up to an every day u
 
 QupZilla is developed and maintained by the project owner `David Rosca <nowrep@gmail.com>` with help from other contributors, mainly in graphics and translations to foreign languages.
 
-### Features
+### Ezaugarriak
 With every version, QupZilla is trying to include new features. Currently QupZilla implements all standard web browser features. In addition to this, QupZilla provides a lot of interesting features like  
 
 
@@ -23,35 +23,35 @@ With every version, QupZilla is trying to include new features. Currently QupZil
 + Cross Platform - supports for all major platforms and allows to use it everywhere  
 + Extensions - AdBlock, GreaseMonkey, Mouse Gesture, Access Keys Navigation and more ... 
 
-You can also use a command line interface to interact with QupZilla.  
+Agindu lerro interfazea ere erabili dezakezu QupZilla-rekiko elkarrekintzarako.  
 
-    Usage: qupzilla [options] URL
+    Erabilpena: qupzilla [aukerak] URL
 
-    QupZilla options:
-      -h or --help                            print this message 
-      -a or --authors                         print QupZilla authors 
-      -v or --version                         print QupZilla version 
+    QupZilla aukerak:
+      -h or --help                            irarkitu mezu hau 
+      -a or --authors                         irarkitu QupZilla egileak 
+      -v or --version                         irarkitu QupZilla bertsioa
 
-      -p=PROFILE or --profile=PROFILE         start with specified profile 
-      -ne or --no-extensions                  start without extensions 
+      -p=PROFILE or --profile=PROFILE         hasi adierazitako profilarekin 
+      -ne or --no-extensions                  hasi luzapenak gabe 
 
-    Options to control running QupZilla:
-      -nt or --new-tab                        open new tab
-      -nw or --new-window                     open new window
-      -pb or --private-browsing               start private browsing
-      -dm or --download-manager               show download manager
-      -ct=URL or --current-tab=URL            open URL in current tab
-      -ow=URL or --open-window=URL            open URL in new window
+    QupZilla hasiera agindu aukerak:
+      -nt or --new-tab                        ireki hegats berria
+      -nw or --new-window                     ireki leiho berria
+      -pb or --private-browsing               hasi nabigazio pribatua
+      -dm or --download-manager               erakutsi jeisketa kudeatzailea
+      -ct=URL or --current-tab=URL            ireki URL-a oraingo hegatsan
+      -ow=URL or --open-window=URL            ireki URL-a leiho berrian
 
-     Example: qupzilla http://www.google.com
-              will run QupZilla with google.com page
-              (or add tab with google.com if already running)
+     Adibidea: qupzilla http://www.google.com-ek
+              QupZilla google.com orrialdearekin abiaraziko du
+              (edo hegats bat gehitu google.com-rekin jadanik ekinean badago)
 
-## Getting Involved
+## Esku Hartu
 If you want to contribute to QupZilla in any way, feel free to contact me at <nowrep@gmail.com> for information or just fork me :-)  
 
 At the moment, I will be happy to find someone who can:  
 
-+ add new translations ([see](https://github.com/QupZilla/qupzilla/wiki/Translating) for more information)  
-+ add new themes ([see](https://github.com/QupZilla/qupzilla/wiki/Themes) for more information)  
-+ and more...  
++ gehitu itzulpen berriak ([ikusi](https://github.com/QupZilla/qupzilla/wiki/Translating) argibide gehiagorako)  
++ gehitu azalgai berriak ([ikusi](https://github.com/QupZilla/qupzilla/wiki/Themes) argibide gehiagorako)  
++ eta gehiago...
