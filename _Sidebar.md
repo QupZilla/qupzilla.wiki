@@ -1,10 +1,10 @@
-Available pages:
+Orrialde eskuragarriak:
 
- * [[Translating]] - How to translate
- * [[Themes]] - How to develop themes
- * [[Plugins]] - How to develop plugins
- * [Changelog](https://github.com/QupZilla/qupzilla/blob/master/CHANGELOG) - Full changelog
- * [[Bug reports]] - Read before open issue
- * [[FAQ]] - Frequently asked questions
- * [[Authors]] - List of all contributors
- * [[Contact]] - Get in touch with developers
+ * [[Translating]] - Nola itzuli
+ * [[Themes]] - Nola garatu azalgaiak
+ * [[Plugins]] - Nola garatu pluginak
+ * [Changelog](https://github.com/QupZilla/qupzilla/blob/master/CHANGELOG) - Aldaketa-ohar osoa
+ * [[Bug reports]] - Irakurri arazo bat ireki aurretik
+ * [[FAQ]] - Sarri egindako galderak
+ * [[Egileak]] - Laguntzaile guztien zerrenda
+ * [[Contact]] - Jarri harremanetan garatzaileekin
