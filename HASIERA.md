@@ -48,9 +48,9 @@ Agindu lerro interfazea ere erabili dezakezu QupZilla-rekiko elkarrekintzarako.
               (edo hegats bat gehitu google.com-rekin jadanik ekinean badago)
 
 ## Esku Hartu
-If you want to contribute to QupZilla in any way, feel free to contact me at <nowrep@gmail.com> for information or just fork me :-)  
+QupZilla-ra nolabaiteko ekarpena egitea nahi baduzu, sentitu aske nirekin harremanetan jartzeko <nowrep@gmail.com> argibideak lortzeko edo besterik gabe sortu adar bat :-)  
 
-At the moment, I will be happy to find someone who can:  
+Oraingoz, pozik egongo naiz hurrengoetan lagundu dezakeen norbait aurkitzerekin:  
 
 + gehitu itzulpen berriak ([ikusi](https://github.com/QupZilla/qupzilla/wiki/Translating) argibide gehiagorako)  
 + gehitu azalgai berriak ([ikusi](https://github.com/QupZilla/qupzilla/wiki/Themes) argibide gehiagorako)  
