@@ -1,4 +1,4 @@
-Page translations: [[Пријаве грешака]]
+Page translations: [[Пријаве грешака]] [[Akats Jakinarazpena]]
 
 First let me thank you for downloading and trying QupZilla!
 
