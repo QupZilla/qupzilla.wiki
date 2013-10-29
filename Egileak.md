@@ -1,3 +1,5 @@
+Orrialde gehiago Euskaraz: [[HASIERA]] - [[Akats Jakinarazpena]] - [[SEG (Euskara)]] - [[Harremana]]
+
 ### Garatzaile nagusia
  * [David Rosca](https://github.com/nowrep) `nowrep@gmail.com`
 
