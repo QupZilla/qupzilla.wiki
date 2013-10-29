@@ -1,3 +1,5 @@
+Orrialde gehiago Euskaraz: [[HASIERA]] - [[Akats Jakinarazpena]] - [[Egileak]] - [[Harremana]]
+
 ### Nire profil zuzenbidean agiri bat bilatzeko esan didate. Non biltegiratzen dira nire profilaren datu guztiak?
 Mesedez hautatu menuko sarreratan _Laguntza -> Itxurapen Argibideak_ eta orduan irristatu Helburuen atalera.
 
