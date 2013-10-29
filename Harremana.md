@@ -1,3 +1,5 @@
+Orrialde gehiago Euskaraz: [[HASIERA]] - [[SEG (Euskara)]] - [[Akats Jakinarazpena]] - [[Egileak]]
+
 ### Lortu laguntza
  * bidali post@ **David Rosca**-ri `nowrep@gmail.com`
  * nahiago baduzu Jabber/XMPP `nowrep@jabbim.cz`
