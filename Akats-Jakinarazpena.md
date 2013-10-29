@@ -1,4 +1,3 @@
-Page translations: [[Пријаве грешака]]
 
 Lehenik utzidazu eskerrak ematen QupZilla jeitsi eta erabiltzeagaitik!
 
