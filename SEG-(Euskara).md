@@ -18,7 +18,7 @@ esanahi du zure profil datubasea hautsita dagoela. SQLite datubase ikuskatzailer
 Honek ez badu laguntzen, mesedez ireki arazo bat.
    
 ### QupZilla nire CPU-aren % handi bat erabiltzen ari da. Zer egin dezaket hozteko?
-Ongi, prozesagailu kopuru gehiegi erabiltzearen arazoa zihurrenik nabigatzailean ekinean dagoen flash edukiren batek eragina izango da (zihurreniik gaizki kodeaturiko iragarikia). 3 aukera dituzu hau konpontzeko:
+Ongi, prozesagailu kopuru gehiegi erabiltzearen arazoa zihurrenik nabigatzailean ekinean dagoen flash edukiren batek eragina izango da (zihurreniik gaizki kodeaturiko iragarkia). 3 aukera dituzu hau konpontzeko:
 
  * Erabat ezgaitu flash sostengua deshautatuz _Hobespenak -> Nabigazioa -> Web Itxurapena -> Ahalbidetu Netscape Pluginak (Flash plugina)_
 
