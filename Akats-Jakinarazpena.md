@@ -45,7 +45,7 @@ Hau egiteko mesedez ikusi [[SEG (Euskara)]] eta bota begirada bat gai haueri
 
 - Nola lortu dezaket agindu lerro irteera Windows-en?
 
-- Nola garbitu dezaket QupZilla matxuratzen bada?
+- Nola egin dezaket QupZilla-ren garbiketa matxuratzen bada?
 
 Guri ideia bat emateko, zure arazoa QupZilla, Qt edo QtWebkit buruzkoa den QtTestBrowser-rekin berregiten saiatu zaitezke. Mesedez jeitsi bertsio egokia:
 
