@@ -1,5 +1,6 @@
 # QupZilla
-Orrialde itzulpenak: [[HOME (日本語)]] [[Почетна]]
+Orrialde gehiago Euskaraz: [[SEG (Euskara)]] - [[Akats Jakinarazpena]] - [[Egileak]] - [[Harremana]]
+
 ### Egitasmoari buruz
 QupZilla iturburu-irekiko WWW nabigatzaile berri, azkar eta segurua da. QupZilla GPL 3 bertsioa baimenpean dago edo
  (zure aukeran) bertsio berriago batean.  
