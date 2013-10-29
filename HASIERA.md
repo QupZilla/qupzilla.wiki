@@ -32,7 +32,7 @@ Agindu lerro interfazea ere erabili dezakezu QupZilla-rekiko elkarrekintzarako.
       -a edo --authors                         irarkitu QupZilla egileak 
       -v edo --version                         irarkitu QupZilla bertsioa
 
-      -p=PROFILE or --profile=PROFILE          hasi adierazitako profilarekin 
+      -p=PROFILE edo --profile=PROFILE         hasi adierazitako profilarekin 
       -ne edo --no-extensions                  hasi luzapenak gabe 
 
     QupZilla hasiera agindu aukerak:
