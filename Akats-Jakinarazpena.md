@@ -1,64 +1,66 @@
 Page translations: [[Пријаве грешака]]
 
-First let me thank you for downloading and trying QupZilla!
+Lehenik utzidazu eskerrak ematen QupZilla jeitsi eta erabiltzeagaitik!
 
-Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check two things first, before you open an issue:
+QupZilla egonkortzat hartzen bada ere, gertatu daiteke, arazoren bat izatea baldintza oso bakanen batean erabiltzerakoan. Horrela bada lehenik bi gauza egiaztatzea eskatzen dizugu, arazo bat ireki aurretik:
 
-1. Make sure, that you have the current QupZilla release installed (Version 1.4.4, released 01.09.2013).
+1. Zihurtatu, QupZilla-ren oraingo argitalpena duzula ezarrita (1.4.4 bertsioa, 2013.09.01-ean argitaratua).
 
-2. Have a look at the [[FAQ]], if your issue is described and provides you with a proper solution.
+2. Bota begirada bat [[SEG (Euskara)]]-ri, ea zure arazoa bertan azaltzen den eta konponbide egokia ematen dizun.
 
-3. Search within the already filed [issues](https://github.com/QupZilla/qupzilla/issues) for the same or a similar issue and a solution respectively.
+3. Bilatu jadanik agiritutako [arazoak](https://github.com/QupZilla/qupzilla/issues) arazo berdina edo antzekoa dutenak eta konponbide bat duten.
 
-If neither works, please open an issue [here](https://github.com/QupZilla/qupzilla/issues) and provide the following information:
+Ezerk ez badu konpontzen, mesedez ireki arazo bat [hemen](https://github.com/QupZilla/qupzilla/issues) eta eman hurrengo argibideak:
 
-### **What steps will reproduce the problem?**
-To identify your problem quickly, please briefly describe the procedure and steps that will lead to your problem.
+### **Zer urratsek berregingo dute arazoa?**
+Zure arazoa azkar ezaguteko, mesedez azaldu laburki zure arazora eraman zaituzten jarraipidea eta urratsak.
 
-_Example description:_
+_Adibide azalpena:_
 
-1. Start QupZilla
+1. Abiarazi QupZilla
 
-2. Open link http://yourlink.xyz
+2. Ireki http://zurelotura.xyz lotura
 
-3. Click on symbol ABC
+3. Klikatu ABC sinboloan
 
-4. QupZilla does not work as expected
+4. QupZillak ez du itxaron bezala lan egiten
 
 
-### **What is the expected behaviour? What do you see instead?**
-Please let us know, what should happen when you perform the action described above.
+### **Zer jokabide itxaroten da? Zer ikusten duzu ordez?**
+Mesedez jakinarazi diezaguzu, zer gertatu behar den gainean azalduriko ekintza burutzen duzunean.
 
-_Example:_
-When clicking on symbol ABC, a window DEF should open. But nothing happens.
+_Adibidea:_
+ABC sinboloa klikatutakoan, leiho DEF bat ireki behar da. Baina ez da ezer gertatzen.
 
-### **What version of the application are you using? Which operating system?**
+### **Aplikazioaren zein bertsio erabiltzen duzu? Zein sistema eragile?**
 
-Please select Help -> Configuration Information and paste the contents of this page into your bug report.
+Mesedez hautatu Laguntza -> Itxurapen Argibideak eta itsatsi orrialde honetako edukiak zure akats jakinarazpenean.
 
-_Example:_
+_Adibidea:_
 
-![Configuration Information](http://img194.imageshack.us/img194/8995/screenshot653ad7c8.png)
+![Itxurapen Argibideak](http://imageshack.us/a/img855/3875/j8m2.jpg)
 
-### **Please provide any additional information below.**
+### **Mesedez eman edozein argibide gehigarri behean.**
 
-It will help us also, if you run QupZilla in a terminal window and paste the output into the bug report.
-For doing this please refer to the [[FAQ]] and have a look at the topics
+Lagundu gaitzake ere, QupZilla terminal leiho batean ekiten baduzu eta irteera akats jakinarazpenean itsasten baduzu.
+Hau egiteko mesedez ikusi [[SEG (Euskara)]] eta bota begirada bat gai haueri
 
-- How can I get command line output in Windows?
+- Nola lortu dezaket agindu lerro irteera Windows-en?
 
-- How can I debug QupZilla in case of crash?
+- Nola garbitu dezaket QupZilla matxuratzen bada?
 
-To give us an idea, whether your issue is related to QupZilla, Qt or QtWebkit you might try to reproduce it with the QtTestBrowser. Please download the appropriate version:
+Guri ideia bat emateko, zure arazoa QupZilla, Qt edo QtWebkit buruzkoa den QtTestBrowser-rekin berregiten saiatu zaitezke. Mesedez jeitsi bertsio egokia:
 
 [Windows](http://dl.dropbox.com/u/42835431/qttestbrowser_win.zip)
 
-[Linux Sources + 64 Bit Version](http://dl.dropbox.com/u/42835431/qtestbrowser.tar.gz)
+[Linux Iturburuak + 64 Bit Bertsioa](http://dl.dropbox.com/u/42835431/qtestbrowser.tar.gz)
 
-Run the QtTestBrowser, follow the steps you have described above and let us know, if you are able to reproduce your issue with it - or not.
+Ekin QtTestBrowser, jarraitu gainean azaldu dituzun urratsak eta jakinarazi diezaguzu honekin zure arazoa berregiteko gai zaren - edo ez.
 
 ***
 
-Our goal is to continuously improve QupZilla and of course give support to solve your issue quickly. The more and detailed information you provide the more quickly we are able to identify and solve your issue. Thank you for your cooperation.
+Gure asmoa QupZilla etengabe hobetzea eta noski zure arazoak azkar konpontzeko sostengua ematea da.
+Zenbat eta argibide xehetuagoa eman zure arazoa azkarrago ezagutu eta konpontzeko gai izango gara.
+Mila esker zure laguntzagaitik.
 
 ***
