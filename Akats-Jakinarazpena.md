@@ -1,4 +1,3 @@
-
 Lehenik utzidazu eskerrak ematen QupZilla jeitsi eta erabiltzeagaitik!
 
 QupZilla egonkortzat hartzen bada ere, gertatu daiteke, arazoren bat izatea baldintza oso bakanen batean erabiltzerakoan. Horrela bada lehenik bi gauza egiaztatzea eskatzen dizugu, arazo bat ireki aurretik:
