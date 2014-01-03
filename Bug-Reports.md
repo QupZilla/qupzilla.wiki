@@ -38,7 +38,7 @@ Please select Help -> Configuration Information and paste the contents of this p
 
 _Example:_
 
-![Configuration Information](http://img194.imageshack.us/img194/8995/screenshot653ad7c8.png)
+![Configuration Information](http://img21.imageshack.us/img21/7476/hpo7.png)
 
 ### **Please provide any additional information below.**
 
