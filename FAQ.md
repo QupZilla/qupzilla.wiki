@@ -24,11 +24,11 @@ Well, the problem with using excessive amount of processor time is very likely 
 
  * Completely disable flash support by unchecking _Preferences -> Browsing -> Web Configuration -> Allow Netscape Plugins (Flash plugin)_
 
-![Disable flash support](http://img811.imageshack.us/img811/9886/screenshot47dcee93.png)
+![Disable flash support](http://img856.imageshack.us/img856/3928/g97p.png)
 
- * Use the Click2Flash plugin by checking _Preferences -> Extensions -> folder "WebKit Plugins" -> Allow Click to Flash_. You will now have to manually start every flash content on a specific site.
+ * Use the Click2Flash plugin by checking _Preferences -> Extensions -> folder "WebKit Plugins" -> Allow Click to Flash_. You will now have to start every flash content on a specific site manually.
 
-![Enable click2flash](http://img259.imageshack.us/img259/4106/screenshot2eb6f803.png)
+![Enable click2flash](http://img546.imageshack.us/img546/1481/t1rx.png)
 
  * Use AdBlock to filter adverts _Menu Tools -> AdBlock -> Enable AdBlock_. If your filters list is empty, press _Options_ to add filter subscriptions or to create own rules.
 
@@ -41,24 +41,24 @@ The importing wizard will then guide you through the importing process.
 
 **Note:** The bookmarks backend will undergo various improvements for handling bookmarks. For more details look [here](https://github.com/QupZilla/qupzilla/issues/458), please.
 
-### Site xyz offers less features in QupZilla than in other browser, is it possbile to change User Agent?
-It might help, if you change the user agent in QupZilla. Starting with QupZilla version 1.1.8 you will be able to do so in the preferences:
+### Site xyz offers less features in QupZilla than in other browser, is it possible to change the User Agent?
+It might help, if you change the user agent in QupZilla. Starting with QupZilla version 1.1.8 you will be able to do this in the preferences:
 
-![Change user agent](http://img33.imageshack.us/img33/921/screenshotfafaed89.png)
+![Change user agent](http://img854.imageshack.us/img854/9035/1vyz.png)
 
 It is even possible to define a User Agent per site:
 
-![Change user agent](http://img89.imageshack.us/img89/664/screenshotd343ee79.png)
+![Change user agent](http://img593.imageshack.us/img593/5648/s9qc.png)
 
-### I have started QupZilla, but it looks very very different from screenshots (very ugly!).
-You have probably downloaded tarball for other Linux distributions and executed QupZilla from it.   
-You need to move files from `/usr/share/qupzilla` directory in tarball to (probably) `/usr/share/qupzilla` directory in your system.   
+### I have started QupZilla, but it looks very very different from the screenshots (very ugly!).
+You have probably downloaded a tarball for another Linux distribution and executed QupZilla from it.   
+You need to move files from `/usr/share/qupzilla` directory in the tarball to (probably) `/usr/share/qupzilla` directory in your system.   
 The exact path can be found directly from QupZilla: _Menu Help -> Informations about application -> Paths -> Data_   
-After restart, it should be ok now.   
-If you are not using tarball for other Linux distributions, please verify, that you did not forget to run make install.
+After a restart of QupZilla, it should work.   
+If you are not using a tarball for another Linux distribution, please verify, that you did not forget to run make install.
 
 ### How can I get command line output in Windows?
-You have to, obviously, run **qupzilla.exe** from command line. You will do it by following these steps:   
+You have to, obviously, run **qupzilla.exe** from command line. You will be able do it by following these steps:   
 
  * Open Start -> Run -> type `cmd.exe` -> Enter
  * Then you have to cd into directory where qupzilla.exe is. For example: `cd C:\\Program Files\QupZilla`
@@ -92,13 +92,13 @@ However, this will only work, if QupZilla has been compiled with DEBUG support a
 **Note:** Please remove `#` characters from your backtrace when you are pasting it into issue. Otherwise, you would reference issues with number following after `#` character.   
 The best way to send backtraces would be to upload them at [gist](https://gist.github.com)
    
-### I have successfully compiled QupZilla on FreeBSD, but when I tried to run it, only blank window appeared.
+### I have successfully compiled QupZilla on FreeBSD, but when I try to run it, only a blank window appears.
 There is problem with raster graphics system on FreeBSD with (probably) NVIDIA drivers.   
-You can workaround it by running QupZilla with native graphics system:
+You can workaround it by running QupZilla with the native graphics system:
 
     qupzilla -graphicssystem native
 
-but running with native graphics system is very slow.   
+Please note, that running QupZilla with the native graphics system is very slow.   
 
 To fix this issue, you have to set 3 sysctls:
 ```
