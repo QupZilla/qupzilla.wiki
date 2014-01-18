@@ -1,10 +1,10 @@
 Available pages:
 
- * [[Translating]] - How translate
- * [[Themes]] - How develop themes
- * [[Plugins]] - How develop plugins
+ * [[Translating]] - How to translate
+ * [[Themes]] - How to develop themes
+ * [[Plugins]] - How to develop plugins
  * [Changelog](https://github.com/QupZilla/qupzilla/blob/master/CHANGELOG) - Full changelog
  * [[Bug reports]] - Read before open issue
- * [[FAQ]] - Frecuently asked questions
+ * [[FAQ]] - Frequently asked questions
  * [[Authors]] - Contributors list
  * [[Contact]] - Developers contact
