@@ -117,6 +117,10 @@ sysctl kern.ipc.shmall=32768
 sysctl kern.ipc.shm_allow_removed=1
 ```
 
+### I am not able to load a specific https:// website. What can I do?
+The QtNetwork stack (unlike other browsers network stacks) does not support a fallback from the TLSv1 handshake to SSLv3. Thus, if a specific server does not understand the TLSv1 handshake, QupZilla is not able to load this specific website.
+To enable QupZilla to overcome this issue, it uses list of known not-working servers and automatically uses SSLv3 for them. Please report any not-working site, so that this list can be updated.
+
 ***
 
 ***
