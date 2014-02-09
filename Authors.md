@@ -1,4 +1,4 @@
-Page translations: [[Аутори]] [[Egileak]]
+Page translations: [[Аутори]] - [[Egileak]] - [[Autores]]
 ### Main developer
  * [David Rosca](https://github.com/nowrep) `nowrep@gmail.com`
 
