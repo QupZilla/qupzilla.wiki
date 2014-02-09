@@ -49,7 +49,7 @@ También puedes usar el intérprete de órdenes para interacturar con QupZilla.
 ## Colaboración
 Si quieres colaborar con QupZilla de alguna forma, no dudes en escribirme a <nowrep@gmail.com> para más información o simplemente haz un "fork" de QupZilla  :-)  
 
-Por el momento, seré más feliz que un regaliz si encuentro a alguien que:  
+Seré más feliz que un regaliz si encuentro a alguien que:  
 
 + añada nuevas traducciones ([visita](https://github.com/QupZilla/qupzilla/wiki/Translating) para más información)  
 + añada nuevos temas ([visita](https://github.com/QupZilla/qupzilla/wiki/Themes) para más información)  
