@@ -22,7 +22,7 @@ QupZilla trata de añadir nuevas funcionalidades con cada versión. Actualmeten 
 + Multiplatforma - soporta todas las plataformas más populares y permite que se use en cualquier parte  
 + Extensiones - AdBlock, GreaseMonkey, gestos del ratón, teclas de acceso de navegacióny mucho más... 
 
-You can also use a command line interface to interact with QupZilla.  
+También puedes usar el intérprete de órdenes para interacturar con QupZilla.  
 
     Usage: qupzilla [options] URL
 
@@ -46,11 +46,11 @@ You can also use a command line interface to interact with QupZilla.
               will run QupZilla with google.com page
               (or add tab with google.com if already running)
 
-## Getting Involved
-If you want to contribute to QupZilla in any way, feel free to contact me at <nowrep@gmail.com> for information or just fork me :-)  
+## Colaboración
+Si quieres colaborar con QupZilla de alguna forma, no dudes en escribirme a <nowrep@gmail.com> para más información o simplemente haz un "fork" de QupZill  :-)  
 
-At the moment, I will be happy to find someone who can:  
+Por el momento, seré más feliz que un regaliz si encuentro a alguien que:  
 
-+ add new translations ([see](https://github.com/QupZilla/qupzilla/wiki/Translating) for more information)  
-+ add new themes ([see](https://github.com/QupZilla/qupzilla/wiki/Themes) for more information)  
-+ and more...  
++ añada nuevas traducciones ([visita](https://github.com/QupZilla/qupzilla/wiki/Translating) para más información)  
++ añada nuevos temas ([see](https://github.com/QupZilla/qupzilla/wiki/Themes) para más información)  
++ y mucho más...  
