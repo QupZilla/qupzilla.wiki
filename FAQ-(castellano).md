@@ -63,9 +63,9 @@ Necesitas mover archivos de    /usr/share/qupzilla a  /usr/share/qupzilla en tu 
 Para encontrar la ruta: Ayuda->Información acerca de la aplicación->Rutas->Datos.
 Después de reiniciarlo, debería estar bien.
 
-**¿Cómo puedo obtener el comando de la línea de salida (output) en Windows?**
+**¿Cómo puedo obtener la salida del intérprete de órdenes en Windows?**
 
-Tienes que, obviamente, ejecutar qupzilla.exe en una línea de comando. Puedes hacerlo siguiendo estos pasos:
+Tienes que, obviamente, ejecutar qupzilla.exe en el intérprete de órdenes (cmd). Puedes hacerlo siguiendo estos pasos:
 
   * Abre Inicio->Ejecutar-> escribe  cmd.exe  -> Intro.
 
