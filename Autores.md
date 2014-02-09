@@ -25,7 +25,7 @@
  * [Vasilis Tsivikis](https://github.com/vasitsiv) `vasitsiv.dev@gmail.com` Griego
  * Oleg Brezhnev `oleg-423@yandex.ru` Ruso
  * [Sérgio Marques](https://github.com/smarquespt) `smarquespt@gmail.com` Portugués
- * Alexandre Carvalho `alexandre05@live.com` Brazilian Portugués
+ * Alexandre Carvalho `alexandre05@live.com` Portugués brasileño
  * [Mladen Pejaković](https://github.com/pejakm) `pejakm@gmail.com` Serbio
  * Unink-Lio `unink4451@163.com` Chino
  * [Wu Cheng-Hong](https://github.com/stuarch) `stu2731652@gmail.com` Chino tradicional
