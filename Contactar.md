@@ -1,5 +1,5 @@
 ### Recibe ayuda
- * envía un correo a **David Rosca** at `nowrep@gmail.com`
+ * envía un correo a **David Rosca** `nowrep@gmail.com`
  * si prefieres Jabber/XMPP `nowrep@jabbim.cz`
  * abre una [incidencia](https://github.com/QupZilla/qupzilla/issues/new) en el sistema de incidencias de GitHub
 
