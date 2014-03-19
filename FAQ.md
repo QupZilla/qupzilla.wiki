@@ -35,11 +35,13 @@ Well, the problem with using excessive amount of processor time is very likely 
 ![Enable AdBlock](http://img823.imageshack.us/img823/2023/screenshotc0919bd7.png)
 
 ### I have heard that QupZilla supports importing bookmarks from other browsers, but I can't find this feature anywhere.
-This feature has been added in version 1.0.0-rc1. If you are using older version, please upgrade it either by downloading installable packages from github or from your distributions repository.   
-Then you will find the Import Bookmarks option in _Menu File -> Import Bookmarks..._ or in Bookmarks Manager.
-The importing wizard will then guide you through the importing process.
+This feature has been added in version 1.0.0-rc1.
 
-**Note:** The bookmarks backend will undergo various improvements for handling bookmarks. For more details look [here](https://github.com/QupZilla/qupzilla/issues/458), please.
+You will find the Import Bookmarks option in _Menu File -> Bookmarks -> Organize Bookmarks_:
+
+![iq1](http://img833.imageshack.us/img833/7034/0gfq.png)
+
+The importing wizard will then guide you through the importing process. As you can see you will be able to export your bookmarks as well.
 
 ### Site xyz offers less features in QupZilla than in other browser, is it possible to change the User Agent?
 It might help, if you change the user agent in QupZilla. Starting with QupZilla version 1.1.8 you will be able to do this in the preferences:
