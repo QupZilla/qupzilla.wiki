@@ -51,9 +51,11 @@ For doing this please refer to the [[FAQ]] and have a look at the topics
 
 To give us an idea, whether your issue is related to QupZilla, Qt or QtWebkit you might try to reproduce it with the QtTestBrowser. Please download the appropriate version:
 
-[Windows](http://dl.dropbox.com/u/42835431/qttestbrowser_win.zip)
+[Windows](http://cloud.qupzilla.com/public.php?service=files&t=2a0214626c89a171d10e6a4ff8074b4e)
 
-[Linux Sources + 64 Bit Version](http://dl.dropbox.com/u/42835431/qtestbrowser.tar.gz)
+[Linux/ Qt4](http://cloud.qupzilla.com/public.php?service=files&t=e05650e3f9cf53343efcda2d3a01f1b1)
+
+[Linux/ Qt5](http://cloud.qupzilla.com/public.php?service=files&t=06a6356e8aa8723b0a555133c172fcc2)
 
 Run the QtTestBrowser, follow the steps you have described above and let us know, if you are able to reproduce your issue with it - or not.
 
