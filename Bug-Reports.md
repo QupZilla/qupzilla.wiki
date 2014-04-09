@@ -55,7 +55,7 @@ To give us an idea, whether your issue is related to QupZilla, Qt or QtWebkit yo
 
 [Linux/ Qt4](http://cloud.qupzilla.com/public.php?service=files&t=e05650e3f9cf53343efcda2d3a01f1b1)
 
-[Linux/ Qt5](http://cloud.qupzilla.com/public.php?service=files&t=06a6356e8aa8723b0a555133c172fcc2)
+[Linux/ Qt5](http://cloud.qupzilla.com/public.php?service=files&t=15d78bb1cf2b813aa5a496c0a8b063a7)
 
 Run the QtTestBrowser, follow the steps you have described above and let us know, if you are able to reproduce your issue with it - or not.
 
