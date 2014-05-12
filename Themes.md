@@ -46,5 +46,5 @@ Look at the default themes included in QupZilla to get some basic ideas for crea
 Basically, it is only required to have a theme.info, theme.license and main.css file in the theme root directory. You may, or may not, put all images in a separate folder. But I encourage you to do so as it makes any further edits in the theme much easier.
 
 ## Testing in QupZilla
-The theme folder must be moved into the themes location (found from Menu Help -> Informations about application -> Paths -> Themes). Your theme will now appear in the Theme list in Preferences.   
+The theme folder must be moved into the themes location (found from Menu Help -> Configuration Information -> Paths -> Themes). Your theme will now appear in the Theme list in Preferences.   
 _Tip:_ You do not have to restart QupZilla after you made some changes. Just open the Preferences and click on Apply.
