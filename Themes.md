@@ -33,9 +33,9 @@ A theme can also contain a `theme.license` file for licensing and a `theme.png` 
    
 theme.info template:   
 
-    Name: Name of your theme   
-    Author: Your name   
-    Short Description: Short description of your theme   
+    Name: Name of your theme
+    Author: Your name
+    Short Description: Short description of your theme
     Long Description: Long description of your theme
 
 Please do NOT add new lines to the description.
@@ -47,4 +47,5 @@ Basically, it is only required to have a theme.info, theme.license and main.css 
 
 ## Testing in QupZilla
 The theme folder must be moved into the themes location (found from Menu Help -> Configuration Information -> Paths -> Themes). Your theme will now appear in the Theme list in Preferences.   
+From 1.6 version, themes can also be loaded from $CONFIGDIR/themes (`~/.config/qupzilla/themes` on Linux)
 _Tip:_ You do not have to restart QupZilla after you made some changes. Just open the Preferences and click on Apply.
