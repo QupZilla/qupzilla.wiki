@@ -42,6 +42,7 @@ You can also use a command line interface to interact with QupZilla.
       -dm or --download-manager               show download manager
       -ct=URL or --current-tab=URL            open URL in current tab
       -ow=URL or --open-window=URL            open URL in new window
+      --fullscreen                            show in full screen
 
      Example: qupzilla http://www.google.com
               will run QupZilla with google.com page
