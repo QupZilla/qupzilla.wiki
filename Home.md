@@ -34,16 +34,18 @@ You can also use a command line interface to interact with QupZilla.
 
       -p=PROFILE or --profile=PROFILE         start with specified profile 
       -ne or --no-extensions                  start without extensions 
+      -po or --portable                       start in portable mode
 
     Options to control running QupZilla:
       -nt or --new-tab                        open new tab
       -nw or --new-window                     open new window
       -pb or --private-browsing               start private browsing
       -dm or --download-manager               show download manager
+      -fs or --fullscreen                     toggle fullscreen
+      -nr or --no-remote                      open new browser instance
       -ct=URL or --current-tab=URL            open URL in current tab
       -ow=URL or --open-window=URL            open URL in new window
-      --fullscreen                            show in full screen
-
+      
      Example: qupzilla http://www.google.com
               will run QupZilla with google.com page
               (or add tab with google.com if already running)
