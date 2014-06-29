@@ -2,13 +2,19 @@ Page translations: [[Пријаве грешака]] [[Akats Jakinarazpena]]
 
 First let me thank you for downloading and trying QupZilla!
 
-Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check three things first, before you open an issue:
+### **General**
+
+Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check the following points first, before you open an issue:
 
 1. Make sure, that you have installed the latest QupZilla release (Version 1.6.6, released 12.05.2014).
 
-2. Have a look at the [[FAQ]], if your issue is described here and provides you a proper solution.
+2. Create a fresh profile (`Preferences->General->Profiles`), restart QupZilla and check if your issue still appears.
 
-3. Search within the already filed [issues](https://github.com/QupZilla/qupzilla/issues) for the same or a similar issue and a solution respectively.
+3. Ensure, that your issue is reproducible!
+
+4. Have a look at the [[FAQ]] and check, if your issue is described here and provides you a proper solution.
+
+5. Search within the already filed [issues](https://github.com/QupZilla/qupzilla/issues) for the same or a similar issue and a solution respectively.
 
 If neither works, please open an issue [here](https://github.com/QupZilla/qupzilla/issues) and provide the following information:
 
