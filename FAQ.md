@@ -9,15 +9,15 @@ You will find _unsorted bookmarks_ only in the library `(Ctrl+Shift+O)`. 
 You can move the bookmark to other folder with the star icon or in the library.
       
 ### (3) I cannot save any bookmark and my history is empty. What should I do?
-At first, please check that you have installed the Qt SQLite plugin. On Debian, this package is called `libqt4-sql-sqlite`.
+At first, please check that you have installed the Qt SQLite plugin. On Debian this package is called `libqt4-sql-sqlite` and `libqt5sql5` respectively on qt5.
 If you have it installed and you are still experiencing this issue, please run QupZilla from a terminal window and have a look at the output.   
 If it contains something like   
 
     QSqlQuery::value: not positioned on a valid record   
     QSqlQuery::value: not positioned on a valid record
 
-it seems that your profile database is broken. You can check it by some SQLite database viewer. If the database is empty, then you can recover it by creating new profile.   
-If it doesn't help, please open an issue.
+it seems that your profile database is broken. You can check it with some SQLite database viewer like [sqliteman](http://sqliteman.com) for example. If the database is empty, then you can recover it by creating a new profile.   
+If this does not help, please open an [issue](https://github.com/QupZilla/qupzilla/issues).
    
 ### (4) QupZilla is using a lot % of my CPU. What can I do to cool it down?
 Well, the problem with using excessive amount of processor time is very likely caused by some flash content running in the browser (most likely bad coded advertisement). You have 3 options to solve this:
@@ -123,7 +123,7 @@ sysctl kern.ipc.shm_allow_removed=1
 The QtNetwork stack (unlike other browsers network stacks), which is a part of the Qt Framework, does not support a fallback from the TLSv1 handshake to SSLv3. Thus, if a specific server does not understand the TLSv1 handshake, QupZilla is not able to load this specific website.
 To allow QupZilla to overcome this issue, it uses a list of known non-working servers and automatically sets SSLv3 as handshaking protocol for them.
 
-Starting with version 1.6.3 non-working servers can be added by the user to QupZillas configuration file `settings.ini`, which is located in the profile directory.
+Starting with version 1.6.3 non-working servers can be added by the user to QupZilla's configuration file `settings.ini`, which is located in the profile directory.
 
 If you find a specific https:// website, that might be affected by this issue, close QupZilla and open the configuration file with an editor of your choice. Go to the section `[Web-Browser-Settings]` and look for the parameter `SSLv3Sites=`. Per default the following servers are included:
 
@@ -131,7 +131,8 @@ If you find a specific https:// website, that might be affected by this issue, c
 
 Just add this specific website to this section, save the configuration file and you're done!
 
-
+### (12) QupZilla's blog says, that nested bookmark folders are supported. I do not find this in QupZilla yet.
+The support for nested or multi-level bookmarks will be available in the next major version 1.8.x. However, this feature has already been introduced in the [git](https://github.com/QupZilla/qupzilla) repository. If you cannot wait for the next release, please download a current snapshot and compile it.
 
 ***
 
