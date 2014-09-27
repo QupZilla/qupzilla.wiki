@@ -24,15 +24,15 @@ Well, the problem with using excessive amount of processor time is very likely 
 
  * Completely disable flash support by unchecking _Preferences -> Browsing -> Web Configuration -> Allow Netscape Plugins (Flash plugin)_
 
-![Disable flash support](http://img856.imageshack.us/img856/3928/g97p.png)
+![Disable flash support](http://i.imgur.com/WCw9FNi.png)
 
  * Use the Click2Flash plugin by checking _Preferences -> Extensions -> folder "WebKit Plugins" -> Allow Click to Flash_. You will now have to start every flash content on a specific site manually.
 
-![Enable click2flash](http://img546.imageshack.us/img546/1481/t1rx.png)
+![Enable click2flash](http://i.imgur.com/eazChPq.png)
 
- * Use AdBlock to filter adverts _Menu Tools -> AdBlock -> Enable AdBlock_. If your filters list is empty, press _Options_ to add filter subscriptions or to create own rules.
+ * Use AdBlock to filter adverts _Menu Tools -> AdBlock -> Enable AdBlock_. If your filters list is empty, press _Options_ to add filter subscriptions or to create your own rules.
 
-![Enable AdBlock](http://img823.imageshack.us/img823/2023/screenshotc0919bd7.png)
+![Enable AdBlock](http://i.imgur.com/ZNRoJDK.png)
 
 ### (5) I have heard that QupZilla supports importing bookmarks from other browsers, but I can't find this feature anywhere.
 This feature has been added in version 1.0.0-rc1.
@@ -46,7 +46,7 @@ The importing wizard will then guide you through the importing process. As you c
 ### (6) Site xyz offers less features in QupZilla than in other browser, is it possible to change the User Agent?
 It might help, if you change the user agent in QupZilla. Starting with QupZilla version 1.1.8 you will be able to do this in the preferences:
 
-![Change user agent](http://img854.imageshack.us/img854/9035/1vyz.png)
+![Change user agent](http://i.imgur.com/xTisrCU.png)
 
 It is even possible to define a User Agent per site:
 
@@ -132,7 +132,11 @@ If you find a specific https:// website, that might be affected by this issue, c
 Just add this specific website to this section, save the configuration file and you're done!
 
 ### (12) QupZilla's blog says, that nested bookmark folders are supported. I do not find this in QupZilla yet.
-The support for nested or multi-level bookmarks will be available in the next major version 1.8.x. However, this feature has already been introduced in the [git](https://github.com/QupZilla/qupzilla) repository. If you cannot wait for the next release, please download a current snapshot and compile it.
+Starting with version 1.8.0 nested or multi-level bookmarks are fully supported. 
+
+![multi-level](http://i.imgur.com/tsJUGoF.png)
+
+Please check, if this version is available for your distribution and install it.
 
 ***
 
