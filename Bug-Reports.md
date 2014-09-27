@@ -6,7 +6,7 @@ First let me thank you for downloading and trying QupZilla!
 
 Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check the following points first, before you open an issue:
 
-1. Make sure, that you have installed the latest QupZilla release (Version 1.6.6, released 12.05.2014).
+1. Make sure, that you have installed the latest QupZilla release (Version 1.8.0, released 26.09.2014).
 
 2. Create a fresh profile (`Preferences->General->Profiles`), restart QupZilla and check if your issue still appears.
 
@@ -44,7 +44,7 @@ Please select Help -> Configuration Information and paste the contents of this p
 
 _Example:_
 
-![Configuration Information](http://img21.imageshack.us/img21/7476/hpo7.png)
+![Configuration Information](http://i.imgur.com/fSsYdIk.png)
 
 ### **Please provide any additional information below.**
 
