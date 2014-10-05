@@ -138,6 +138,21 @@ Starting with version 1.8.0 nested or multi-level bookmarks are fully supported.
 
 Please check, if this version is available for your distribution and install it.
 
+### (13) Will QupZilla support the blink web rendering engine used in Chromium?
+QtWebEngine is a new Web Engine in Qt (using Chromium with Blink), which has been introduced in Qt-5.4.0. It is not yet in Alpha stage, however, it is already possible to build and run QupZilla with it. Given the fact that Chromium uses multi-process architecture, a lot of the API is now asynchronous (instead of synchronous as in QtWebKit). As a consequence a lot of advanced features in QupZilla will have to be adapted to this change. For now, those features are simply disabled. The next QupZilla major release 2.0.0 will use the QtWebEngine only. Currently there is no release date planned for this, because the QtWebEngine is still under heavy development.
+
+You can try QupZilla with QtWebEngine using the qtwebengine branch by cloning this with:
+
+`linux:~>git clone -b qtwebengine https://github.com/QupZilla/qupzilla.git`
+
+To build QupZilla you will have to install libqt-5.4.0 and of course libqt5-qtwebengine. The package names might be different depending on your distribution. Then you can start compiling QupZilla by invoking
+
+`linux:~>qmake DEFINES+=NO_SYSTEM_DATAPATH`
+
+It is recommended to build QupZilla with NO_SYSTEM_DATAPATH, so it can be run directly from the \bin directory instead of installing it system-wide.
+
+Please keep in my mind, that this branch is experimental and not every feature, that you might know from QupZilla 1.8.x, is available. Due to this fact please do not open issues for this branch on the issue tracker!
+
 ***
 
 ***
