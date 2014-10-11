@@ -65,6 +65,12 @@ To give us an idea, whether your issue is related to QupZilla, Qt or QtWebkit yo
 
 Run the QtTestBrowser, follow the steps you have described above and let us know, if you are able to reproduce your issue with it - or not.
 
+_Please note: The Linux/ Qt4 archive includes a QtTestBrowser binary in the \bin directory. In case, that this binary can not be executed, you will have to rebuild QtTestBrowser. You will get the following error, when you try to run it from a terminal window:_
+
+`bash: ./QtTestBrowser: cannot execute binary file`
+
+_The Linux/ Qt5 archive does not include a binary._
+
 ***
 
 Our goal is to continuously improve QupZilla and of course give support to solve your issue quickly. The more and detailed information you provide the more quickly we are able to identify and solve your issue. Thank you for your cooperation.
