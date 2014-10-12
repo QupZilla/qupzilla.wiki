@@ -153,6 +153,66 @@ It is recommended to build QupZilla with NO_SYSTEM_DATAPATH, so it can be run di
 
 Please keep in my mind, that this branch is experimental and not every feature, that you might know from QupZilla 1.8.x, is available. Due to this fact please do not open issues for this branch on the issue tracker!
 
+### (14) Does QupZilla support Firefox and/ or Chrome extensions?
+
+To answer this questions we would like to give you some background information about APIs and dependencies at a high technical level.
+
+**Firefox Extensions**<br />
+Generally speaking it is possible to support firefox extensions via XUL (XML User Interface Language), which is Mozilla's XML-based language for building user interfaces of applications like firefox. These
+extensions are also known as traditional or classic. Due to the fact, that XUL is a completely different framework than Qt, there is no reasonable factor and benefit to mix two or more UI frameworks.
+The other type of firefox extensions, which are known as restartless or bootstrapped, may be supported, but it takes to much effort to implement them.
+
+**Chrome Extensions**<br />
+From a technical point of view Chrome extensions are the same as the restartless or bootstrapped firefox extensions. In addition, because of the multi-process architecture, they support asynchronous messaging
+between extension and browser and between other extensions. Although it may be possible to somehow support these extensions, it is just too much effort again.
+It has to be mentioned, that there will probably be a huge impact on the performance of QupZilla, as all extensions will run in one single process in QtWebkit - which is not the case with Chrome.
+
+**Conclusion:** Firefox and Chrome extension are currently not supported in QupZilla. Generally, it is not the goal of the project. It never was and never will be.
+
+Please consider, that even without Firefox or Chrome extensions QupZilla is a full-featured web browser! Thus, it comes with many features, that provide the almost same functionality with a high integration into your browsing experience:
+
+**AdBlock**<br />
+AdBlock was designed to subscribe to 3rd party filter lists and/ or to create own filter lists. By selecting suitable filter subscriptions it will be possible to achieve a functionality, that comes close to ghostery or noscript.
+
+**FlashBlock**<br />
+Blocks unwanted flash content. User-defined whitelist entries are supported.
+
+**Mouse Gestures**<br />
+Provides support for navigating in webpages by mouse gestures
+
+**GreaseMonkey**<br />
+Provides support for userscripts (www.userscripts.org)
+
+**Access Key Navigation**<br />
+Provides support for navigating in webpages by keyboard shortcuts
+
+**Personal Information Manager**<br />
+Adds the ability for Qupzilla to store some personal data for filling out formulars in the web
+
+**Speed-Dial**<br />
+The name says it all
+
+**RSS**<br />
+Basic RSS reader implementation
+
+**Autoscroll**<br />
+Provides support for autoscroll with middle mouse button
+
+**Videoner**<br />
+Opens video links from video sharing services in an external program
+
+**MailHandle**<br />
+Makes QupZilla handle mailto links in online services
+
+**StatusBar-Icons**<br />
+Adds additional icons (like for example AdBlock, GreaseMonkey, Images, Javascript, network status) and a zoom widget to statusbar
+
+**TabManager**<br />
+A TabManager-Plugin for QupZilla
+
+**FlashCookieManager**<br />
+A plugin to manage flash cookies
+
 ***
 
 ***
