@@ -213,6 +213,15 @@ A TabManager-Plugin for QupZilla
 **FlashCookieManager**<br />
 A plugin to manage flash cookies
 
+### (15) I have problems with the facebook web-page. How can I fix it?
+If you have problems to access facebook.com, then please try to do the following steps:
+
+1 - Change the user agent to Mozilla/5.0 (Windows 7; rv:24.0) Gecko/20131101 Firefox/24.1.0<br />
+2 - Disable java script<br />
+3 - Use the mobile version of Facebook [https://m.facebook.com/]<br />
+
+Unfortunately this issue is caused by QtWebkit, which will have to be fixed upstream. Please see https://github.com/QupZilla/qupzilla/issues/1426 as well.
+
 ***
 
 ***
