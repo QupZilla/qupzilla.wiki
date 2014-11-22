@@ -50,3 +50,17 @@ The theme folder must be moved into the themes location (found from Menu Help ->
 From 1.6 version, themes can also be loaded from $CONFIGDIR/themes (`~/.config/qupzilla/themes` on Linux)  
   
 _Tip:_ You do not have to restart QupZilla after you made some changes. Just open the Preferences and click on Apply.
+
+## Additional Themes
+QupZilla comes with the following themes, that are included in the tarball and most packages
+- Breathe (Strictly uses the oxygen icon set)
+- Chrome (Chrome-like theme based on the Firefox Chromifox theme)
+- Old Default (First and only theme available until QupZilla version 1.0.0-beta4)
+- Linux Default (Uses the native widget style and some basic icons from the desktop icon set)
+- Mac (Mac-like theme based on Firefox Mac OSX theme)
+- Windows (Windows default theme, based on the Firefox Strata Aero theme)
+
+Additionally, these themes can also be used with QupZilla
+- [Classic Winstripe](https://github.com/QupZilla/qupzilla-plugins/tree/master/themes/winstripeclassic) (The original Winstripe theme from 0.9, a blast from the past)
+- [Australis](https://github.com/PrometheusGit/australis-qupzilla-theme) (Based on Firefox's Australis theme and David Roscas QupZilla Chrome theme)
+- [Dark Australis](https://github.com/PrometheusGit/dark-australis-qupzilla-theme) (Based on Firefox's Australis theme and David Roscas Qupzilla Chrome theme
