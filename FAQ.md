@@ -177,16 +177,16 @@ AdBlock was designed to subscribe to 3rd party filter lists and/ or to create ow
 **FlashBlock**<br />
 Blocks unwanted flash content. User-defined whitelist entries are supported.
 
-**Mouse Gestures**<br />
+**[Mouse Gestures](https://github.com/QupZilla/qupzilla-plugins/wiki/Mouse-Gestures)**<br />
 Provides support for navigating in webpages by mouse gestures
 
-**GreaseMonkey**<br />
+**[GreaseMonkey](https://github.com/QupZilla/qupzilla-plugins/wiki/Grease-Monkey)**<br />
 Provides support for userscripts (www.userscripts.org)
 
-**Access Key Navigation**<br />
+**[Access Keys Navigation](https://github.com/QupZilla/qupzilla-plugins/wiki/Access-Keys-Navigation)**<br />
 Provides support for navigating in webpages by keyboard shortcuts
 
-**Personal Information Manager**<br />
+**[Personal Information Manager](https://github.com/QupZilla/qupzilla-plugins/wiki/PIM)**<br />
 Adds the ability for Qupzilla to store some personal data for filling out formulars in the web
 
 **Speed-Dial**<br />
@@ -195,22 +195,22 @@ The name says it all
 **RSS**<br />
 Basic RSS reader implementation
 
-**Autoscroll**<br />
+**[Autoscroll](https://github.com/QupZilla/qupzilla-plugins/wiki/Auto-Scroll)**<br />
 Provides support for autoscroll with middle mouse button
 
-**Videoner**<br />
+**[Videoner](https://github.com/QupZilla/qupzilla-plugins/wiki/Videoner)**<br />
 Opens video links from video sharing services in an external program
 
-**MailHandle**<br />
+**[MailHandle](https://github.com/QupZilla/qupzilla-plugins/wiki/Mail-Handle)**<br />
 Makes QupZilla handle mailto links in online services
 
-**StatusBar-Icons**<br />
+**[StatusBar-Icons](https://github.com/QupZilla/qupzilla-plugins/wiki/Status-Bar-Icons)**<br />
 Adds additional icons (like for example AdBlock, GreaseMonkey, Images, Javascript, network status) and a zoom widget to statusbar
 
-**TabManager**<br />
+**[TabManager](https://github.com/QupZilla/qupzilla-plugins/wiki/Tab-Manager)**<br />
 A TabManager-Plugin for QupZilla
 
-**FlashCookieManager**<br />
+**[FlashCookieManager](https://github.com/QupZilla/qupzilla-plugins/wiki/Flash-Cookie-Manager)**<br />
 A plugin to manage flash cookies
 
 ### (15) I have problems with the facebook web-page. How can I fix it?
@@ -218,9 +218,9 @@ If you have problems to access facebook.com, then please try to do the following
 
 1 - Change the user agent to Mozilla/5.0 (Windows 7; rv:24.0) Gecko/20131101 Firefox/24.1.0<br />
 2 - Disable java script<br />
-3 - Use the mobile version of Facebook [https://m.facebook.com/]<br />
+3 - Use the [mobile](https://m.facebook.com/) version of Facebook<br />
 
-Unfortunately this issue is caused by QtWebkit, which will have to be fixed upstream. Please see https://github.com/QupZilla/qupzilla/issues/1426 as well.
+Unfortunately this issue is caused by QtWebkit, which will have to be fixed upstream. Please have a look at this [issue](https://github.com/QupZilla/qupzilla/issues/1426) as well.
 
 ***
 
