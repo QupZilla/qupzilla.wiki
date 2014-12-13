@@ -131,7 +131,7 @@ If you find a specific https:// website, that might be affected by this issue, c
 
 Just add this specific website to this section, save the configuration file and you're done!
 
-**Important: Due to the [poodle](http://en.wikipedia.org/wiki/POODLE) vulnerability it is highly recommended to avoid using the SSL3-protocol to connect to web-servers! QupZilla provides an option to disable the SSL3-protocol via `Preferences -> Privacy -> Certificate Manager -> Settings`.**
+**Important notice:** Due to the [poodle](http://en.wikipedia.org/wiki/POODLE) vulnerability it is highly recommended to avoid using the SSL3-protocol to connect to web-servers! QupZilla provides an option to disable the SSL3-protocol via `Preferences -> Privacy -> Certificate Manager -> Settings`.
 
 ### (12) QupZilla's blog says, that nested bookmark folders are supported. I do not find this in QupZilla yet.
 Starting with version 1.8.0 nested or multi-level bookmarks are fully supported. 
