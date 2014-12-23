@@ -57,19 +57,20 @@ For doing this please refer to the [[FAQ]] and have a look at the topics
 
 To give us an idea, whether your issue is related to QupZilla, Qt or QtWebkit you might try to reproduce it with the QtTestBrowser. Please download the appropriate version:
 
-[Windows](http://cloud.qupzilla.com/public.php?service=files&t=2a0214626c89a171d10e6a4ff8074b4e)
+**QtTestBrowser for:**
 
-[Linux/ Qt4](http://cloud.qupzilla.com/public.php?service=files&t=e05650e3f9cf53343efcda2d3a01f1b1)
-
-[Linux/ Qt5](http://cloud.qupzilla.com/public.php?service=files&t=15d78bb1cf2b813aa5a496c0a8b063a7)
+||||
+|--------|-----------|------|
+|[Windows](http://cloud.qupzilla.com/public.php?service=files&t=2a0214626c89a171d10e6a4ff8074b4e)|[Linux/ Qt4](http://cloud.qupzilla.com/public.php?service=files&t=e05650e3f9cf53343efcda2d3a01f1b1)|[Linux/ Qt5](http://cloud.qupzilla.com/public.php?service=files&t=15d78bb1cf2b813aa5a496c0a8b063a7)|
 
 Run the QtTestBrowser, follow the steps you have described above and let us know, if you are able to reproduce your issue with it - or not.
 
-_Please note: The Linux/ Qt4 archive includes a QtTestBrowser binary in the \bin directory. In case, that this binary can not be executed, you will have to rebuild QtTestBrowser. You will get the following error, when you try to run it from a terminal window:_
+_Please note: The Linux/ Qt4 archive includes a QtTestBrowser binary in the \bin directory. In case, that 
+you get the following error, when you try to run it from a terminal window:_
 
 `bash: ./QtTestBrowser: cannot execute binary file`
 
-_The Linux/ Qt5 archive does not include a binary._
+_you will have to rebuild the QtTestBrowser. The Linux/ Qt5 archive does not include a binary._
 
 ### **Upstream Bugs**
 
@@ -81,7 +82,7 @@ We will not patch the Qt libraries to fix your specific issue, but we will file 
 * Your issue can be reproduced with [QtTestBrowser](http://cloud.qupzilla.com/public.php?service=files&t=15d78bb1cf2b813aa5a496c0a8b063a7)
 * A recent Qt-version (currently 5.4) is affected
 
-We want to make sure, that QupZilla users will not have to suffer from a poor browsing experience. Thus, we are interest in getting upstream bugs solved quickly. But we will have to enable the Qt-developers to find the reason for the specific issue. This makes a detailed and reproducible bug report mandatory. Thanks to all other QupZilla users, who report Qt-bugs upstream.
+We want to make sure, that QupZilla users will not have to suffer from a poor browsing experience. Thus, we are interested in getting upstream bugs solved quickly. But we will have to enable the Qt-developers to find the reason for the specific issue. This makes a detailed and reproducible bug report mandatory.
 
 The following table reveals the QupZilla issues and their corresponding upstream bug:
 
@@ -98,6 +99,8 @@ The following table reveals the QupZilla issues and their corresponding upstream
 |[#1445](https://github.com/QupZilla/qupzilla/issues/1445)|Qupzilla is dead slow on scrolling some web pages|Closed|[#40559](https://bugreports.qt-project.org/browse/QTBUG-40559)|Scrolling lags/is unusable on uzbl github page|Open|
 |[#1038](https://github.com/QupZilla/qupzilla/issues/1038)|Copy and Paste into web forms broken|Closed|[#43149](https://bugreports.qt-project.org/browse/QTBUG-43149)|Cannot copy/ paste data from owncloud to Qt-applications|In Progress|
 |||||||
+
+Thanks to all QupZilla users, who have reported or will report Qt-bugs upstream.
 
 ***
 
