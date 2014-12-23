@@ -6,7 +6,7 @@ First let me thank you for downloading and trying QupZilla!
 
 Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check the following points first, before you open an issue:
 
-1. Make sure, that you have installed the latest QupZilla release (Version 1.8.5, released 12 December 2014).
+1. Make sure, that you have installed the latest QupZilla release (Version 1.8.5, released December 12, 2014).
 
 2. Create a fresh profile (`Preferences->General->Profiles`), restart QupZilla and check if your issue still appears.
 
@@ -70,6 +70,34 @@ _Please note: The Linux/ Qt4 archive includes a QtTestBrowser binary in the \bin
 `bash: ./QtTestBrowser: cannot execute binary file`
 
 _The Linux/ Qt5 archive does not include a binary._
+
+### **Upstream Bugs**
+
+After analyzing your issue we might come to the result, that you are affected by an upstream bug. In this case the root cause lies in the Qt framework.
+We will not patch the Qt libraries to fix your specific issue, but we will file an upstream bug for it under the following circumstances:
+
+* Your issue is 100% reproducible
+* A detailed step-by-step procedure exists
+* Your issue can be reproduced with [QtTestBrowser](http://cloud.qupzilla.com/public.php?service=files&t=15d78bb1cf2b813aa5a496c0a8b063a7)
+* A recent Qt-version (currently 5.4) is affected
+
+We want to make sure, that QupZilla users will not have to suffer from a poor browsing experience. Thus, we are interest in getting upstream bugs solved quickly. But we will have to enable the Qt-developers to find the reason for the specific issue. This makes a detailed and reproducible bug report mandatory. Thanks to all other QupZilla users, who report Qt-bugs upstream.
+
+The following table reveals the QupZilla issues and their corresponding upstream bug:
+
+|QupZilla|Description|Status|Upstream|Description|Status|
+|--------|-----------|------|--------|-----------|------|
+|[#1561](https://github.com/QupZilla/qupzilla/issues/1561)|Java issue. Unable to type in fields|Open|[#37732](https://bugreports.qt-project.org/browse/QTBUG-37732)|Java applet is not working|Reported|
+|[#1557](https://github.com/QupZilla/qupzilla/issues/1557)|[Qt5] Application Layout still LTR even if it's language is RTL|Open|[#43447](https://bugreports.qt-project.org/browse/QTBUG-43447)|loading qt_*.qm for RTL languages don't set layout direction to Qt::RightToLeft|Reported|
+|[#1551](https://github.com/QupZilla/qupzilla/issues/1551)|Youtube html5 video flicker|Closed|[#43520](https://bugreports.qt-project.org/browse/QTBUG-43520)|Youtube HTML5 video flashes in inverted colors once per second|Reported|
+|[#1506](https://github.com/QupZilla/qupzilla/issues/1506)|Flickering on Youtube like pages (top bar)|Closed|[#43339](https://bugreports.qt-project.org/browse/QTBUG-43339)|Fixed topbar of youtube web-page flickers while scrolling this page.|Reported|
+|[#1505](https://github.com/QupZilla/qupzilla/issues/1505)|[Flash] Crash while jumping forward in a YouTube video|Closed|[#42190](https://bugreports.qt-project.org/browse/QTBUG-42190)|Crash while jumping forward in a YouTube video|Solved|
+|[#1498](https://github.com/QupZilla/qupzilla/issues/1498)|mouse cursror issues on websites & forms|Open|[#39535](https://bugreports.qt-project.org/browse/QTBUG-39535)|Text cursor glitches|Reported|
+|[#1484](https://github.com/QupZilla/qupzilla/issues/1484)|Keepassx Not Responding with 1.8.0|Open|[#42209](https://bugreports.qt-project.org/browse/QTBUG-42209)|Qt does not set WM_NAME property|Reported|
+|[#1461](https://github.com/QupZilla/qupzilla/issues/1461)|Qt5 QupZilla HTML5 Video has no time length (Infinity:NaN:NaN:NaN)|Closed|[#39656](https://bugreports.qt-project.org/browse/QTBUG-39656)|Duration in the YoutubeView example is Infinity:NaN:NaN:NaN|Reported|
+|[#1445](https://github.com/QupZilla/qupzilla/issues/1445)|Qupzilla is dead slow on scrolling some web pages|Closed|[#40559](https://bugreports.qt-project.org/browse/QTBUG-40559)|Scrolling lags/is unusable on uzbl github page|Open|
+|[#1038](https://github.com/QupZilla/qupzilla/issues/1038)|Copy and Paste into web forms broken|Closed|[#43149](https://bugreports.qt-project.org/browse/QTBUG-43149)|Cannot copy/ paste data from owncloud to Qt-applications|In Progress|
+|||||||
 
 ***
 
