@@ -2,7 +2,7 @@ Page translations: [[Пријаве грешака]] [[Akats Jakinarazpena]]
 
 First let me thank you for downloading and trying QupZilla!
 
-### **General**
+### (1) **General**
 
 Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check the following points first, before you open an issue:
 
@@ -18,7 +18,7 @@ Although QupZilla is considered to be stable, it might happen, that you experien
 
 If neither works, please open an issue [here](https://github.com/QupZilla/qupzilla/issues) and provide the following information:
 
-### **What steps will reproduce the problem?**
+### (2) **What steps will reproduce the problem?**
 To identify your problem quickly, please briefly describe the procedure and steps that will lead to your problem.
 
 _Example description:_
@@ -32,7 +32,7 @@ _Example description:_
 4. QupZilla does not work as expected
 
 
-### **What is the expected behaviour? What do you see instead?**
+### (3) **What is the expected behaviour? What do you see instead?**
 Please let us know, what should happen when you perform the action described above.
 
 _Example:_
@@ -46,7 +46,7 @@ _Example:_
 
 ![Configuration Information](http://i.imgur.com/fSsYdIk.png)
 
-### **Please provide any additional information below.**
+### (4) **Please provide any additional information below.**
 
 It will help us also, if you run QupZilla in a terminal window and paste the output into the bug report.
 For doing this please refer to the [[FAQ]] and have a look at the topics
@@ -72,7 +72,7 @@ you get the following error, when you try to run it from a terminal window:_
 
 _you will have to rebuild the QtTestBrowser. The Linux/ Qt5 archive does not include a binary._
 
-### **Upstream Bugs**
+### (5) **Upstream Bugs**
 
 After analyzing your issue we might come to the result, that you are affected by an upstream bug. In this case the root cause lies in the Qt framework.
 We will not patch the Qt libraries to fix your specific issue, but we will file an upstream bug for it under the following circumstances:
@@ -97,6 +97,7 @@ The following table reveals the QupZilla issues and their corresponding upstream
 |[#1484](https://github.com/QupZilla/qupzilla/issues/1484)|Keepassx Not Responding with 1.8.0|[#42209](https://bugreports.qt-project.org/browse/QTBUG-42209)|Qt does not set WM_NAME property|Reported|
 |[#1461](https://github.com/QupZilla/qupzilla/issues/1461)|Qt5 QupZilla HTML5 Video has no time length (Infinity:NaN:NaN:NaN)|[#39656](https://bugreports.qt-project.org/browse/QTBUG-39656)|Duration in the YoutubeView example is Infinity:NaN:NaN:NaN|Reported|
 |[#1445](https://github.com/QupZilla/qupzilla/issues/1445)|Qupzilla is dead slow on scrolling some web pages|[#40559](https://bugreports.qt-project.org/browse/QTBUG-40559)|Scrolling lags/is unusable on uzbl github page|Open|
+|[#1420](https://github.com/QupZilla/qupzilla/issues/1420)|Auto-scroll doesn't work when doing downward drag-select|[#40182](https://bugreports.qt-project.org/browse/QTBUG-40182)|Auto-scroll doesn't work when doing downward drag-select|Reported|
 |[#1127](https://github.com/QupZilla/qupzilla/issues/1127)|Fullscreen not working - Youtube - html5|[#43625](https://bugreports.qt-project.org/browse/QTBUG-43625)|Fullscreen in HTML5 video players does not work|Reported|
 |[#1038](https://github.com/QupZilla/qupzilla/issues/1038)|Copy and Paste into web forms broken|[#43149](https://bugreports.qt-project.org/browse/QTBUG-43149)|Cannot copy/ paste data from owncloud to Qt-applications|In Progress|
 |||||||
