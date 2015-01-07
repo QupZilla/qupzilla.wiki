@@ -1,7 +1,7 @@
 Page translations: [[Прикључци]]
 ## Plugins
 QupZilla plugins are small dynamic loaded libraries (.so on *nix / .dll on windows) which can do a lot of various jobs.  
-QupZilla plugins are classic [Qt Lower Level-API extensions](http://doc.qt.nokia.com/latest/plugins-howto.html#the-lower-level-api-extending-qt-applications).
+QupZilla plugins are classic [Qt Lower Level-API extensions](http://doc.qt.io/qt-5/plugins-howto.html#the-low-level-api-extending-qt-applications).
 
 ## How to start
 To create your first QupZilla plugin, you will have to download the source code of the QupZilla version you are targeting. You will find it in the [Downloads](https://github.com/QupZilla/qupzilla/downloads) section.  
