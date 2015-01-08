@@ -86,20 +86,20 @@ We want to make sure, that QupZilla users will not have to suffer from a poor br
 
 The following table reveals the QupZilla issues and their corresponding upstream bug:
 
-|QupZilla|Description|Upstream|Description|Status|
-|--------|-----------|--------|-----------|------|
-|[#1561](https://github.com/QupZilla/qupzilla/issues/1561)|Java issue. Unable to type in fields|[#37732](https://bugreports.qt-project.org/browse/QTBUG-37732)|Java applet is not working|Reported|
-|[#1557](https://github.com/QupZilla/qupzilla/issues/1557)|[Qt5] Application Layout still LTR even if it's language is RTL|[#43447](https://bugreports.qt-project.org/browse/QTBUG-43447)|loading qt_*.qm for RTL languages don't set layout direction to Qt::RightToLeft|Reported|
-|[#1551](https://github.com/QupZilla/qupzilla/issues/1551)|Youtube html5 video flicker|[#43520](https://bugreports.qt-project.org/browse/QTBUG-43520)|Youtube HTML5 video flashes in inverted colors once per second|Reported|
-|[#1506](https://github.com/QupZilla/qupzilla/issues/1506)|Flickering on Youtube like pages (top bar)|[#43339](https://bugreports.qt-project.org/browse/QTBUG-43339)|Fixed topbar of youtube web-page flickers while scrolling this page.|Reported|
-|[#1505](https://github.com/QupZilla/qupzilla/issues/1505)|[Flash] Crash while jumping forward in a YouTube video|[#42190](https://bugreports.qt-project.org/browse/QTBUG-42190)|Crash while jumping forward in a YouTube video|Solved|
-|[#1498](https://github.com/QupZilla/qupzilla/issues/1498)|mouse cursror issues on websites & forms|[#39535](https://bugreports.qt-project.org/browse/QTBUG-39535)|Text cursor glitches|Reported|
-|[#1484](https://github.com/QupZilla/qupzilla/issues/1484)|Keepassx Not Responding with 1.8.0|[#42209](https://bugreports.qt-project.org/browse/QTBUG-42209)|Qt does not set WM_NAME property|Reported|
-|[#1461](https://github.com/QupZilla/qupzilla/issues/1461)|Qt5 QupZilla HTML5 Video has no time length (Infinity:NaN:NaN:NaN)|[#39656](https://bugreports.qt-project.org/browse/QTBUG-39656)|Duration in the YoutubeView example is Infinity:NaN:NaN:NaN|Reported|
-|[#1445](https://github.com/QupZilla/qupzilla/issues/1445)|Qupzilla is dead slow on scrolling some web pages|[#40559](https://bugreports.qt-project.org/browse/QTBUG-40559)|Scrolling lags/is unusable on uzbl github page|Open|
-|[#1420](https://github.com/QupZilla/qupzilla/issues/1420)|Auto-scroll doesn't work when doing downward drag-select|[#40182](https://bugreports.qt-project.org/browse/QTBUG-40182)|Auto-scroll doesn't work when doing downward drag-select|Reported|
-|[#1127](https://github.com/QupZilla/qupzilla/issues/1127)|Fullscreen not working - Youtube - html5|[#43625](https://bugreports.qt-project.org/browse/QTBUG-43625)|Fullscreen in HTML5 video players does not work|Reported|
-|[#1038](https://github.com/QupZilla/qupzilla/issues/1038)|Copy and Paste into web forms broken|[#43149](https://bugreports.qt-project.org/browse/QTBUG-43149)|Cannot copy/ paste data from owncloud to Qt-applications|In Progress|
+|QupZilla|Description|Upstream|Description|Status|Fixed|
+|--------|-----------|--------|-----------|------|-----|
+|[#1561](https://github.com/QupZilla/qupzilla/issues/1561)|Java issue. Unable to type in fields|[#37732](https://bugreports.qt-project.org/browse/QTBUG-37732)|Java applet is not working|Reported||
+|[#1557](https://github.com/QupZilla/qupzilla/issues/1557)|[Qt5] Application Layout still LTR even if it's language is RTL|[#43447](https://bugreports.qt-project.org/browse/QTBUG-43447)|loading qt_*.qm for RTL languages don't set layout direction to Qt::RightToLeft|Reported||
+|[#1551](https://github.com/QupZilla/qupzilla/issues/1551)|Youtube html5 video flicker|[#43520](https://bugreports.qt-project.org/browse/QTBUG-43520)|Youtube HTML5 video flashes in inverted colors once per second|In Progress||
+|[#1506](https://github.com/QupZilla/qupzilla/issues/1506)|Flickering on Youtube like pages (top bar)|[#43339](https://bugreports.qt-project.org/browse/QTBUG-43339)|Fixed topbar of youtube web-page flickers while scrolling this page.|Reported||
+|[~~#1505~~](https://github.com/QupZilla/qupzilla/issues/1505)|~~[Flash] Crash while jumping forward in a YouTube video~~|[~~#42190~~](https://bugreports.qt-project.org/browse/QTBUG-42190)|~~Crash while jumping forward in a YouTube video~~|~~Solved~~|5.4.0 RC|
+|[#1498](https://github.com/QupZilla/qupzilla/issues/1498)|mouse cursror issues on websites & forms|[#39535](https://bugreports.qt-project.org/browse/QTBUG-39535)|Text cursor glitches|Reported||
+|[#1484](https://github.com/QupZilla/qupzilla/issues/1484)|Keepassx Not Responding with 1.8.0|[#42209](https://bugreports.qt-project.org/browse/QTBUG-42209)|Qt does not set WM_NAME property|Reported||
+|[#1461](https://github.com/QupZilla/qupzilla/issues/1461)|Qt5 QupZilla HTML5 Video has no time length (Infinity:NaN:NaN:NaN)|[#39656](https://bugreports.qt-project.org/browse/QTBUG-39656)|Duration in the YoutubeView example is Infinity:NaN:NaN:NaN|Reported||
+|[#1445](https://github.com/QupZilla/qupzilla/issues/1445)|Qupzilla is dead slow on scrolling some web pages|[#40559](https://bugreports.qt-project.org/browse/QTBUG-40559)|Scrolling lags/is unusable on uzbl github page|Open||
+|[#1420](https://github.com/QupZilla/qupzilla/issues/1420)|Auto-scroll doesn't work when doing downward drag-select|[#40182](https://bugreports.qt-project.org/browse/QTBUG-40182)|Auto-scroll doesn't work when doing downward drag-select|Reported||
+|[#1127](https://github.com/QupZilla/qupzilla/issues/1127)|Fullscreen not working - Youtube - html5|[#43625](https://bugreports.qt-project.org/browse/QTBUG-43625)|Fullscreen in HTML5 video players does not work|Reported||
+|[~~#1038~~](https://github.com/QupZilla/qupzilla/issues/1038)|~~Copy and Paste into web forms broken~~|[~~#43149~~](https://bugreports.qt-project.org/browse/QTBUG-43149)|~~Cannot copy/ paste data from owncloud to Qt-applications~~|~~Solved~~|5.4.1|
 |||||||
 
 Thanks to all QupZilla users, who have reported or will report Qt-bugs upstream.
