@@ -38,7 +38,7 @@ Please let us know, what should happen when you perform the action described abo
 _Example:_
 When clicking on symbol ABC, a window DEF should open. But nothing happens.
 
-### **What version of the application are you using? Which operating system?**
+### (4) **What version of the application are you using? Which operating system?**
 
 Please select Help -> Configuration Information and paste the contents of this page into your bug report.
 
@@ -46,7 +46,7 @@ _Example:_
 
 ![Configuration Information](http://i.imgur.com/fSsYdIk.png)
 
-### (4) **Please provide any additional information below.**
+### (5) **Please provide any additional information below.**
 
 It will help us also, if you run QupZilla in a terminal window and paste the output into the bug report.
 For doing this please refer to the [[FAQ]] and have a look at the topics
@@ -63,7 +63,9 @@ To give us an idea, whether your issue is related to QupZilla, Qt or QtWebkit yo
 |--------|-----------|------|
 |[Windows](http://cloud.qupzilla.com/public.php?service=files&t=2a0214626c89a171d10e6a4ff8074b4e)|[Linux/ Qt4](http://cloud.qupzilla.com/public.php?service=files&t=e05650e3f9cf53343efcda2d3a01f1b1)|[Linux/ Qt5](http://cloud.qupzilla.com/public.php?service=files&t=15d78bb1cf2b813aa5a496c0a8b063a7)|
 
-Run the QtTestBrowser, follow the steps you have described above and let us know, if you are able to reproduce your issue with it - or not.
+_Note: You might also try to reproduce your issue with another Qtwebkit-based browser, for example arora or rekonq. Please check, if your distribution provides this application in their repository._
+
+Run the QtTestBrowser, follow the steps you have described above and let us know, if you are able to reproduce your issue with it - or not. In case, that your issue is reproducible with QtTestBrowser, it might be related to the Qt-framework. Continue with chapter (6), please.
 
 _Please note: The Linux/ Qt4 archive includes a QtTestBrowser binary in the \bin directory. In case, that 
 you get the following error, when you try to run it from a terminal window:_
@@ -72,7 +74,7 @@ you get the following error, when you try to run it from a terminal window:_
 
 _you will have to rebuild the QtTestBrowser. The Linux/ Qt5 archive does not include a binary._
 
-### (5) **Upstream Bugs**
+### (6) **Upstream Bugs**
 
 After analyzing your issue we might come to the result, that you are affected by an upstream bug. In this case the root cause lies in the Qt framework.
 We will not patch the Qt libraries to fix your specific issue, but we will file an upstream bug for it under the following circumstances:
