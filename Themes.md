@@ -61,6 +61,7 @@ QupZilla comes with the following themes, that are included in the tarball and m
 - Windows (Windows default theme, based on the Firefox Strata Aero theme)
 
 Additionally, these themes can also be used with QupZilla
+- [Cyanotype](https://github.com/QupZilla/qupzilla-plugins/tree/master/themes/cyanotype) (Simple, modern blue-white theme for QupZilla)
 - [Fergris](https://github.com/QupZilla/qupzilla-plugins/tree/master/themes/fergris) (Full theme for QupZilla with own Qt style)
 - [Classic Winstripe](https://github.com/QupZilla/qupzilla-plugins/tree/master/themes/winstripeclassic) (The original Winstripe theme from 0.9, a blast from the past)
 - [Australis](https://github.com/PrometheusGit/australis-qupzilla-theme) (Based on Firefox's Australis theme and David Roscas QupZilla Chrome theme)
