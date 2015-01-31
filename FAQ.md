@@ -143,11 +143,14 @@ Please check, if this version is available for your distribution and install it.
 ### (13) Will QupZilla support the blink web rendering engine used in Chromium?
 QtWebEngine is a new web engine based on Chromium, adopted for use within Qt, which has been introduced in the Qt-5.4 series. Given the fact that Chromium uses multi-process architecture, a lot of the API is now asynchronous (instead of synchronous as in QtWebKit). As a consequence a lot of advanced features in QupZilla will have to be adapted due to this change. For now, those features are simply disabled. The next QupZilla major release 2.0.0 will use the QtWebEngine only. Currently there is no release date planned for this, because the QtWebEngine is still under heavy development.
 
-You can try QupZilla with QtWebEngine using the qtwebengine branch by cloning this with:
+Since January 27, 2015 QupZilla with the QtWebEngine is in the `master`-branch of the git-repository. You might want to clone it with:
 
-`linux:~>git clone -b qtwebengine https://github.com/QupZilla/qupzilla.git`
+`linux:~>git clone https://github.com/QupZilla/qupzilla.git`
 
-To build QupZilla you will have to install libqt-5.4.0 and of course libqt5-qtwebengine. The package names might be different depending on your distribution. Then you can start compiling QupZilla by invoking
+_Hint: QupZilla with the QtWebkit engine can be found in the `v1.8`-branch, which can be cloned with:_<br>
+_`linux:~>git clone -b v1.8 https://github.com/QupZilla/qupzilla.git`_
+
+To build QupZilla you will have to install libqt >= 5.4.0 and of course libqt5-qtwebengine. The package names might be different depending on your distribution. Then you can start compiling QupZilla by invoking
 
 `linux:~>qmake DEFINES+=NO_SYSTEM_DATAPATH`
 
