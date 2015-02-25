@@ -1,7 +1,7 @@
 Page translations: [[Контакт]] - [[Harremana]] - [[Contactar]]
 ### Get help
  * send e-mail to **David Rosca** at `nowrep@gmail.com`
- * if you prefer Jabber/XMPP `nowrep@jabbim.cz`
+ * if you prefer Jabber/XMPP `drosca@kdetalk.net`
  * open an [Issue](https://github.com/QupZilla/qupzilla/issues/new) at GitHub Issue Tracker
 
 ### IRC channel
