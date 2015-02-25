@@ -2,7 +2,7 @@ Orrialde gehiago Euskaraz: [[HASIERA]] - [[SEG (Euskara)]] - [[Akats Jakinarazpe
 
 ### Lortu laguntza
  * bidali post@ **David Rosca**-ri `nowrep@gmail.com`
- * nahiago baduzu Jabber/XMPP `dorsca@kdetalk.net`
+ * nahiago baduzu Jabber/XMPP `drosca@kdetalk.net`
  * ireki [Arazoa](https://github.com/QupZilla/qupzilla/issues/new) GitHub Arazo Aztarnarian
 
 ### IRC bidea
