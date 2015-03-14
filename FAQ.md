@@ -1,4 +1,4 @@
-Page translations: [[FAQ (castellano)]] [[FAQ (日本語)]] [[НПП]] [[SEG (Euskara)]]
+Page translations: [[PPFF (Castellano)]] [[FAQ (日本語)]] [[НПП]] [[SEG (Euskara)]]
 
 #### CONTENTS
 
