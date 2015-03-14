@@ -47,7 +47,7 @@ Añade después esto: UserAgent=YourUserAgent version 0.1.2.3 /Linux. Quedará a
     allowFlash=true
     ...
 
-Por supuesto, puedes cambiar YourUserAgent version 0.1.2.3 /Linux al agente que prefieras.
+Por supuesto que puedes cambiar YourUserAgent version 0.1.2.3 /Linux al agente que prefieras.
 
 ![Change user agent](http://img705.imageshack.us/img705/797/screenshot504e8f0a.png)
 
@@ -95,7 +95,7 @@ La mejor manera de enviar trazas es subiéndolos a [gist](https://gist.github.co
 
 **He conseguido compilar Qupzilla en FreeBSD, pero cuando intento ejecutarlo, sólo me aparece una ventana en negro**.
 
-Hay un problema con los gráficos del sistema en FreeBSD (probablemente) con los controladores de NVDIA. Puedes evitarlo ejecutando Qup>illa con los gráficos nativos del sistema:
+Hay un problema con los gráficos del sistema en FreeBSD (probablemente) con los controladores de NVDIA. Puedes evitarlo ejecutando Qupzilla con los gráficos nativos del sistema:
 
        qupzilla -graphicssystem native
 
