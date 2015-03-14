@@ -10,4 +10,6 @@ If so, take a look at the following files:
 * Default search engines<br>
 [https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/opensearch/searchenginesmanager.cpp#L165](https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/opensearch/searchenginesmanager.cpp#L165)
 
+* Toolbar and menu settings (shown/hidden)<br>
+To be added
 * For theming, go to [[Themes]]
