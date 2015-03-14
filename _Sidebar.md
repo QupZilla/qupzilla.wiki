@@ -1,6 +1,7 @@
 Available pages:
 
  * [[Translating]] - How to translate
+ * [[Customisation]] - Shipping custom bookmarks/search engines
  * [[Themes]] - How to develop themes
  * [[Plugins]] - How to develop plugins
  * [Changelog](https://github.com/QupZilla/qupzilla/blob/master/CHANGELOG) - Full changelog
