@@ -11,5 +11,6 @@ If so, take a look at the following files:
 [https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/opensearch/searchenginesmanager.cpp#L165](https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/opensearch/searchenginesmanager.cpp#L165)
 
 * Toolbar and menu settings (shown/hidden)<br>
-To be added
+[https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/app/browserwindow.cpp#L449](https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/app/browserwindow.cpp#L449)
+
 * For theming, go to [[Themes]]
