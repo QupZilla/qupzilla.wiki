@@ -14,6 +14,7 @@ If so, take a look at the following files:
 
 * Default search engines<br>
 [https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/opensearch/searchenginesmanager.cpp#L165](https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/opensearch/searchenginesmanager.cpp#L165)
+[https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/data/icons.qrc#L48](https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/data/icons.qrc#L48)
 
 * Toolbar and menu settings (shown/hidden)<br>
 [https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/app/browserwindow.cpp#L449](https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/app/browserwindow.cpp#L449)
