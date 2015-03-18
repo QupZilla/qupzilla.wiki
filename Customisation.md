@@ -4,6 +4,11 @@ If so, take a look at the following files:
 * Default bookmarks<br>
 [https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/data/data/bookmarks.json](https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/data/data/bookmarks.json)
 
+* Shipping a Website icon for a bookmark
+  1. Create a fresh profile
+  2. Visit that Website
+  3. Ship browserdata.db with your custom QupZilla
+
 * Default speed dial bookmarks<br>
 [https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/plugins/speeddial.cpp#L66](https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/plugins/speeddial.cpp#L66)
 
