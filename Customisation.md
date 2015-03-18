@@ -13,7 +13,7 @@ If so, take a look at the following files:
 [https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/plugins/speeddial.cpp#L66](https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/plugins/speeddial.cpp#L66)
 
 * Default search engines<br>
-[https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/opensearch/searchenginesmanager.cpp#L165](https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/opensearch/searchenginesmanager.cpp#L165)
+[https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/opensearch/searchenginesmanager.cpp#L165](https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/opensearch/searchenginesmanager.cpp#L165) <br>
 [https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/data/icons.qrc#L48](https://github.com/QupZilla/qupzilla/blob/v1.8/src/lib/data/icons.qrc#L48)
 
 * Toolbar and menu settings (shown/hidden)<br>
