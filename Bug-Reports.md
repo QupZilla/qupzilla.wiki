@@ -91,7 +91,7 @@ The following table reveals the QupZilla issues and their corresponding upstream
 |QupZilla|Description|Upstream|Description|Status|Fixed|
 |--------|-----------|--------|-----------|------|-----|
 |[#1623](https://github.com/QupZilla/qupzilla/issues/1623)|Qupzilla unexpectedly terminated|[#45142](https://bugreports.qt.io/browse/QTBUG-45142)|Specific website makes QtTestBrowser crash|Reported||
-|[#1605](https://github.com/QupZilla/qupzilla/issues/1605)|Qupzilla consumes insane amount of memory when searching on duckduckgo|[#44523](https://bugreports.qt.io/browse/QTBUG-44523)|qt5-webkit crashes when searching on duckduckgo|In Progress||
+|[~~#1605~~](https://github.com/QupZilla/qupzilla/issues/1605)|~~Qupzilla consumes insane amount of memory when searching on duckduckgo~~|[~~#44523~~](https://bugreports.qt.io/browse/QTBUG-44523)|~~qt5-webkit crashes when searching on duckduckgo~~|~~Solved~~|5.4.2|
 |[#1596](https://github.com/QupZilla/qupzilla/issues/1596)|1.8.6 - CPU Usage High Percentages At Idle...|[#39475](https://bugreports.qt.io/browse/QTBUG-39475)|Flood of timer events with started QOrientationSensor|Reported||
 |[#1561](https://github.com/QupZilla/qupzilla/issues/1561)|Java issue. Unable to type in fields|[#37732](https://bugreports.qt.io/browse/QTBUG-37732)|Java applet is not working|Reported||
 |[~~#1557~~](https://github.com/QupZilla/qupzilla/issues/1557)|~~[Qt5] Application Layout still LTR even if it's language is RTL~~|[~~#43447~~](https://bugreports.qt.io/browse/QTBUG-43447)|~~loading qt_*.qm for RTL languages don't set layout direction to Qt::RightToLeft~~|~~Solved~~|5.5.0|
@@ -99,7 +99,7 @@ The following table reveals the QupZilla issues and their corresponding upstream
 |[#1506](https://github.com/QupZilla/qupzilla/issues/1506)|Flickering on Youtube like pages (top bar)|[#43339](https://bugreports.qt.io/browse/QTBUG-43339)|Fixed topbar of youtube web-page flickers while scrolling this page.|Reported||
 |[~~#1505~~](https://github.com/QupZilla/qupzilla/issues/1505)|~~[Flash] Crash while jumping forward in a YouTube video~~|[~~#42190~~](https://bugreports.qt.io/browse/QTBUG-42190)|~~Crash while jumping forward in a YouTube video~~|~~Solved~~|5.4.0 RC|
 |[#1498](https://github.com/QupZilla/qupzilla/issues/1498)|mouse cursror issues on websites & forms|[#39535](https://bugreports.qt.io/browse/QTBUG-39535)|Text cursor glitches|Reported||
-|[#1484](https://github.com/QupZilla/qupzilla/issues/1484)|Keepassx Not Responding with 1.8.0|[#42209](https://bugreports.qt.io/browse/QTBUG-42209)|Qt does not set WM_NAME property|Reported||
+|[~~#1484~~](https://github.com/QupZilla/qupzilla/issues/1484)|~~Keepassx Not Responding with 1.8.0~~|[~~#42209~~](https://bugreports.qt.io/browse/QTBUG-42209)|~~Qt does not set WM_NAME property~~|~~Solved~~|5.5.0 beta|
 |[#1461](https://github.com/QupZilla/qupzilla/issues/1461)|Qt5 QupZilla HTML5 Video has no time length (Infinity:NaN:NaN:NaN)|[#39656](https://bugreports.qt.io/browse/QTBUG-39656)|Duration in the YoutubeView example is Infinity:NaN:NaN:NaN|Reported||
 |[~~#1445~~](https://github.com/QupZilla/qupzilla/issues/1445)|~~Qupzilla is dead slow on scrolling some web pages~~|[~~#40559~~](https://bugreports.qt.io/browse/QTBUG-40559)|~~Scrolling lags/is unusable on uzbl github page~~|~~Solved~~|5.5.0|
 |[#1444](https://github.com/QupZilla/qupzilla/issues/1444)|Bad arabic text rendering/formatting|[#35836](https://bugreports.qt.io/browse/QTBUG-35836)|Arabic text is badly broken|Open||
