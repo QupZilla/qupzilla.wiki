@@ -17,7 +17,7 @@ Page translations: [[PPFF (Castellano)]] [[FAQ (日本語)]] [[НПП]] [[SEG (E
 [(13) Does QupZilla support the blink web rendering engine used in Chromium?](https://github.com/QupZilla/qupzilla/wiki/FAQ#13-does-qupzilla-support-the-blink-web-rendering-engine-used-in-chromium)<br>
 [(14) Does QupZilla support Firefox and/ or Chrome extensions?](https://github.com/QupZilla/qupzilla/wiki/FAQ#14-does-qupzilla-support-firefox-and-or-chrome-extensions)<br>
 [(15) I have problems with the facebook web-page. How can I fix it?](https://github.com/QupZilla/qupzilla/wiki/FAQ#15-i-have-problems-with-the-facebook-web-page-how-can-i-fix-it)<br>
-[(16) QupZilla does not play HTML5-videos on youtube. What can I do?](https://github.com/QupZilla/qupzilla/wiki/FAQ#16-qupZilla-does-not-play-html5-videos-on-youtube-what-can-i-do)
+[(16) QupZilla does not play HTML5-videos on youtube. What can I do?](https://github.com/QupZilla/qupzilla/wiki/FAQ#16-qupzilla-does-not-play-html5-videos-on-youtube-what-can-i-do)
 
 
 #### (1) I have been told to look for a file in my profile directory. So where are all my profile data stored?
