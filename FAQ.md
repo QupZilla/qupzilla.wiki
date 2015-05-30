@@ -16,7 +16,8 @@ Page translations: [[PPFF (Castellano)]] [[FAQ (日本語)]] [[НПП]] [[SEG (E
 [(12) QupZilla's blog says, that nested bookmark folders are supported. I do not find this in QupZilla yet.](https://github.com/QupZilla/qupzilla/wiki/FAQ#12-qupzillas-blog-says-that-nested-bookmark-folders-are-supported-i-do-not-find-this-in-qupzilla-yet)<br>
 [(13) Does QupZilla support the blink web rendering engine used in Chromium?](https://github.com/QupZilla/qupzilla/wiki/FAQ#13-does-qupzilla-support-the-blink-web-rendering-engine-used-in-chromium)<br>
 [(14) Does QupZilla support Firefox and/ or Chrome extensions?](https://github.com/QupZilla/qupzilla/wiki/FAQ#14-does-qupzilla-support-firefox-and-or-chrome-extensions)<br>
-[(15) I have problems with the facebook web-page. How can I fix it?](https://github.com/QupZilla/qupzilla/wiki/FAQ#15-i-have-problems-with-the-facebook-web-page-how-can-i-fix-it)
+[(15) I have problems with the facebook web-page. How can I fix it?](https://github.com/QupZilla/qupzilla/wiki/FAQ#15-i-have-problems-with-the-facebook-web-page-how-can-i-fix-it)<br>
+[(16) QupZilla does not play HTML5-videos on youtube. What can I do?](https://github.com/QupZilla/qupzilla/wiki/FAQ#16-qupZilla-does-not-play-html5-videos-on-youtube-what-can-i-do)
 
 
 #### (1) I have been told to look for a file in my profile directory. So where are all my profile data stored?
@@ -245,6 +246,37 @@ If you have problems to access facebook.com, then please try to do the following
 3 - Use the [mobile](https://m.facebook.com/) version of Facebook<br />
 
 Unfortunately this issue is caused by QtWebkit, which will have to be fixed upstream. Please have a look at this [issue](https://github.com/QupZilla/qupzilla/issues/1426) as well.
+
+#### (16) QupZilla does not play HTML5-videos on youtube. What can I do?
+To allow QupZilla to play HTML5-videos you will have to install the gstreamer-framework. The relevant packages are:
+
+`libgstreamer-0_10-0-0.10.36-101.6.i586`<br>
+`python-gstreamer-0_10-0.10.22-12.6.i586`<br>
+`gstreamer-0_10-plugins-qt-0.10.3-24.6.i586`<br>
+`gstreamer-0_10-plugins-ugly-orig-addon-0.10.19-14.9.i586`<br>
+`gstreamer-0_10-plugin-esd-0.10.31-85.35.i586`<br>
+`gstreamer-0_10-plugins-ugly-lang-0.10.19-47.8.noarch`<br>
+`gstreamer-0_10-plugins-base-lang-0.10.36-76.10.noarch`<br>
+`gstreamer-0_10-utils-unversioned-0.10.36-101.6.i586`<br>
+`gstreamer-0_10-plugins-good-0.10.31-85.35.i586`<br>
+`gstreamer-0_10-plugins-ffmpeg-0.10.13-2000.25.i586`<br>
+`gstreamer-0_10-plugins-vaapi-0.5.4-20.6.i586`<br>
+`gstreamer-0_10-plugins-bad-0.10.23-172.4.i586`<br>
+`gstreamer-0_10-utils-0.10.36-101.6.i586`<br>
+`gstreamer-0_10-plugins-fluendo_mpegmux-0.10.4-46.23.i586`<br>
+`gstreamer-0_10-plugins-bad-orig-addon-0.10.23-172.1.i586`<br>
+`gstreamer-0_10-plugins-good-lang-0.10.31-85.35.noarch`<br>
+`gstreamer-0_10-devel-0.10.36-101.6.i586`<br>
+`gstreamer-0_10-plugins-base-0.10.36-76.10.i586`<br>
+`gstreamer-0_10-plugins-fluendo_mpegdemux-0.10.71-2.26.i586`<br>
+`gstreamer-0_10-0.10.36-101.6.i586`<br>
+`gstreamer-0_10-lang-0.10.36-101.6.noarch`<br>
+`gstreamer-0_10-plugins-fluendo_mp3-0.10.18-3.25.i586`<br>
+`gstreamer-0_10-plugin-gnomevfs-0.10.36-76.10.i586`<br>
+`gstreamer-0_10-plugins-bad-lang-0.10.23-172.4.noarch`<br>
+`gstreamer-0_10-plugins-ugly-0.10.19-47.8.i586`<br>
+
+_Note: These are the package names of OpenSuSE Tumbleweed. Depending on your distribution they might be different._
 
 ***
 
