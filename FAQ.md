@@ -170,7 +170,7 @@ Since January 27, 2015 QupZilla with the QtWebEngine is in the `master`-branch o
 _Hint: QupZilla with the QtWebkit engine can be found in the `v1.8`-branch, which can be cloned with:_<br>
 _`linux:~>git clone -b v1.8 https://github.com/QupZilla/qupzilla.git`_
 
-To build QupZilla you will have to install libqt >= 5.4.0 and of course libqt5-qtwebengine. The package names might be different depending on your distribution. Then you can start compiling QupZilla by invoking
+To build QupZilla you will have to install libqt >= 5.5.0 and of course libqt5-qtwebengine. The package names might be different depending on your distribution. Then you can start compiling QupZilla by invoking
 
 `linux:~>qmake DEFINES+=NO_SYSTEM_DATAPATH`
 
