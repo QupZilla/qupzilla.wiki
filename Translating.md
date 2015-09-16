@@ -53,7 +53,7 @@ You can also translate Plugins, Linux Desktop Launcher, Windows Installer and Qu
  - Plugins [here](https://github.com/QupZilla/qupzilla/tree/master/src/plugins) - translation files *.ts can be found under translations folder in every plugin
  - Linux Desktop Launcher [here](https://github.com/QupZilla/qupzilla/blob/master/linux/applications/qupzilla.desktop)
  - Windows Installer Translations [here](https://github.com/QupZilla/qupzilla/blob/master/windows/languages.nsh)
- - QupZilla Homepage Translations [here](https://github.com/QupZilla/qupzilla/blob/master/translations/homepage/en_US.php)
+ - QupZilla Homepage Translations [here](https://github.com/QupZilla/qupzilla.com/blob/master/app/translations/en_US.php)
 
 When translating plugins, there won't be any _empty.ts_ file, so you have to copy one of already created .ts files, rename it to match your language and translate it.
 
