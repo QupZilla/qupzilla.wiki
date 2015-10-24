@@ -212,7 +212,7 @@ Provides support for userscripts (www.userscripts.org)
 Provides support for navigating in webpages by keyboard shortcuts
 
 **[Personal Information Manager](https://github.com/QupZilla/qupzilla-plugins/wiki/PIM)**<br />
-Adds the ability for Qupzilla to store some personal data for filling out formulars in the web
+Adds the ability for QupZilla to store some personal data for filling out formulars in the web
 
 **Speed-Dial**<br />
 The name says it all
