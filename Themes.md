@@ -2,7 +2,7 @@
 To create a theme for QupZilla you will need a basic knowledge of using css styles. If you have already designed html pages with css, you will be just fine. You will achieve much better results by using Qt stylesheets. Here, you will also need some basic C++ knowledge.  
 There are, although, some differences between html stylesheets and Qt stylesheets.   
    
-For more informations about Qt stylesheets, please see [reference](http://developer.qt.nokia.com/doc/qt-4.8/stylesheet-reference.html) and [examples](http://developer.qt.nokia.com/doc/qt-4.8/stylesheet-examples.html).
+For more information about Qt stylesheets, please see [reference](http://developer.qt.nokia.com/doc/qt-4.8/stylesheet-reference.html) and [examples](http://developer.qt.nokia.com/doc/qt-4.8/stylesheet-examples.html).
 
 ## Finding type of element
 The styling options of each element depend on their Qt type. You will find it in the source code.
@@ -57,12 +57,12 @@ QupZilla comes with the following themes, that are included in the tarball and m
 - Chrome (Chrome-like theme based on the Firefox Chromifox theme)
 - Old Default (First and only theme available until QupZilla version 1.0.0-beta4)
 - Linux Default (Uses the native widget style and some basic icons from the desktop icon set)
-- Mac (Mac-like theme based on Firefox Mac OSX theme)
+- Mac (Mac-like theme based on Firefox Mac OS X theme)
 - Windows (Windows default theme, based on the Firefox Strata Aero theme)
 
 Additionally, these themes can also be used with QupZilla
 - [Cyanotype](https://github.com/QupZilla/qupzilla-plugins/tree/master/themes/cyanotype) (Simple, modern blue-white theme for QupZilla)
 - [Fergris](https://github.com/QupZilla/qupzilla-plugins/tree/master/themes/fergris) (Full theme for QupZilla with own Qt style)
 - [Classic Winstripe](https://github.com/QupZilla/qupzilla-plugins/tree/master/themes/winstripeclassic) (The original Winstripe theme from 0.9, a blast from the past)
-- [Australis](https://github.com/PrometheusGit/australis-qupzilla-theme) (Based on Firefox's Australis theme and David Roscas QupZilla Chrome theme)
-- [Dark Australis](https://github.com/PrometheusGit/dark-australis-qupzilla-theme) (Based on Firefox's Australis theme and David Roscas Qupzilla Chrome theme
+- [Australis](https://github.com/PrometheusGit/australis-qupzilla-theme) (Based on Firefox's Australis theme and David Rosca's QupZilla Chrome theme)
+- [Dark Australis](https://github.com/PrometheusGit/dark-australis-qupzilla-theme) (Based on Firefox's Australis theme and David Rosca's QupZilla Chrome theme
