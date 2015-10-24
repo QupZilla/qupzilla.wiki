@@ -11,14 +11,14 @@ Puedes mover el marcador a otra carpeta desde la estrella o desde la biblioteca.
 
 **No puedo guardar ningún marcador y mi historial está vacío. ¿Qué puedo hacer?**
 
-Primero, comprueba que tienes instalado el plugin Qt SQLite. En Debian, este paquete se llama libqt4-sql-sqlite.Si lo tienes instalado y aún sigues teniendo este problema, ejecuta Qupzilla desde la terminal y mira la salida(output). Si contiene algo así:
+Primero, comprueba que tienes instalado el plugin Qt SQLite. En Debian, este paquete se llama libqt4-sql-sqlite.Si lo tienes instalado y aún sigues teniendo este problema, ejecuta QupZilla desde la terminal y mira la salida(output). Si contiene algo así:
 
        QSqlQuery::value: not positioned on a valid record   
        QSqlQuery::value: not positioned on a valid record
 
 entonces parece que tu base de datos de tu perfil está dañada. Puedes comprobarlo con algunos visores de SQLite. Si tu base de datos está vacía,  puedes recuperarla creando un nuevo perfil. Si ésto no funciona, por favor abre una incidencia nueva.
 
-**Qupzilla está usando mucho % de mi CPU.¿Qué puedo hacer?**
+**QupZilla está usando mucho % de mi CPU.¿Qué puedo hacer?**
 
 Este problema suele lo suele causar algún contenido en Flash que esa ejecutándose en la página (normalmente un anuncio mal codificado).Tienes tres opciones para solucionar esto:
 
@@ -29,11 +29,11 @@ Este problema suele lo suele causar algún contenido en Flash que esa ejecutánd
  * Utilizando AdBlock para filtrar anuncios en  -> Herramientas ->Bloqueador de publicidad. Si tu lista está vacía, actualízala pulsando Actualizar EasyList.
 
 
-**He oído que Qupzilla puede importar marcadores de otros navegadores, pero no puedo encontrar esa herramienta**.
+**He oído que QupZilla puede importar marcadores de otros navegadores, pero no puedo encontrar esa herramienta**.
 
 Esta herramienta se ha añadido en la versión 1.0.0-rc1. Si estás usando una versión más antigua,por favor actualízate descargando los paquetes de instalación en Github o de un repositorio. Entonces encontrarás la opción de importar marcadores en ->Archivo ->Importar marcadores. El asistente te guiará por los distintos pasos.
 
-**La página xyz ofrece menos funciones en Qupzilla que en otro navegador. ¿Puedo cambiar el agente de usuario?**
+**La página xyz ofrece menos funciones en QupZilla que en otro navegador. ¿Puedo cambiar el agente de usuario?**
 
 Puedes cambiar el agente de usuario, pero no es posible desde Preferencias.
 Necesitas editar el archivo settings.ini en la carpeta de tu perfil. Ábrelo desde un editor de texto y encuentra esta línea:
@@ -56,7 +56,7 @@ Con la versión 1.1.8, podrás cambiar el agente de usuario en
 
 Animamos a todos los usuarios a actualizar Qup>illa a la última versión disponible.
 
-**He abierto Qupzilla, pero nada tiene que ver con las capturas de pantalla (es muy feo)**.
+**He abierto QupZilla, pero nada tiene que ver con las capturas de pantalla (es muy feo)**.
 
 Es probable que hayas descargado un tarball de otra distribución de Linux y hayas ejecutado QupZilla desde ahí.
 Necesitas mover archivos de    /usr/share/qupzilla a  /usr/share/qupzilla en tu sistema.
@@ -73,10 +73,10 @@ Tienes que, obviamente, ejecutar qupzilla.exe en el intérprete de órdenes (cmd
 
   * Para obtener la salida, tienes que ejecutar  qupzilla.exe 1> output.txt 2>&1 y la salida estará escrita en el archivo output.txt
 
-**¿Cómo puedo depurar Qupzilla en caso de que se quede colgado?**
+**¿Cómo puedo depurar QupZilla en caso de que se quede colgado?**
 
 Supongo que estás usando Linux y tienes instalado gdb:
-Primero, necesitas compilar Qupzilla con símbolos de depuración. Se hace añadiendo  CONFIG += debug   en el archivo src/defines.pri.  Entonces empieza la sesión:
+Primero, necesitas compilar QupZilla con símbolos de depuración. Se hace añadiendo  CONFIG += debug   en el archivo src/defines.pri.  Entonces empieza la sesión:
 
       gdb ./path/to/your/compiled/qupzilla
 
@@ -84,7 +84,7 @@ Entrarás en la consola de gdb. Escribe:
 
       start
 
-Qupzilla debería estar ejecutándose. Sigue los pasos para reproducir el cuelgue y gdb te informará sobre esto. Ahora escribe
+QupZilla debería estar ejecutándose. Sigue los pasos para reproducir el cuelgue y gdb te informará sobre esto. Ahora escribe
 
       backtrace
 
@@ -93,9 +93,9 @@ y ahora tienes la traza del culegue que puedes pegar en la incidencia.
 Nota: Por favor, borra  los caracteres # de tu traza después de pegarlo en la incidencia. 
 La mejor manera de enviar trazas es subiéndolos a [gist](https://gist.github.com)
 
-**He conseguido compilar Qupzilla en FreeBSD, pero cuando intento ejecutarlo, sólo me aparece una ventana en negro**.
+**He conseguido compilar QupZilla en FreeBSD, pero cuando intento ejecutarlo, sólo me aparece una ventana en negro**.
 
-Hay un problema con los gráficos del sistema en FreeBSD (probablemente) con los controladores de NVDIA. Puedes evitarlo ejecutando Qupzilla con los gráficos nativos del sistema:
+Hay un problema con los gráficos del sistema en FreeBSD (probablemente) con los controladores de NVIDIA. Puedes evitarlo ejecutando QupZilla con los gráficos nativos del sistema:
 
        qupzilla -graphicssystem native
 
