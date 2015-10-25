@@ -35,7 +35,7 @@ Page translations: [[Аутори]] - [[Egileak]] - [[Autores]]
  * [Daiki Noda](https://github.com/sys9kdr) `sys.pdr.pdm9@gmail.com` Japanese
  * [Ștefan Comănescu](https://github.com/sdfanq) `sdfanq@gmail.com` Romanian
  * [Gábor Oberle](https://github.com/oberleg) `oberleg@myopera.com` Hungarian
- * [Piccoro McKay Lenz](https://github.com/mckaygerhard) `mckaygerhard@gmail.com` Venezulean Spanish
+ * [Piccoro McKay Lenz](https://github.com/mckaygerhard) `mckaygerhard@gmail.com` Venezuelan Spanish
  * Stanislav Kuznietsov `stanislav_kuznetsov@ukr.net` Ukrainian
  * [Seyyed Razi Alavizadeh](https://github.com/srazi) `s.r.alavizadeh@gmail.com` Persian
 
