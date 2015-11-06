@@ -12,12 +12,11 @@ Page translations: [[PPFF (Castellano)]] [[FAQ (日本語)]] [[НПП]] [[SEG (E
 [(8) How can I get command line output in Windows?](https://github.com/QupZilla/qupzilla/wiki/FAQ#8-how-can-i-get-command-line-output-in-windows)<br>
 [(9) How do I debug QupZilla in case of a crash?](https://github.com/QupZilla/qupzilla/wiki/FAQ#9-how-do-i-debug-qupzilla-in-case-of-a-crash)<br>
 [(10) I have successfully compiled QupZilla on FreeBSD, but when I try to run it, only a blank window appears.](https://github.com/QupZilla/qupzilla/wiki/FAQ#10-i-have-successfully-compiled-qupzilla-on-freebsd-but-when-i-try-to-run-it-onlya-blank-window-appears)<br>
-[(11) I am not able to load a specific https:// website. What can I do?](https://github.com/QupZilla/qupzilla/wiki/FAQ#11-i-am-not-able-to-load-a-specific-https-website-what-can-i-do)<br>
-[(12) QupZilla's blog says, that nested bookmark folders are supported. I do not find this in QupZilla yet.](https://github.com/QupZilla/qupzilla/wiki/FAQ#12-qupzillas-blog-says-that-nested-bookmark-folders-are-supported-i-do-not-find-this-in-qupzilla-yet)<br>
-[(13) Does QupZilla support the blink web rendering engine used in Chromium?](https://github.com/QupZilla/qupzilla/wiki/FAQ#13-does-qupzilla-support-the-blink-web-rendering-engine-used-in-chromium)<br>
-[(14) Does QupZilla support Firefox and/ or Chrome extensions?](https://github.com/QupZilla/qupzilla/wiki/FAQ#14-does-qupzilla-support-firefox-and-or-chrome-extensions)<br>
-[(15) I have problems with the facebook web-page. How can I fix it?](https://github.com/QupZilla/qupzilla/wiki/FAQ#15-i-have-problems-with-the-facebook-web-page-how-can-i-fix-it)<br>
-[(16) QupZilla does not play HTML5-videos on youtube. What can I do?](https://github.com/QupZilla/qupzilla/wiki/FAQ#16-qupzilla-does-not-play-html5-videos-on-youtube-what-can-i-do)
+[(11) QupZilla's blog says, that nested bookmark folders are supported. I do not find this in QupZilla yet.](https://github.com/QupZilla/qupzilla/wiki/FAQ#12-qupzillas-blog-says-that-nested-bookmark-folders-are-supported-i-do-not-find-this-in-qupzilla-yet)<br>
+[(12) Does QupZilla support the blink web rendering engine used in Chromium?](https://github.com/QupZilla/qupzilla/wiki/FAQ#13-does-qupzilla-support-the-blink-web-rendering-engine-used-in-chromium)<br>
+[(13) Does QupZilla support Firefox and/ or Chrome extensions?](https://github.com/QupZilla/qupzilla/wiki/FAQ#14-does-qupzilla-support-firefox-and-or-chrome-extensions)<br>
+[(14) I have problems with the facebook web-page. How can I fix it?](https://github.com/QupZilla/qupzilla/wiki/FAQ#15-i-have-problems-with-the-facebook-web-page-how-can-i-fix-it)<br>
+[(15) QupZilla does not play HTML5-videos on youtube. What can I do?](https://github.com/QupZilla/qupzilla/wiki/FAQ#16-qupzilla-does-not-play-html5-videos-on-youtube-what-can-i-do)
 
 
 #### (1) I have been told to look for a file in my profile directory. So where are all my profile data stored?
@@ -109,7 +108,7 @@ Starting with version 1.3.0 QupZilla is able to generate a backtrace and to save
     $HOME/username/.config/qupzilla/crashlog
 
 
-However, this will only work, if QupZilla has been compiled with DEBUG support and with the GNU project debugger (gdb) installed. Please consult the documentation of your distribution.    
+However, this will provide less info than debugging with gdb. So using gdb is preferred method to get backtrace.    
    
 **Note:** Please remove `#` characters from your backtrace when you are pasting it into issue. Otherwise, you would reference issues with number following after `#` character.   
 The best way to send backtraces would be to upload them at [gist](https://gist.github.com)
@@ -120,7 +119,7 @@ You can workaround it by running QupZilla with the native graphics system:
 
     qupzilla -graphicssystem native
 
-Please note, that running QupZilla with the native graphics system is very slow.   
+Please note, that running QupZilla with the native graphics system may be slower.   
 
 To fix this issue, you have to set 3 sysctls:
 ```
@@ -139,28 +138,14 @@ sysctl kern.ipc.shmall=32768
 sysctl kern.ipc.shm_allow_removed=1
 ```
 
-#### (11) I am not able to load a specific https:// website. What can I do?
-The QtNetwork stack (unlike other browsers network stacks), which is a part of the Qt Framework, does not support a fallback from the TLSv1 handshake to SSLv3. Thus, if a specific server does not understand the TLSv1 handshake, QupZilla is not able to load this specific website.
-To allow QupZilla to overcome this issue, it uses a list of known non-working servers and automatically sets SSLv3 as handshaking protocol for them.
-
-Starting with version 1.6.3 non-working servers can be added by the user to QupZilla's configuration file `settings.ini`, which is located in the profile directory.
-
-If you find a specific https:// website, that might be affected by this issue, close QupZilla and open the configuration file with an editor of your choice. Go to the section `[Web-Browser-Settings]` and look for the parameter `SSLv3Sites=`. Per default the following servers are included:
-
-`centrum.sk, centrum.cz, oneaccount.com, hdi.de, live.com, i0.cz, sermepa.es`
-
-Just add this specific website to this section, save the configuration file and you're done!
-
-**Important notice:** Due to the [poodle](http://en.wikipedia.org/wiki/POODLE) vulnerability it is highly recommended to avoid using the SSL3-protocol to connect to web-servers! QupZilla provides an option to disable the SSL3-protocol via `Preferences -> Privacy -> Certificate Manager -> Settings`.
-
-#### (12) QupZilla's blog says, that nested bookmark folders are supported. I do not find this in QupZilla yet.
+#### (11) QupZilla's blog says, that nested bookmark folders are supported. I do not find this in QupZilla yet.
 Starting with version 1.8.0 nested or multi-level bookmarks are fully supported. 
 
 ![multi-level](http://i.imgur.com/tsJUGoF.png)
 
 Please check, if this version is available for your distribution and install it.
 
-#### (13) Does QupZilla support the blink web rendering engine used in Chromium?
+#### (12) Does QupZilla support the blink web rendering engine used in Chromium?
 QtWebEngine is a new web engine based on Chromium, adopted for use within Qt, which has been introduced in the Qt-5.4 series. Given the fact that Chromium uses multi-process architecture, a lot of the API is now asynchronous (instead of synchronous as in QtWebKit). As a consequence a lot of advanced features in QupZilla will have to be adapted due to this change. For now, those features are simply disabled. The next QupZilla major release 2.0.0 will use the QtWebEngine only. Currently there is no release date planned for this, because the QtWebEngine is still under heavy development.
 
 Since January 27, 2015 QupZilla with the QtWebEngine is in the `master`-branch of the git-repository. You might want to clone it with:
@@ -178,7 +163,7 @@ It is recommended to build QupZilla with NO_SYSTEM_DATAPATH, so it can be run di
 
 Please keep in my mind, that this branch is experimental and not every feature, that you might know from QupZilla 1.8.x, is available. Due to this fact please do not open issues for this branch on the issue tracker!
 
-#### (14) Does QupZilla support Firefox and/ or Chrome extensions?
+#### (13) Does QupZilla support Firefox and/ or Chrome extensions?
 
 To answer this questions we would like to give you some background information about APIs and dependencies at a high technical level.
 
@@ -238,16 +223,16 @@ A TabManager-Plugin for QupZilla
 **[FlashCookieManager](https://github.com/QupZilla/qupzilla-plugins/wiki/Flash-Cookie-Manager)**<br />
 A plugin to manage flash cookies
 
-#### (15) I have problems with the facebook web-page. How can I fix it?
+#### (14) I have problems with the facebook web-page. How can I fix it?
 If you have problems to access facebook.com, then please try to do the following steps:
 
 1 - Change the user agent to Mozilla/5.0 (Windows 7; rv:24.0) Gecko/20131101 Firefox/24.1.0<br />
-2 - Disable java script<br />
+2 - Disable javascript<br />
 3 - Use the [mobile](https://m.facebook.com/) version of Facebook<br />
 
 Unfortunately this issue is caused by QtWebkit, which will have to be fixed upstream. Please have a look at this [issue](https://github.com/QupZilla/qupzilla/issues/1426) as well.
 
-#### (16) QupZilla does not play HTML5-videos on youtube. What can I do?
+#### (15) QupZilla does not play HTML5-videos on youtube. What can I do?
 To allow QupZilla to play HTML5-videos you will have to install the gstreamer-framework. You will find more detailed information [here](https://github.com/QupZilla/qupzilla/wiki/Knowledgebase#4-html5-video-support).
 
 ***
