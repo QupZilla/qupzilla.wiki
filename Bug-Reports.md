@@ -6,7 +6,7 @@ First let me thank you for downloading and trying QupZilla!
 
 Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check the following points first, before you open an issue:
 
-1. Make sure, that you have installed the latest QupZilla release (Version 1.8.8, released October 21, 2015).
+1. Make sure, that you have installed the latest QupZilla release (Version 1.8.9, released November 11, 2015).
 
 2. Create a fresh profile (`Preferences->General->Profiles`), restart QupZilla and check if your issue still appears.
 
