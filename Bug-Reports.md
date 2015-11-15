@@ -90,6 +90,7 @@ The following table reveals the QupZilla issues and their corresponding upstream
 
 |QupZilla|Description|Upstream|Description|Status|Fixed|
 |--------|-----------|--------|-----------|------|-----|
+|[~~#1744~~](https://github.com/QupZilla/qupzilla/issues/1744)|~~Network access is disabled.~~|[~~#46323~~](https://bugreports.qt.io/browse/QTBUG-46323)|~~QNAM does not report correct NetworkAccessibility~~|Closed|5.5.2|
 |[#1623](https://github.com/QupZilla/qupzilla/issues/1623)|Qupzilla unexpectedly terminated|[#45142](https://bugreports.qt.io/browse/QTBUG-45142)|Specific website makes QtTestBrowser crash|Reported||
 |[~~#1605~~](https://github.com/QupZilla/qupzilla/issues/1605)|~~Qupzilla consumes insane amount of memory when searching on duckduckgo~~|[~~#44523~~](https://bugreports.qt.io/browse/QTBUG-44523)|~~qt5-webkit crashes when searching on duckduckgo~~|~~Solved~~|5.4.2|
 |[#1596](https://github.com/QupZilla/qupzilla/issues/1596)|1.8.6 - CPU Usage High Percentages At Idle...|[#39475](https://bugreports.qt.io/browse/QTBUG-39475)|Flood of timer events with started QOrientationSensor|Reported||
