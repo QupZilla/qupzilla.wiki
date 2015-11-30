@@ -66,3 +66,4 @@ Additionally, these themes can also be used with QupZilla
 - [Classic Winstripe](https://github.com/QupZilla/qupzilla-plugins/tree/master/themes/winstripeclassic) (The original Winstripe theme from 0.9, a blast from the past)
 - [Australis](https://github.com/PrometheusGit/australis-qupzilla-theme) (Based on Firefox's Australis theme and David Rosca's QupZilla Chrome theme)
 - [Dark Australis](https://github.com/PrometheusGit/dark-australis-qupzilla-theme) (Based on Firefox's Australis theme and David Rosca's QupZilla Chrome theme
+- [Plasma](https://github.com/francoism90/qupzilla-plasma-theme) (Based on Linux Default, with a few minor changes to make it more Plasma integrated)
