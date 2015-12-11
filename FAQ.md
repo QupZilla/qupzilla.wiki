@@ -12,11 +12,11 @@ Page translations: [[PPFF (Castellano)]] [[FAQ (日本語)]] [[НПП]] [[SEG (E
 [(8) How can I get command line output in Windows?](https://github.com/QupZilla/qupzilla/wiki/FAQ#8-how-can-i-get-command-line-output-in-windows)<br>
 [(9) How do I debug QupZilla in case of a crash?](https://github.com/QupZilla/qupzilla/wiki/FAQ#9-how-do-i-debug-qupzilla-in-case-of-a-crash)<br>
 [(10) I have successfully compiled QupZilla on FreeBSD, but when I try to run it, only a blank window appears.](https://github.com/QupZilla/qupzilla/wiki/FAQ#10-i-have-successfully-compiled-qupzilla-on-freebsd-but-when-i-try-to-run-it-onlya-blank-window-appears)<br>
-[(11) QupZilla's blog says, that nested bookmark folders are supported. I do not find this in QupZilla yet.](https://github.com/QupZilla/qupzilla/wiki/FAQ#12-qupzillas-blog-says-that-nested-bookmark-folders-are-supported-i-do-not-find-this-in-qupzilla-yet)<br>
-[(12) Does QupZilla support the blink web rendering engine used in Chromium?](https://github.com/QupZilla/qupzilla/wiki/FAQ#13-does-qupzilla-support-the-blink-web-rendering-engine-used-in-chromium)<br>
-[(13) Does QupZilla support Firefox and/ or Chrome extensions?](https://github.com/QupZilla/qupzilla/wiki/FAQ#14-does-qupzilla-support-firefox-and-or-chrome-extensions)<br>
-[(14) I have problems with the facebook web-page. How can I fix it?](https://github.com/QupZilla/qupzilla/wiki/FAQ#15-i-have-problems-with-the-facebook-web-page-how-can-i-fix-it)<br>
-[(15) QupZilla does not play HTML5-videos on youtube. What can I do?](https://github.com/QupZilla/qupzilla/wiki/FAQ#16-qupzilla-does-not-play-html5-videos-on-youtube-what-can-i-do)
+[(11) QupZilla's blog says, that nested bookmark folders are supported. I do not find this in QupZilla yet.](https://github.com/QupZilla/qupzilla/wiki/FAQ#11-qupzillas-blog-says-that-nested-bookmark-folders-are-supported-i-do-not-find-this-in-qupzilla-yet)<br>
+[(12) Does QupZilla support the blink web rendering engine used in Chromium?](https://github.com/QupZilla/qupzilla/wiki/FAQ#12-does-qupzilla-support-the-blink-web-rendering-engine-used-in-chromium)<br>
+[(13) Does QupZilla support Firefox and/ or Chrome extensions?](https://github.com/QupZilla/qupzilla/wiki/FAQ#13-does-qupzilla-support-firefox-and-or-chrome-extensions)<br>
+[(14) I have problems with the facebook web-page. How can I fix it?](https://github.com/QupZilla/qupzilla/wiki/FAQ#14-i-have-problems-with-the-facebook-web-page-how-can-i-fix-it)<br>
+[(15) QupZilla does not play HTML5-videos on youtube. What can I do?](https://github.com/QupZilla/qupzilla/wiki/FAQ#15-qupzilla-does-not-play-html5-videos-on-youtube-what-can-i-do)
 
 
 #### (1) I have been told to look for a file in my profile directory. So where are all my profile data stored?
