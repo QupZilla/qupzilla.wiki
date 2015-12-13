@@ -2,7 +2,7 @@
 To create a theme for QupZilla you will need a basic knowledge of using css styles. If you have already designed html pages with css, you will be just fine. You will achieve much better results by using Qt stylesheets. Here, you will also need some basic C++ knowledge.  
 There are, although, some differences between html stylesheets and Qt stylesheets.   
    
-For more information about Qt stylesheets, please see [reference](http://developer.qt.nokia.com/doc/qt-4.8/stylesheet-reference.html) and [examples](http://developer.qt.nokia.com/doc/qt-4.8/stylesheet-examples.html).
+For more information about Qt stylesheets, please see [reference](http://doc.qt.io/qt-5/stylesheet-reference.html) and [examples](http://doc.qt.io/qt-5/stylesheet-examples.html).
 
 ## Finding type of element
 The styling options of each element depend on their Qt type. You will find it in the source code.
