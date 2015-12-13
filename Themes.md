@@ -17,7 +17,7 @@ The element SiteIcon inherits its properties from ToolButton. If you look at too
 
 ## Using qproperty-*** properties
 In addition to the properties found in the documentation, you may use also internal Qt properties and even some QupZilla specific ones.    
-Take a look at [QToolButtom documentation](http://developer.qt.nokia.com/doc/qt-4.7/qtoolbutton.html). There are four properties (arrowType, autoRaise, popupMode, toolButtonStyle) and you can use them from the Qt stylesheets as qproperty-arrowType, qproperty-autoRaise, ...   
+Take a look at [QToolButton documentation](http://doc.qt.io/qt-5/qtoolbutton.html). There are four properties (arrowType, autoRaise, popupMode, toolButtonStyle) and you can use them from the Qt stylesheets as qproperty-arrowType, qproperty-autoRaise, ...   
    
 Unfortunately, it is sometimes hard to find the exact syntax about how to write some Qt types in stylesheets.   
    
