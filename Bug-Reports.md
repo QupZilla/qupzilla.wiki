@@ -90,6 +90,7 @@ The following table reveals the QupZilla issues and their corresponding upstream
 
 |QupZilla|Description|Upstream|Description|Status|Fixed|
 |--------|-----------|--------|-----------|------|-----|
+|[~~#1832~~](https://github.com/QupZilla/qupzilla/issues/1832)|~~Crash when laptop lid is closed.~~|[~~#42985~~](https://bugreports.qt.io/browse/QTBUG-42985)|~~Qt GUI application disappear or crash when no screens are available~~|Closed|5.5.0, 5.6.0 RC|
 |[~~#1744~~](https://github.com/QupZilla/qupzilla/issues/1744)|~~Network access is disabled.~~|[~~#46323~~](https://bugreports.qt.io/browse/QTBUG-46323)|~~QNAM does not report correct NetworkAccessibility~~|Closed|5.5.2|
 |[#1623](https://github.com/QupZilla/qupzilla/issues/1623)|Qupzilla unexpectedly terminated|[#45142](https://bugreports.qt.io/browse/QTBUG-45142)|Specific website makes QtTestBrowser crash|Reported||
 |[~~#1605~~](https://github.com/QupZilla/qupzilla/issues/1605)|~~Qupzilla consumes insane amount of memory when searching on duckduckgo~~|[~~#44523~~](https://bugreports.qt.io/browse/QTBUG-44523)|~~qt5-webkit crashes when searching on duckduckgo~~|~~Solved~~|5.4.2|
