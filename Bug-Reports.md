@@ -6,7 +6,9 @@ First let me thank you for downloading and trying QupZilla!
 
 Although QupZilla is considered to be stable, it might happen, that you experience a problem while using it under very individual conditions. If this is the case we kindly ask you to check the following points first, before you open an issue:
 
-1. Make sure, that you have installed the latest QupZilla release (Version 1.8.9, released November 11, 2015).
+1. Make sure, that you have installed the latest QupZilla release.<br>
+   For QtWebkit-Engine: Version 1.8.9, released November 11, 2015<br>
+   For QtWebEngine:     Version 2.0.0, released March 30, 2016
 
 2. Create a fresh profile (`Preferences->General->Profiles`), restart QupZilla and check if your issue still appears.
 
