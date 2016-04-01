@@ -58,7 +58,7 @@ This feature has been added in version 1.0.0-rc1.
 
 You will find the Import Bookmarks option in _Menu File -> Bookmarks -> Organize Bookmarks_:
 
-![iq1](http://img833.imageshack.us/img833/7034/0gfq.png)
+![iq1](http://i.imgur.com/zoflx8J.png)
 
 The importing wizard will then guide you through the importing process. As you can see you will be able to export your bookmarks as well.
 
@@ -67,9 +67,8 @@ It might help, if you change the user agent in QupZilla. Starting with QupZilla 
 
 ![Change user agent](http://i.imgur.com/xTisrCU.png)
 
-It is even possible to define a User Agent per site:
+It is even possible to define a User Agent per site.
 
-![Change user agent](http://img593.imageshack.us/img593/5648/s9qc.png)
 
 #### (7) I have started QupZilla, but it looks very very different from the screenshots (very ugly!).
 You have probably downloaded a tarball for another Linux distribution and executed QupZilla from it.   
