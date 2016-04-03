@@ -10,7 +10,7 @@ Many website rendering issues seen with QupZilla can be attributed with old QtWe
 
 **Building Qt**
 
-* http://qt-project.org/wiki/Building_Qt_5_from_Git
+* http://wiki.qt.io/Building_Qt_5_from_Git
 
 ### (2) QupZilla versions and Qt dependencies
 
@@ -36,21 +36,20 @@ The following table displays the available Qt- and QtWebkit-versions
 
 ### (3) Qt-Documentation
 
-About release 5.4
+About release 5.6 (Recommended)
 
-* [Release Plan](http://qt-project.org/wiki/Qt-5.4-release)
-* [New Features](http://qt-project.org/wiki/New-Features-in-Qt-5.4)
-* [Known Issues](http://qt-project.org/wiki/Qt540-KnownIssues)
+* [Release Plan](http://wiki.qt.io/Qt-5.6-release)
+* [New Features](http://wiki.qt.io/New_Features_in_Qt_5.6)
 
-About release 5.5 (Recommended)
+About release 5.7 (Planning)
 
-* [Release Plan](http://qt-project.org/wiki/Qt-5.5-release)
-* [New Features](http://qt-project.org/wiki/New-Features-in-Qt-5.5)
+* [Release Plan](http://wiki.qt.io/Qt-5.7-release)
+* [New Features](http://wiki.qt.io/New_Features_in_Qt_5.7)
 
-About release 5.6 (Planning)
+About release 5.8 (Planning)
 
-* [Release Plan](http://qt-project.org/wiki/Qt-5.6-release)
-* [New Features](http://qt-project.org/wiki/New-Features-in-Qt-5.6)
+* [Release Plan](http://wiki.qt.io/Qt-5.8-release)
+* [New Features](http://wiki.qt.io/New_Features_in_Qt_5.8)
 
 ### (4) HTML5-video support
 
