@@ -46,7 +46,7 @@ Please select Help -> Configuration Information and paste the contents of this p
 
 _Example:_
 
-![Configuration Information](http://i.imgur.com/8wMiyWf.png)
+![Configuration Information](http://i.imgur.com/F908PLU.png)
 
 ### (5) **Please provide any additional information below.**
 
