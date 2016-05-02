@@ -17,6 +17,7 @@ Page translations: [[PPFF (Castellano)]] [[FAQ (日本語)]] [[НПП]] [[SEG (E
 [(13) Does QupZilla support Firefox and/ or Chrome extensions?](https://github.com/QupZilla/qupzilla/wiki/FAQ#13-does-qupzilla-support-firefox-and-or-chrome-extensions)<br>
 [(14) I have problems with the facebook web-page. How can I fix it?](https://github.com/QupZilla/qupzilla/wiki/FAQ#14-i-have-problems-with-the-facebook-web-page-how-can-i-fix-it)<br>
 [(15) QupZilla does not play HTML5-videos on youtube. What can I do?](https://github.com/QupZilla/qupzilla/wiki/FAQ#15-qupzilla-does-not-play-html5-videos-on-youtube-what-can-i-do)
+[(16) There is no Web Inspector in QupZilla 2.0?](https://github.com/QupZilla/qupzilla/wiki/FAQ#16-there-is-no-web-inspector-in-qupzilla-20)
 
 
 #### (1) I have been told to look for a file in my profile directory. So where are all my profile data stored?
@@ -41,11 +42,11 @@ If this does not help, please open an [issue](https://github.com/QupZilla/qupzil
 #### (4) QupZilla is using a lot % of my CPU. What can I do to cool it down?
 Well, the problem with using excessive amount of processor time is very likely caused by some flash content running in the browser (most likely bad coded advertisement). You have 3 options to solve this:
 
- * Completely disable flash support by unchecking _Preferences -> Browsing -> Web Configuration -> Allow Netscape Plugins (Flash plugin)_
+ * Completely disable flash support by unchecking _Preferences -> Browsing -> Web Configuration -> Allow Netscape Plugins (Flash plugin)_ (_Allow Pepper Plugins (Flash plugin)_ in QupZilla 2.0)
 
 ![Disable flash support](http://i.imgur.com/WCw9FNi.png)
 
- * Use the Click2Flash plugin by checking _Preferences -> Extensions -> folder "WebKit Plugins" -> Allow Click to Flash_. You will now have to start every flash content on a specific site manually.
+ * Use the Click2Flash plugin by checking _Preferences -> Extensions -> folder "WebKit Plugins" -> Allow Click to Flash_. You will now have to start every flash content on a specific site manually. (Not available in QupZilla 2.0)
 
 ![Enable click2flash](http://i.imgur.com/eazChPq.png)
 
@@ -233,6 +234,13 @@ Unfortunately this issue is caused by QtWebkit, which will have to be fixed upst
 
 #### (15) QupZilla does not play HTML5-videos on youtube. What can I do?
 To allow QupZilla to play HTML5-videos you will have to install the gstreamer-framework. You will find more detailed information [here](https://github.com/QupZilla/qupzilla/wiki/Knowledgebase#4-html5-video-support).
+
+#### (16) There is no Web Inspector in QupZilla 2.0?
+There isn't currently an API to use classic web inspector in QtWebEngine as it was in QtWebKit. The only way how to show a web inspector is to enable remote debugging and connect to it. This also posses a possible security issue, so it is disabled by default. To enable remote debugging (and web inspector + inspect element actions), you need to set the remote debugging port in environment variable:
+
+    export QTWEBENGINE_REMOTE_DEBUGGING=12345
+
+and then restart QupZilla.
 
 ***
 
