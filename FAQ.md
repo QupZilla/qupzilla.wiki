@@ -16,7 +16,7 @@ Page translations: [[PPFF (Castellano)]] [[FAQ (日本語)]] [[НПП]] [[SEG (E
 [(12) Does QupZilla support the blink web rendering engine used in Chromium?](https://github.com/QupZilla/qupzilla/wiki/FAQ#12-does-qupzilla-support-the-blink-web-rendering-engine-used-in-chromium)<br>
 [(13) Does QupZilla support Firefox and/ or Chrome extensions?](https://github.com/QupZilla/qupzilla/wiki/FAQ#13-does-qupzilla-support-firefox-and-or-chrome-extensions)<br>
 [(14) I have problems with the facebook web-page. How can I fix it?](https://github.com/QupZilla/qupzilla/wiki/FAQ#14-i-have-problems-with-the-facebook-web-page-how-can-i-fix-it)<br>
-[(15) QupZilla does not play HTML5-videos on youtube. What can I do?](https://github.com/QupZilla/qupzilla/wiki/FAQ#15-qupzilla-does-not-play-html5-videos-on-youtube-what-can-i-do)
+[(15) QupZilla does not play HTML5-videos on youtube. What can I do?](https://github.com/QupZilla/qupzilla/wiki/FAQ#15-qupzilla-does-not-play-html5-videos-on-youtube-what-can-i-do)<br/>
 [(16) There is no Web Inspector in QupZilla 2.0?](https://github.com/QupZilla/qupzilla/wiki/FAQ#16-there-is-no-web-inspector-in-qupzilla-20)
 
 
