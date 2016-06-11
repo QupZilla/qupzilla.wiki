@@ -8,7 +8,7 @@ Although QupZilla is considered to be stable, it might happen, that you experien
 
 1. Make sure, that you have installed the latest QupZilla release.<br>
    For QtWebkit-Engine: Version 1.8.9, released November 11, 2015<br>
-   For QtWebEngine:     Version 2.0.0, released March 30, 2016
+   For QtWebEngine:     Version 2.0.1, released June 8, 2016
 
 2. Create a fresh profile (`Preferences->General->Profiles`), restart QupZilla and check if your issue still appears.
 
