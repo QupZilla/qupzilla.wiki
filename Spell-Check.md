@@ -14,4 +14,4 @@ Currently, as of QtWebEngine 5.8, following useful features are missing:
 
 * use more than one language
 * add words to custom dictionary
-* change paths from which dictionaries are loaded
+* change path from which dictionaries are loaded
