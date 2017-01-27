@@ -12,6 +12,5 @@ Created bdic dictionaries then needs to be moved to one of the directories shown
 ## Missing features
 Currently, as of QtWebEngine 5.8, following useful features are missing:
 
-* use more than one language
 * add words to custom dictionary
 * change path from which dictionaries are loaded
