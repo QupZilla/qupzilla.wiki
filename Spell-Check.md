@@ -7,7 +7,9 @@ Dictionaries needs to be in special format that uses Chromium, with suffix `.bdi
 
     qwebengine_convert_dict /path/to/hunspell/dict.dic /output/path/to/created.bdic
 
-Created bdic dictionaries then needs to be moved to one of the directories shown in the Preferences.
+Created bdic dictionaries then needs to be moved to one of the directories shown in the Preferences.  
+
+Windows download: [qwebengine_convert_dict.exe](https://qupzilla.com/uploads/qwebengine_convert_dict.exe) (needs to be in same directory as QupZilla - it uses same libraries)
 
 ## Missing features
 Currently, as of QtWebEngine 5.8, following useful features are missing:
