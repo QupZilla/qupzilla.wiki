@@ -36,7 +36,7 @@ If it contains something like
     QSqlQuery::value: not positioned on a valid record   
     QSqlQuery::value: not positioned on a valid record
 
-it seems that your profile database is broken. You can check it with some SQLite database viewer like [sqliteman](http://sqliteman.com) for example. If the database is empty, then you can recover it by creating a new profile.   
+it seems that your profile database is broken. You can check it with some SQLite database viewer like (for example) [DB Browser for SQLite](http://sqlitebrowser.org). If the database is empty, then you can recover it by creating a new profile.   
 If this does not help, please open an [issue](https://github.com/QupZilla/qupzilla/issues).
    
 #### (4) QupZilla is using a lot % of my CPU. What can I do to cool it down?
