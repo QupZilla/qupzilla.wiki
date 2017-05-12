@@ -57,25 +57,6 @@ For doing this please refer to the [[FAQ]] and have a look at the topics
 
 - How can I debug QupZilla in case of crash?
 
-To give us an idea, whether your issue is related to QupZilla, Qt or QtWebkit you might try to reproduce it with the QtTestBrowser. Please download the appropriate version:
-
-**QtTestBrowser for:**
-
-||||
-|--------|-----------|------|
-|[Windows](http://cloud.qupzilla.com/public.php?service=files&t=2a0214626c89a171d10e6a4ff8074b4e)|[Linux/ Qt4](http://cloud.qupzilla.com/public.php?service=files&t=e05650e3f9cf53343efcda2d3a01f1b1)|[Linux/ Qt5](http://cloud.qupzilla.com/public.php?service=files&t=15d78bb1cf2b813aa5a496c0a8b063a7)|
-
-_Note: You might also try to reproduce your issue with another Qtwebkit-based browser, for example arora or rekonq. Please check, if your distribution provides this application in their repository._
-
-Run the QtTestBrowser, follow the steps you have described above and let us know, if you are able to reproduce your issue with it - or not. In case, that your issue is reproducible with QtTestBrowser, it might be related to the Qt-framework. Continue with chapter (6), please.
-
-_Please note: The Linux/ Qt4 archive includes a QtTestBrowser binary in the \bin directory. In case, that 
-you get the following error, when you try to run it from a terminal window:_
-
-`bash: ./QtTestBrowser: cannot execute binary file`
-
-_you will have to rebuild the QtTestBrowser. The Linux/ Qt5 archive does not include a binary._
-
 ### (6) **Upstream Bugs**
 
 After analyzing your issue we might come to the result, that you are affected by an upstream bug. In this case the root cause lies in the Qt framework.
