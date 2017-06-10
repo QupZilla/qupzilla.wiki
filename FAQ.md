@@ -146,9 +146,9 @@ Starting with version 1.8.0 nested or multi-level bookmarks are fully supported.
 Please check, if this version is available for your distribution and install it.
 
 #### (12) Does QupZilla support the blink web rendering engine used in Chromium?
-QtWebEngine is a new web engine based on Chromium, adopted for use within Qt, which has been introduced in the Qt-5.4 series. Given the fact that Chromium uses multi-process architecture, a lot of the API is now asynchronous (instead of synchronous as in QtWebKit). As a consequence a lot of advanced features in QupZilla will have to be adapted due to this change. For now, those features are simply disabled. The next QupZilla major release 2.0.0 will use the QtWebEngine only. Currently there is no release date planned for this, because the QtWebEngine is still under heavy development.
+QtWebEngine is a new web engine based on Chromium, adopted for use within Qt, which has been introduced in the Qt-5.4 series. Given the fact that Chromium uses multi-process architecture, a lot of the API is now asynchronous (instead of synchronous as in QtWebKit). As a consequence a lot of advanced features in QupZilla had to be adapted due to this change. As of QupZilla 2.0.0 it uses QtWebEngine only.
 
-Since January 27, 2015 QupZilla with the QtWebEngine is in the `master`-branch of the git-repository. You might want to clone it with:
+Since January 27, 2015 QupZilla with QtWebEngine is in the `master`-branch of the git-repository. You might want to clone it with:
 
 `linux:~>git clone https://github.com/QupZilla/qupzilla.git`
 
@@ -160,8 +160,6 @@ To build QupZilla you will have to install libqt >= 5.6.0 and of course libqt5-q
 `linux:~>qmake DEFINES+=NO_SYSTEM_DATAPATH`
 
 It is recommended to build QupZilla with NO_SYSTEM_DATAPATH, so it can be run directly from the \bin directory instead of installing it system-wide.
-
-Please keep in my mind, that this branch is experimental and not every feature, that you might know from QupZilla 1.8.x, is available. Due to this fact please do not open issues for this branch on the issue tracker!
 
 #### (13) Does QupZilla support Firefox and/ or Chrome extensions?
 
