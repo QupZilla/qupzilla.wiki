@@ -51,7 +51,7 @@ You have to move it into the Translations path (in QupZilla: Menu Help -> Inform
 You can also translate Plugins, Linux Desktop Launcher, Windows Installer and QupZilla Homepage (www.qupzilla.com).
 
  - Plugins [here](https://github.com/QupZilla/qupzilla/tree/master/src/plugins) - translation files *.ts can be found under translations folder in every plugin
- - Linux Desktop Launcher [here](https://github.com/QupZilla/qupzilla/blob/master/linux/applications/qupzilla.desktop)
+ - Linux Desktop Launcher [here](https://github.com/QupZilla/qupzilla/blob/master/linux/applications/org.qupzilla.QupZilla.desktop)
  - Windows Installer Translations [here](https://github.com/QupZilla/qupzilla/blob/master/windows/languages.nsh)
  - QupZilla Homepage Translations [here](https://github.com/QupZilla/qupzilla.com/blob/master/app/translations/en_US.php)
 
