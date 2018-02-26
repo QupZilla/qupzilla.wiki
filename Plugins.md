@@ -7,7 +7,7 @@ QupZilla plugins are classic [Qt Lower Level-API extensions](http://doc.qt.io/qt
 To create your first QupZilla plugin, you will have to download the source code of the QupZilla version you are targeting. You will find it in the [Downloads](https://github.com/QupZilla/qupzilla/downloads) section.  
 After that, you have to compile QupZilla in order to generate *libQupZilla* to link your plugin against it. Generally, `qmake && make` should work for you. Of course, you need to have at least basic Qt/C++ skills to write a plugin.
 
-##Plugins API
+## Plugins API
 Every plugin needs to contain a subclass of the `PluginInterface` class. This class offers some pure virtual functions that are called directly from QupZilla. The global object `PluginProxy` offers some functions as well, but it mainly emits signals for plugins.   
    
 For detailed information about available functions and signals, please see [[Plugins API]] page.
